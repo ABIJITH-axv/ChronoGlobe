@@ -1,25 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:31:54.105172+00:00",
+  "generated_at": "2026-12-07T08:10:59.587315+00:00",
   "provider": "GDELT DOC API",
   "window": "rolling 7 days",
   "notice": "Discovery feed only; not exhaustive or independently fact-checked.",
   "article_count": 75,
   "articles": [
-    {
-      "id": "https://arh-info.ru/politic/44924207-putin-pozdravil-edinuyu-rossiyu-s-25-letiem.html",
-      "title": "Путин поздравил « Единую Россию » с 25 - летием",
-      "url": "https://arh-info.ru/politic/44924207-putin-pozdravil-edinuyu-rossiyu-s-25-letiem.html",
-      "domain": "arh-info.ru",
-      "seendate": "20261206T160000Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111494+00:00",
-      "topics": [
-        "top"
-      ]
-    },
     {
       "id": "https://reason.com/2026/12/06/do-you-have-a-right-to-try-magic-mushrooms/",
       "title": "Arizona doctor fighting DEA for right to try psychedelic mushroom therapy",
@@ -28,10 +14,24 @@
       "seendate": "20261206T160000Z",
       "language": "English",
       "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111521+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967671+00:00",
       "topics": [
-        "top"
+        "law"
+      ]
+    },
+    {
+      "id": "https://arh-info.ru/social/44924206-sciadv-kratkovremennyy-stress-mozhet-usilivat-kletki-serdca.html",
+      "title": "SciAdv : кратковременный стресс может усиливать клетки сердца",
+      "url": "https://arh-info.ru/social/44924206-sciadv-kratkovremennyy-stress-mozhet-usilivat-kletki-serdca.html",
+      "domain": "arh-info.ru",
+      "seendate": "20261206T160000Z",
+      "language": "Russian",
+      "sourcecountry": "Russia",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967694+00:00",
+      "topics": [
+        "law"
       ]
     },
     {
@@ -42,24 +42,10 @@
       "seendate": "20261206T160000Z",
       "language": "English",
       "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111525+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967698+00:00",
       "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://lufkindailynews.com/news_reuters/state/el-paso-will-you-vote-again-3-city-council-races-are-counting-on-it/article_70b02a9a-cb42-58d1-8b0c-74d8cb2ced77.html",
-      "title": "El Paso will you vote again ? 3 City Council races are counting on it",
-      "url": "https://lufkindailynews.com/news_reuters/state/el-paso-will-you-vote-again-3-city-council-races-are-counting-on-it/article_70b02a9a-cb42-58d1-8b0c-74d8cb2ced77.html",
-      "domain": "lufkindailynews.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111527+00:00",
-      "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -70,10 +56,10 @@
       "seendate": "20261206T160000Z",
       "language": "Hungarian",
       "sourcecountry": "Hungary",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111529+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967701+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -84,38 +70,10 @@
       "seendate": "20261206T160000Z",
       "language": "French",
       "sourcecountry": "Switzerland",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111531+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967707+00:00",
       "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.carasycaretas.com.uy/columna-destacada/que-tienen-comun-sebastian-da-silva-valeria-ripoll-y-romina-celeste-n101703",
-      "title": "¿ Qué tienen en común Sebastián Da Silva , Valeria Ripoll y Romina Celeste ?",
-      "url": "https://www.carasycaretas.com.uy/columna-destacada/que-tienen-comun-sebastian-da-silva-valeria-ripoll-y-romina-celeste-n101703",
-      "domain": "carasycaretas.com.uy",
-      "seendate": "20261206T160000Z",
-      "language": "Spanish",
-      "sourcecountry": "Uruguay",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111534+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://polski.fm/przedmiescia-chicago-nowi-kandydaci-do-rad-szkolnych/",
-      "title": "Na przedmieściach Chicago rady szkolne czeka duża zmiana",
-      "url": "https://polski.fm/przedmiescia-chicago-nowi-kandydaci-do-rad-szkolnych/",
-      "domain": "polski.fm",
-      "seendate": "20261206T160000Z",
-      "language": "Polish",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111535+00:00",
-      "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -126,10 +84,10 @@
       "seendate": "20261206T160000Z",
       "language": "English",
       "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111537+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967709+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -140,52 +98,10 @@
       "seendate": "20261206T160000Z",
       "language": "English",
       "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111539+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967712+00:00",
       "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://nebraska.tv/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
-      "title": "Chuck Schumer to retire and not seek a sixth Senate term , ending reelection plans for 2028",
-      "url": "https://nebraska.tv/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
-      "domain": "nebraska.tv",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111541+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.cadena3.com/noticia/clima/clima-en-santa-fe-como-seguira-el-tiempo-este-domingo-6-de-diciembre_619844",
-      "title": "Clima en Santa Fe : cómo seguirá el tiempo este domingo 6 de diciembre",
-      "url": "https://www.cadena3.com/noticia/clima/clima-en-santa-fe-como-seguira-el-tiempo-este-domingo-6-de-diciembre_619844",
-      "domain": "cadena3.com",
-      "seendate": "20261206T160000Z",
-      "language": "Spanish",
-      "sourcecountry": "Argentina",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111543+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240",
-      "title": "Nigeria : At least 80 killed in attacks in Plateau State",
-      "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240",
-      "domain": "dw.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "Germany",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111568+00:00",
-      "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -196,108 +112,24 @@
       "seendate": "20261206T160000Z",
       "language": "German",
       "sourcecountry": "Germany",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111571+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967716+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
-      "id": "https://www.netnewsledger.com/2026/12/06/three-tankers-attacked-off-uae-coast-in-two-days/",
-      "title": "NetNewsLedger - Three tankers attacked off UAE coast in two days",
-      "url": "https://www.netnewsledger.com/2026/12/06/three-tankers-attacked-off-uae-coast-in-two-days/",
-      "domain": "netnewsledger.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "Canada",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111573+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.ettoday.net/news/20261206/3284367.htm",
-      "title": "快訊 ／ 桃園男 「 行刑式槍殺 」 福海宮主委 深夜羈押禁見",
-      "url": "https://www.ettoday.net/news/20261206/3284367.htm",
-      "domain": "ettoday.net",
-      "seendate": "20261206T160000Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111577+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.euro2day.gr/news/world/article/2383467/pente-petrelaiofora-eplhghsan-sta-stena-toy-ormoyz.html",
-      "title": "Πέντε πετρελαιοφόρα επλήγησαν στα Στενά του Ορμούζ , σύμφωνα με το Ιράν",
-      "url": "https://www.euro2day.gr/news/world/article/2383467/pente-petrelaiofora-eplhghsan-sta-stena-toy-ormoyz.html",
-      "domain": "euro2day.gr",
-      "seendate": "20261206T160000Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111579+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://cedarnews.net/newstasks/1245049/should-devotees-go-court-even-lighting-lamp/",
-      "title": "Should Devotees go to Court Even for Lighting a Lamp , PM Modi Asks in Madurai",
-      "url": "https://cedarnews.net/newstasks/1245049/should-devotees-go-court-even-lighting-lamp/",
-      "domain": "cedarnews.net",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "Lebanon",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111581+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/city/lucknow/up-gets-over-63-lakh-voter-enrolment-applications-ahead-of-dec-16-deadline/articleshow/136503105.cms",
-      "title": "UP gets over 63 lakh voter enrolment applications ahead of Dec 16 deadline",
-      "url": "https://timesofindia.indiatimes.com/city/lucknow/up-gets-over-63-lakh-voter-enrolment-applications-ahead-of-dec-16-deadline/articleshow/136503105.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "India",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111583+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://bakersfieldnow.com/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
-      "title": "Chuck Schumer to retire and not seek a sixth Senate term , ending reelection plans for 2028",
-      "url": "https://bakersfieldnow.com/news/nation-world/chuck-schumer-says-he-will-not-seek-a-sixth-senate-term-ending-reelection-plans-for-2028-new-york-city-aoc-house-senate-congress-biden-administration-obama",
-      "domain": "bakersfieldnow.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111584+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://diariocorreo.pe/edicion/la-libertad/odpe-trujillo-instala-su-primera-mesa-de-sufragio-a-las-609-a-m-la-libertad-peru-noticia/",
-      "title": "ODPE Trujillo instala su primera mesa de sufragio a las 6 : 09 a . m . La Libertad Perú | EDICION",
-      "url": "https://diariocorreo.pe/edicion/la-libertad/odpe-trujillo-instala-su-primera-mesa-de-sufragio-a-las-609-a-m-la-libertad-peru-noticia/",
-      "domain": "diariocorreo.pe",
+      "id": "https://www.eldinamo.cl/politica/2026/12/06/rabat-tras-sobrevivir-a-la-ac-las-decisiones-legales-deben-ir-acompanadas-de-un-razonamiento-politico/",
+      "title": "Rabat tras sobrevivir a la AC :  Las decisiones legales deben ir acompañadas de un razonamiento político",
+      "url": "https://www.eldinamo.cl/politica/2026/12/06/rabat-tras-sobrevivir-a-la-ac-las-decisiones-legales-deben-ir-acompanadas-de-un-razonamiento-politico/",
+      "domain": "eldinamo.cl",
       "seendate": "20261206T160000Z",
       "language": "Spanish",
-      "sourcecountry": "Peru",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111586+00:00",
+      "sourcecountry": "Chile",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967719+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -308,52 +140,10 @@
       "seendate": "20261206T160000Z",
       "language": "German",
       "sourcecountry": "Germany",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111589+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967722+00:00",
       "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://aktuale.mk/nuk-ka-paqe-deri-ne-pranvere-shefi-i-cia-s-putin-mund-te-perballet-me-rezistence-te-forte-nga-ukraina-gjate-dimrit/",
-      "title": "Nuk Ka Paqe Deri Në Pranverë , Shefi I CIA - s : Putin Mund Të Përballet Me Rezistencë Të Fortë Nga Ukraina Gjatë Dimrit",
-      "url": "https://aktuale.mk/nuk-ka-paqe-deri-ne-pranvere-shefi-i-cia-s-putin-mund-te-perballet-me-rezistence-te-forte-nga-ukraina-gjate-dimrit/",
-      "domain": "aktuale.mk",
-      "seendate": "20261206T160000Z",
-      "language": "Albanian",
-      "sourcecountry": "",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111591+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://avn.info.ve/turkiye-respalda-la-continuidad-del-dialogo-sobre-iran-en-el-foro-de-doha/",
-      "title": "Türkiye respalda continuidad del diálogo sobre Irán en Doha",
-      "url": "https://avn.info.ve/turkiye-respalda-la-continuidad-del-dialogo-sobre-iran-en-el-foro-de-doha/",
-      "domain": "avn.info.ve",
-      "seendate": "20261206T160000Z",
-      "language": "Spanish",
-      "sourcecountry": "Venezuela",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111593+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.agara.co.jp/article/722597",
-      "title": "【 THE MANZAI 】 今年の  たけし賞  が決定 「 本当に個性だよな 」： 紀伊民報AGARA｜和歌山県のニュースサイト",
-      "url": "https://www.agara.co.jp/article/722597",
-      "domain": "agara.co.jp",
-      "seendate": "20261206T160000Z",
-      "language": "Japanese",
-      "sourcecountry": "Japan",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111595+00:00",
-      "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -364,108 +154,10 @@
       "seendate": "20261206T160000Z",
       "language": "Romanian",
       "sourcecountry": "Romania",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111597+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967724+00:00",
       "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-      "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
-      "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
-      "domain": "theguardian.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111599+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://24-ore.com/lufta-kunder-krimit-ekologjik-policia-ngre-kallezime-penale-kunder-pese-personave-ne-tri-komuna/",
-      "title": "Lufta kundër krimit ekologjik , policia ngre kallëzime penale kundër pesë personave në tri komuna",
-      "url": "https://24-ore.com/lufta-kunder-krimit-ekologjik-policia-ngre-kallezime-penale-kunder-pese-personave-ne-tri-komuna/",
-      "domain": "24-ore.com",
-      "seendate": "20261206T160000Z",
-      "language": "Albanian",
-      "sourcecountry": "Albania",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111601+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.eluniverso.com/politica/elecciones/tce-extiende-por-15-meses-la-suspension-provisional-de-la-revolucion-ciudadana-nota/",
-      "title": "TCE extiende por 15 meses la suspensión provisional de la Revolución Ciudadana",
-      "url": "https://www.eluniverso.com/politica/elecciones/tce-extiende-por-15-meses-la-suspension-provisional-de-la-revolucion-ciudadana-nota/",
-      "domain": "eluniverso.com",
-      "seendate": "20261206T160000Z",
-      "language": "Spanish",
-      "sourcecountry": "Ecuador",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111603+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.tarunmitra.in/state/uttar-pradesh/keshav-will-now-compete-with-bsp-not-sp/article-175409",
-      "title": "सपा नहीं अब बसपा से होगा मुकाबला : केशव",
-      "url": "https://www.tarunmitra.in/state/uttar-pradesh/keshav-will-now-compete-with-bsp-not-sp/article-175409",
-      "domain": "tarunmitra.in",
-      "seendate": "20261206T160000Z",
-      "language": "Hindi",
-      "sourcecountry": "India",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111606+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.index.hr/vijesti/clanak/zelenski-tko-je-sef-putin-ili-trump/2865204.aspx?index_tid=1246684&index_ref=naslovnica_vijesti_ostalo_d_0",
-      "title": "Zelenski : Tko je šef , Putin ili Trump ?",
-      "url": "https://www.index.hr/vijesti/clanak/zelenski-tko-je-sef-putin-ili-trump/2865204.aspx?index_tid=1246684&index_ref=naslovnica_vijesti_ostalo_d_0",
-      "domain": "index.hr",
-      "seendate": "20261206T160000Z",
-      "language": "Croatian",
-      "sourcecountry": "Croatia",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111608+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://original.ifeng.com/c/8ydz1soMM8Z",
-      "title": "特斯拉辅助驾驶入华 ： 迟到七年落地 ， 实测暴露本土化短板",
-      "url": "https://original.ifeng.com/c/8ydz1soMM8Z",
-      "domain": "original.ifeng.com",
-      "seendate": "20261206T160000Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111610+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.dunmowbroadcast.co.uk/news/26780679.rare-cold-war-anti-aircraft-site-survives-essex/",
-      "title": "Rare Cold War anti - aircraft site survives in Essex",
-      "url": "https://www.dunmowbroadcast.co.uk/news/26780679.rare-cold-war-anti-aircraft-site-survives-essex/",
-      "domain": "dunmowbroadcast.co.uk",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111613+00:00",
-      "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -476,66 +168,24 @@
       "seendate": "20261206T160000Z",
       "language": "Romanian",
       "sourcecountry": "Romania",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111616+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967727+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
-      "id": "https://www.stcatharinesstandard.ca/news/world/inside-the-growing-fight-over-how-to-regulate-political-influencers/article_797943f8-e4a9-5fb4-af04-41cd258d8661.html",
-      "title": "Inside a growing fight over regulating political influencers",
-      "url": "https://www.stcatharinesstandard.ca/news/world/inside-the-growing-fight-over-how-to-regulate-political-influencers/article_797943f8-e4a9-5fb4-af04-41cd258d8661.html",
-      "domain": "stcatharinesstandard.ca",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "Canada",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111618+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.africanelections.org/news/gambia-election-2026-president-adama-barrow-takes-lead-as-vote-counting-continues/",
-      "title": "African Elections | Gambia Election 2026 : President Adama Barrow Takes Lead as Vote Counting Continues",
-      "url": "https://www.africanelections.org/news/gambia-election-2026-president-adama-barrow-takes-lead-as-vote-counting-continues/",
-      "domain": "africanelections.org",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "Ghana",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111619+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.orlandosentinel.com/2026/12/06/electric-aviation-is-taking-off-in-unexpected-ways/",
-      "title": "Electric aviation is taking off in unexpected ways",
-      "url": "https://www.orlandosentinel.com/2026/12/06/electric-aviation-is-taking-off-in-unexpected-ways/",
-      "domain": "orlandosentinel.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111621+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.nacion.com/el-mundo/israel-mata-al-jefe-militar-de-hamas-en-gaza/6AC5EQSUSNHULMLQVBDCME4QRE/story/",
-      "title": "Israel mata al jefe militar de Hamás en Gaza",
-      "url": "https://www.nacion.com/el-mundo/israel-mata-al-jefe-militar-de-hamas-en-gaza/6AC5EQSUSNHULMLQVBDCME4QRE/story/",
-      "domain": "nacion.com",
+      "id": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+      "title": "Charles Schumer , el líder de los demócratas en el Senado de EE UU , anuncia su retirada en 2028",
+      "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+      "domain": "elpais.com",
       "seendate": "20261206T160000Z",
       "language": "Spanish",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111623+00:00",
+      "sourcecountry": "Spain",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967731+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -546,262 +196,24 @@
       "seendate": "20261206T160000Z",
       "language": "English",
       "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111625+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967734+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
-      "id": "https://www.telemundochicago.com/noticias/eeuu/chuck-schumer-se-retirara-en-2028-tras-intento-de-destituirlo-como-lider-democrata-del-senado/2672896/",
-      "title": "Líder demócrata del Senado Chuck Schumer se retirará en 2028 – Telemundo Chicago",
-      "url": "https://www.telemundochicago.com/noticias/eeuu/chuck-schumer-se-retirara-en-2028-tras-intento-de-destituirlo-como-lider-democrata-del-senado/2672896/",
-      "domain": "telemundochicago.com",
-      "seendate": "20261206T160000Z",
-      "language": "Spanish",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111627+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.bild.de/news/wetter/wissenschaftler-rechnen-vor-schock-prognose-fuer-weisse-weihnachten-6b151b51a267554989bb938f",
-      "title": "Wissenschaftler rechnen vor : Der Traum von weißen Weihnachten schmilzt",
-      "url": "https://www.bild.de/news/wetter/wissenschaftler-rechnen-vor-schock-prognose-fuer-weisse-weihnachten-6b151b51a267554989bb938f",
-      "domain": "bild.de",
-      "seendate": "20261206T160000Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111628+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.1in.am/3787448.html",
-      "title": "Հրապարակվել են դեկտեմբերի 13 - ին կայանալիք տեղական ինքնակառավարման մարմինների ընտրությունների վերջնական ցուցակները",
-      "url": "https://www.1in.am/3787448.html",
-      "domain": "1in.am",
-      "seendate": "20261206T160000Z",
-      "language": "Armenian",
-      "sourcecountry": "Armenia",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111630+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.aqlame.com/node/44688",
-      "title": "اللاجئون الماليون في موريتانيا .. هل يتناسب الدعم الدولي مع حجم الأزمة ؟",
-      "url": "https://www.aqlame.com/node/44688",
-      "domain": "aqlame.com",
-      "seendate": "20261206T160000Z",
-      "language": "Arabic",
-      "sourcecountry": "Mauritania",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111632+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.dhakatimes24.com/2026/12/06/418511",
-      "title": "টঙ্গীর মাজার বস্তিতে অভিযান , ২৮ মাদকসেবী ও কারবারি গ্রেপ্তার",
-      "url": "https://www.dhakatimes24.com/2026/12/06/418511",
-      "domain": "dhakatimes24.com",
-      "seendate": "20261206T160000Z",
-      "language": "Bengali",
-      "sourcecountry": "Bangladesh",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111634+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.ceskenoviny.cz/zpravy/rusko-chysta-nove-utoky-chce-uplny-black-out-na-ukrajine-varoval-zelenskyj/2911598",
-      "title": "Rusko chystá nové útoky , chce úplný black - out na Ukrajině , varoval Zelenskyj",
-      "url": "https://www.ceskenoviny.cz/zpravy/rusko-chysta-nove-utoky-chce-uplny-black-out-na-ukrajine-varoval-zelenskyj/2911598",
-      "domain": "ceskenoviny.cz",
-      "seendate": "20261206T160000Z",
-      "language": "Czech",
-      "sourcecountry": "Czech Republic",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111636+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.tele.at/tv-programm/sendungen/123181/besseresser-die-wahrheit-uber-rugenwalder-muhle",
-      "title": "besseresser - Die Wahrheit über Rügenwalder Mühle ( Essen und Trinken ): Sonntag , 06 . 12 ., 16 : 30 , ZDFinfo",
-      "url": "https://www.tele.at/tv-programm/sendungen/123181/besseresser-die-wahrheit-uber-rugenwalder-muhle",
-      "domain": "tele.at",
-      "seendate": "20261206T160000Z",
-      "language": "German",
-      "sourcecountry": "Austria",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111638+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.tele.at/tv-programm/sendungen/122812/chinas-wilde-geheimnisse-das-legendare-wuyi-gebirge",
-      "title": "Chinas wilde Geheimnisse - Das legendäre Wuyi - Gebirge ( Land und Leute ): Sonntag , 06 . 12 ., 16 : 30 , WDR",
-      "url": "https://www.tele.at/tv-programm/sendungen/122812/chinas-wilde-geheimnisse-das-legendare-wuyi-gebirge",
-      "domain": "tele.at",
-      "seendate": "20261206T160000Z",
-      "language": "German",
-      "sourcecountry": "Austria",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111640+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.wypr.org/2026-12-06/ex-isis-fighter-rebuilds-his-life-in-the-u-s-supporters-say-he-deserves-second-chance",
-      "title": "Ex - ISIS fighter rebuilds his life in the U . S . Supporters say he deserves second chance",
-      "url": "https://www.wypr.org/2026-12-06/ex-isis-fighter-rebuilds-his-life-in-the-u-s-supporters-say-he-deserves-second-chance",
-      "domain": "wypr.org",
+      "id": "https://www.nigerianeye.com/2026/12/efcc-trains-225-code-of-conduct-bureau.html",
+      "title": "EFCC Trains 225 Code of Conduct Bureau Officers on Anti - Corruption , Investigations - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
+      "url": "https://www.nigerianeye.com/2026/12/efcc-trains-225-code-of-conduct-bureau.html",
+      "domain": "nigerianeye.com",
       "seendate": "20261206T160000Z",
       "language": "English",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111641+00:00",
+      "sourcecountry": "Nigeria",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967736+00:00",
       "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://kosciol.wiara.pl/doc/9988648.Meksyk-100-lat-po-Cristiadzie-biskupi-apeluja-o-pokoj",
-      "title": "Meksyk : 100 lat po „ Cristiadzie  biskupi apelują o pokój",
-      "url": "https://kosciol.wiara.pl/doc/9988648.Meksyk-100-lat-po-Cristiadzie-biskupi-apeluja-o-pokoj",
-      "domain": "kosciol.wiara.pl",
-      "seendate": "20261206T160000Z",
-      "language": "Polish",
-      "sourcecountry": "Poland",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111643+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.dhakatimes24.com/2026/12/06/418517",
-      "title": "এলপিজির মূল্য নির্ধারণ কমিটির কার্যক্রম ৬ মাসের জন্য স্থগিত",
-      "url": "https://www.dhakatimes24.com/2026/12/06/418517",
-      "domain": "dhakatimes24.com",
-      "seendate": "20261206T160000Z",
-      "language": "Bengali",
-      "sourcecountry": "Bangladesh",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111645+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.index.hr/magazin/clanak/zadarska-udruga-severini-mi-cemo-vam-reci-gdje-su-heroji-bili-i-gdje-su-danas/2865171.aspx?index_ref=homepage_comment_box_d&commentId=12654785",
-      "title": "Zadranke uputile otvoreno pismo Severini :  Heroje tražite na pogrešnim mjestima",
-      "url": "https://www.index.hr/magazin/clanak/zadarska-udruga-severini-mi-cemo-vam-reci-gdje-su-heroji-bili-i-gdje-su-danas/2865171.aspx?index_ref=homepage_comment_box_d&commentId=12654785",
-      "domain": "index.hr",
-      "seendate": "20261206T160000Z",
-      "language": "Croatian",
-      "sourcecountry": "Croatia",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111648+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://news.china.com/socialgd/10000169/20261206/50009618.html",
-      "title": "王楚钦 ： 中国队整体水平世界最强 决战日本队在即 _ 新闻频道 _ 中华网",
-      "url": "https://news.china.com/socialgd/10000169/20261206/50009618.html",
-      "domain": "news.china.com",
-      "seendate": "20261206T160000Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111650+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.wlz-online.de/nordhessen/84-jaehriger-laesst-ki-homberger-geschichte-bebildern-und-erntet-kritik-von-ki-94623341.html",
-      "title": "84 - Jähriger lässt KI Homberger Geschichte bebildern – und erntet Kritik von KI",
-      "url": "https://www.wlz-online.de/nordhessen/84-jaehriger-laesst-ki-homberger-geschichte-bebildern-und-erntet-kritik-von-ki-94623341.html",
-      "domain": "wlz-online.de",
-      "seendate": "20261206T160000Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111652+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.cinaradio.com/2026/12/06/chuck-schumer-will-not-seek-re-election-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
-      "title": "Chuck Schumer will not seek re - election in 2028 after bid to oust him as Senate Democratic leader",
-      "url": "https://www.cinaradio.com/2026/12/06/chuck-schumer-will-not-seek-re-election-in-2028-after-bid-to-oust-him-as-senate-democratic-leader/",
-      "domain": "cinaradio.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "India",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111654+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://news.china.com/socialgd/10000169/20261206/50009283.html",
-      "title": "杭州12月气温31°C 西湖边上演乱穿衣 冷暖交替频繁 _ 新闻频道 _ 中华网",
-      "url": "https://news.china.com/socialgd/10000169/20261206/50009283.html",
-      "domain": "news.china.com",
-      "seendate": "20261206T160000Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111656+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.netnewsledger.com/2026/12/06/snow-and-blowing-snow-threaten-northern-ontario-remote-communities-december-6-8/",
-      "title": "NetNewsLedger - Snow and blowing snow threaten Northern Ontario remote communities December 6 – 8",
-      "url": "https://www.netnewsledger.com/2026/12/06/snow-and-blowing-snow-threaten-northern-ontario-remote-communities-december-6-8/",
-      "domain": "netnewsledger.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "Canada",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111657+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://thestatesmanonline.com/police-arrest-three-suspects-in-killing-of-ghanaian-teenager-in-bronx/",
-      "title": "Police arrest three suspects in killing of Ghanaian teenager in Bronx – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-      "url": "https://thestatesmanonline.com/police-arrest-three-suspects-in-killing-of-ghanaian-teenager-in-bronx/",
-      "domain": "thestatesmanonline.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "Ghana",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111659+00:00",
-      "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -812,38 +224,10 @@
       "seendate": "20261206T160000Z",
       "language": "Nepali",
       "sourcecountry": "Nepal",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111661+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967738+00:00",
       "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.wisbechstandard.co.uk/news/national/26792820.one-specific-aspect-lucy-letby-convictions-investigated-met-police/",
-      "title": "One specific aspect  of Lucy Letby convictions being investigated by Met Police",
-      "url": "https://www.wisbechstandard.co.uk/news/national/26792820.one-specific-aspect-lucy-letby-convictions-investigated-met-police/",
-      "domain": "wisbechstandard.co.uk",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111663+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
-      "title": "Star Trek VI : The Undiscovered Country  at 35 : This Cold War allegory was a fitting send - off for the Enterprise crew",
-      "url": "https://www.space.com/entertainment/space-movies-shows/star-trek-vi-the-undiscovered-country-at-35-this-cold-war-allegory-was-a-fitting-send-off-for-the-enterprise-crew",
-      "domain": "space.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111665+00:00",
-      "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -854,52 +238,10 @@
       "seendate": "20261206T160000Z",
       "language": "Chinese",
       "sourcecountry": "China",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111666+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967741+00:00",
       "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.stourbridgenews.co.uk/news/national/26792820.one-specific-aspect-lucy-letby-convictions-investigated-met-police/",
-      "title": "One specific aspect  of Lucy Letby convictions being investigated by Met Police",
-      "url": "https://www.stourbridgenews.co.uk/news/national/26792820.one-specific-aspect-lucy-letby-convictions-investigated-met-police/",
-      "domain": "stourbridgenews.co.uk",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111668+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.cadena3.com/noticia/futbol/la-historia-de-di-maria-y-paredes-amigos-campeones-del-mundo-y-rivales-por-un-lugar-en-la-final_618790",
-      "title": "La historia de Di María y Paredes : amigos , campeones del mundo y rivales por un lugar en la final",
-      "url": "https://www.cadena3.com/noticia/futbol/la-historia-de-di-maria-y-paredes-amigos-campeones-del-mundo-y-rivales-por-un-lugar-en-la-final_618790",
-      "domain": "cadena3.com",
-      "seendate": "20261206T160000Z",
-      "language": "Spanish",
-      "sourcecountry": "Argentina",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111670+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.tmz.com/2026/12/06/alexandria-ocasio-cortez-praises-chuck-schumer-after-criticizing-him/",
-      "title": "AOC Heaps Praise on Chuck Schumer in Full U - Turn After Retirement News",
-      "url": "https://www.tmz.com/2026/12/06/alexandria-ocasio-cortez-praises-chuck-schumer-after-criticizing-him/",
-      "domain": "tmz.com",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111672+00:00",
-      "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -910,10 +252,10 @@
       "seendate": "20261206T160000Z",
       "language": "Indonesian",
       "sourcecountry": "Indonesia",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111675+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967743+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -924,10 +266,10 @@
       "seendate": "20261206T160000Z",
       "language": "English",
       "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111678+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967745+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -938,38 +280,10 @@
       "seendate": "20261206T160000Z",
       "language": "English",
       "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111680+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967748+00:00",
       "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.delfi.lt/naujienos/uzsienyje/skandalas-rusijos-kariuomeneje-pergales-fronte-dirbtinio-intelekto-darbas-120344167",
-      "title": "Rusijos kariuomenė klastoja „ pergales  fronte",
-      "url": "https://www.delfi.lt/naujienos/uzsienyje/skandalas-rusijos-kariuomeneje-pergales-fronte-dirbtinio-intelekto-darbas-120344167",
-      "domain": "delfi.lt",
-      "seendate": "20261206T160000Z",
-      "language": "Lithuanian",
-      "sourcecountry": "Lithuania",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111682+00:00",
-      "topics": [
-        "top"
-      ]
-    },
-    {
-      "id": "https://www.wxxinews.org/npr-news/2026-12-06/israeli-strike-kills-hamas-military-chief-in-gaza",
-      "title": "Israeli strike kills Hamas military chief in Gaza",
-      "url": "https://www.wxxinews.org/npr-news/2026-12-06/israeli-strike-kills-hamas-military-chief-in-gaza",
-      "domain": "wxxinews.org",
-      "seendate": "20261206T160000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111684+00:00",
-      "topics": [
-        "top"
+        "law"
       ]
     },
     {
@@ -980,80 +294,766 @@
       "seendate": "20261206T160000Z",
       "language": "Greek",
       "sourcecountry": "Greece",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111686+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967750+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
-      "id": "https://www.hojeemdia.com.br/sete-municipios-tem-eleic-es-suplementares-neste-domingo-1.1143584",
-      "title": "Sete municípios têm eleies suplementares neste domingo",
-      "url": "https://www.hojeemdia.com.br/sete-municipios-tem-eleic-es-suplementares-neste-domingo-1.1143584",
-      "domain": "hojeemdia.com.br",
+      "id": "https://www.ceskenoviny.cz/zpravy/zelenskyj-pricestoval-do-britanie-ocekava-posileni-spoluprace/2911599",
+      "title": "Zelenskyj přicestoval do Británie , očekává posílení spolupráce",
+      "url": "https://www.ceskenoviny.cz/zpravy/zelenskyj-pricestoval-do-britanie-ocekava-posileni-spoluprace/2911599",
+      "domain": "ceskenoviny.cz",
       "seendate": "20261206T160000Z",
-      "language": "Portuguese",
-      "sourcecountry": "Brazil",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111689+00:00",
+      "language": "Czech",
+      "sourcecountry": "Czech Republic",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967752+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
-      "id": "https://wajr.com/2026/12/06/85th-pearl-harbor-day-planned-monday-in-morgantown/",
-      "title": "85th Pearl Harbor Day planned Monday in Morgantown",
-      "url": "https://wajr.com/2026/12/06/85th-pearl-harbor-day-planned-monday-in-morgantown/",
-      "domain": "wajr.com",
+      "id": "https://www.wtol.com/article/news/politics/equality-toledo-makes-little-minute-pitch-to-governor-to-veto-house-bill-249-ohio-drag-queen/512-23416b9b-b20c-4c85-9b20-39641dbdd292",
+      "title": "Equality Toledo makes last - minute pitch to governor to veto House Bill 249",
+      "url": "https://www.wtol.com/article/news/politics/equality-toledo-makes-little-minute-pitch-to-governor-to-veto-house-bill-249-ohio-drag-queen/512-23416b9b-b20c-4c85-9b20-39641dbdd292",
+      "domain": "wtol.com",
       "seendate": "20261206T160000Z",
       "language": "English",
       "sourcecountry": "United States",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111691+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967754+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
-      "id": "https://www.agara.co.jp/article/722593",
-      "title": "『 豊臣兄弟 ！』 最終回予告にネット震える 「 遂に …」： 紀伊民報AGARA｜和歌山県のニュースサイト",
-      "url": "https://www.agara.co.jp/article/722593",
-      "domain": "agara.co.jp",
+      "id": "https://www.mainlinemedianews.com/2026/12/06/avalanche-escape-the-garden-with-ot-win-over-rangers/",
+      "title": "Avalanche escape the Garden with OT win over Rangers",
+      "url": "https://www.mainlinemedianews.com/2026/12/06/avalanche-escape-the-garden-with-ot-win-over-rangers/",
+      "domain": "mainlinemedianews.com",
       "seendate": "20261206T160000Z",
-      "language": "Japanese",
-      "sourcecountry": "Japan",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111693+00:00",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967756+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
-      "id": "https://www.bild.de/regional/rheinland-pfalz/baeckerei-kette-in-der-weihnachtszeit-insolvent-chef-sorgt-sich-um-mitarbeiter-6b13ebabd08af517bfabef58",
-      "title": "Bäckerei - Kette in der Weihnachtszeit insolvent : Chef sorgt sich um Mitarbeiter",
-      "url": "https://www.bild.de/regional/rheinland-pfalz/baeckerei-kette-in-der-weihnachtszeit-insolvent-chef-sorgt-sich-um-mitarbeiter-6b13ebabd08af517bfabef58",
-      "domain": "bild.de",
+      "id": "https://www.stcatharinesstandard.ca/opinion/contributors/this-contradiction-might-make-canada-a-laughing-stock-but-i-m-willing-to-live-with-it/article_032a015a-2bcb-5777-a5f5-bd1a8934a68e.html",
+      "title": "Contradictions in Canada constitution make it work",
+      "url": "https://www.stcatharinesstandard.ca/opinion/contributors/this-contradiction-might-make-canada-a-laughing-stock-but-i-m-willing-to-live-with-it/article_032a015a-2bcb-5777-a5f5-bd1a8934a68e.html",
+      "domain": "stcatharinesstandard.ca",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967759+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.blitzquotidiano.it/economia/benzina-e-diesel-rischio-nuovi-rincari-nel-2027-quanto-potrebbe-costare-un-pieno-con-lets2-3812242/",
+      "title": "Benzina e diesel , rischio nuovi rincari nel 2027 : quanto potrebbe costare un pieno con l  Ets2",
+      "url": "https://www.blitzquotidiano.it/economia/benzina-e-diesel-rischio-nuovi-rincari-nel-2027-quanto-potrebbe-costare-un-pieno-con-lets2-3812242/",
+      "domain": "blitzquotidiano.it",
+      "seendate": "20261206T160000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967761+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.thecourier.com.au/story/9404075/democrat-senate-leader-chuck-schumer-to-retire-in-2028/",
+      "title": "Democrat Senate leader Chuck Schumer to retire in 2028",
+      "url": "https://www.thecourier.com.au/story/9404075/democrat-senate-leader-chuck-schumer-to-retire-in-2028/",
+      "domain": "thecourier.com.au",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "Australia",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967763+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.desteptarea.ro/masinile-parcate-neregulamentar-in-bacau-vor-putea-fi-ridicate-recuperarea-unui-autoturism-ar-putea-costa-1-094-de-lei-fara-amenda/",
+      "title": "Mașinile parcate neregulamentar în Bacău vor putea fi ridicate . Recuperarea unui autoturism ar putea costa 1 . 094 de lei , fără amendă",
+      "url": "https://www.desteptarea.ro/masinile-parcate-neregulamentar-in-bacau-vor-putea-fi-ridicate-recuperarea-unui-autoturism-ar-putea-costa-1-094-de-lei-fara-amenda/",
+      "domain": "desteptarea.ro",
+      "seendate": "20261206T160000Z",
+      "language": "Romanian",
+      "sourcecountry": "Romania",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967769+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://time.mk/ai/8288456a39/mk/",
+      "title": "Time . ai",
+      "url": "https://time.mk/ai/8288456a39/mk/",
+      "domain": "time.mk",
+      "seendate": "20261206T160000Z",
+      "language": "Macedonian",
+      "sourcecountry": "Macedonia",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967771+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.delfi.lt/projektai/pulsas/demokratija/del-valdzios-purvini-zaidimai-esame-politines-kovos-irankiai-120342030",
+      "title": "2027 m . rinkimai : jautrios temos ir politikų manipuliacijos",
+      "url": "https://www.delfi.lt/projektai/pulsas/demokratija/del-valdzios-purvini-zaidimai-esame-politines-kovos-irankiai-120342030",
+      "domain": "delfi.lt",
+      "seendate": "20261206T160000Z",
+      "language": "Lithuanian",
+      "sourcecountry": "Lithuania",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967773+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://news.ltn.com.tw/news/world/breakingnews/5664967",
+      "title": "傳獄方預演黎智英獄中 「 後事 」 英國會議員致函李家超要求探視 - 國際",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5664967",
+      "domain": "news.ltn.com.tw",
+      "seendate": "20261206T160000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967776+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.chicagotribune.com/2026/12/06/chicago-bears-stadium-saga-mlb-lockout/",
+      "title": "Column : Drama in Chicago Bears stadium saga never really ends",
+      "url": "https://www.chicagotribune.com/2026/12/06/chicago-bears-stadium-saga-mlb-lockout/",
+      "domain": "chicagotribune.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967778+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.setn.com/news/1950660",
+      "title": "傳獄方預演黎智英身亡處置 英國會議員致函李家超要求探視 | 國際 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1950660",
+      "domain": "setn.com",
+      "seendate": "20261206T160000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967780+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wtol.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "url": "https://www.wtol.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "domain": "wtol.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967783+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.setn.com/news/1950634",
+      "title": "CNN ： 中企名列美國黑名單 疑仍靠輝達晶片訓練AI模型 | 財經 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1950634",
+      "domain": "setn.com",
+      "seendate": "20261206T160000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967785+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.stcatharinesstandard.ca/opinion/columnists/voters-trust-mark-carney-now-he-s-asking-them-to-double-down/article_58d103cf-815b-5718-abeb-c73c8ddf6e06.html",
+      "title": "Voters trust Mark Carney . Now he wants them to double down",
+      "url": "https://www.stcatharinesstandard.ca/opinion/columnists/voters-trust-mark-carney-now-he-s-asking-them-to-double-down/article_58d103cf-815b-5718-abeb-c73c8ddf6e06.html",
+      "domain": "stcatharinesstandard.ca",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967787+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.jpost.com/middle-east/iran-news/article-917280",
+      "title": "Marking one year since death of Koshrow Alikordi , Iranian human rights lawyer",
+      "url": "http://www.jpost.com/middle-east/iran-news/article-917280",
+      "domain": "jpost.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "Israel",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967790+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.europapress.es/nacional/noticia-congreso-senado-celebran-constitucion-sanchez-armengol-despedida-pp-vox-hablando-prudencia-20261206145232.html",
+      "title": "Congreso y Senado celebran la Constitución con Sánchez y Armengol de despedida y el PP y Vox hablando de  prudencia",
+      "url": "https://www.europapress.es/nacional/noticia-congreso-senado-celebran-constitucion-sanchez-armengol-despedida-pp-vox-hablando-prudencia-20261206145232.html",
+      "domain": "europapress.es",
+      "seendate": "20261206T160000Z",
+      "language": "Spanish",
+      "sourcecountry": "Spain",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967792+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.in.gr/2026/12/06/world/kypros-ekloges-sta-katexomena-oi-tourkokyprioi-psifizoun-vouleytes-kai-dimarxous/",
+      "title": "Κύπρος : Εκλογές στα κατεχόμενα - Οι Τουρκοκύπριοι ψηφίζουν « βουλευτές » και « δημάρχους »",
+      "url": "https://www.in.gr/2026/12/06/world/kypros-ekloges-sta-katexomena-oi-tourkokyprioi-psifizoun-vouleytes-kai-dimarxous/",
+      "domain": "in.gr",
+      "seendate": "20261206T160000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967794+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://cbn.globo.com/politica/noticia/2026/12/06/gilmar-mendes-propoe-mudanca-no-regimento-do-stf-para-levar-acoes-ao-plenario.ghtml",
+      "title": "Gilmar Mendes propõe que plenário julgue aes quando houver ministros impedidos ou suspeitos",
+      "url": "https://cbn.globo.com/politica/noticia/2026/12/06/gilmar-mendes-propoe-mudanca-no-regimento-do-stf-para-levar-acoes-ao-plenario.ghtml",
+      "domain": "cbn.globo.com",
+      "seendate": "20261206T160000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967797+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.24heures.ch/iran-les-femmes-peuvent-desormais-obtenir-le-permis-moto-256550834182",
+      "title": "Iran : les femmes peuvent désormais obtenir le permis moto",
+      "url": "https://www.24heures.ch/iran-les-femmes-peuvent-desormais-obtenir-le-permis-moto-256550834182",
+      "domain": "24heures.ch",
+      "seendate": "20261206T160000Z",
+      "language": "French",
+      "sourcecountry": "Switzerland",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967799+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.euro2day.gr/news/politics/article/2383481/gerapetriths-h-ellada-enishyei-tis-symmahies-ths-k.html",
+      "title": "Γεραπετρίτης : Η Ελλάδα ενισχύει τις συμμαχίες της και την αποτρεπτική της ισχύ",
+      "url": "https://www.euro2day.gr/news/politics/article/2383481/gerapetriths-h-ellada-enishyei-tis-symmahies-ths-k.html",
+      "domain": "euro2day.gr",
+      "seendate": "20261206T160000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967801+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.israelnationalnews.com/news/437977",
+      "title": "Eisenkot weighs mandate extension as haredi talks remain unresolved",
+      "url": "https://www.israelnationalnews.com/news/437977",
+      "domain": "israelnationalnews.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "Israel",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967803+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.tarunmitra.in/state/modi-will-find-a-permanent-solution-to-the-tradition-of/article-175417",
+      "title": "मुरुगन पहाड़ी पर दीप जलाने की परंपरा का निकालेंगे स्थायी समाधान : मोदी",
+      "url": "https://www.tarunmitra.in/state/modi-will-find-a-permanent-solution-to-the-tradition-of/article-175417",
+      "domain": "tarunmitra.in",
+      "seendate": "20261206T160000Z",
+      "language": "Hindi",
+      "sourcecountry": "India",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967806+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.legallyindia.com/Blogs/Entry/in-the-case-of-an-idiot-html/",
+      "title": "In the case of an IDIOT",
+      "url": "https://www.legallyindia.com/Blogs/Entry/in-the-case-of-an-idiot-html/",
+      "domain": "legallyindia.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "India",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967808+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.portfolio.hu/gazdasag/20261206/a-parlamenti-munka-kilencven-szazaleka-nem-latszik-a-kamerakon-tiszas-kepviselo-a-frakcioulesekrol-a-lex-kubatovrol-es-szijjarto-peter-kicsekkolasarol-881280",
+      "title": "„ A parlamenti munka kilencven százaléka nem látszik a kamerákon  – tiszás képviselő a frakcilésekről , a Lex - Kubatovról és Szijjártó Péter kicsekkolásról",
+      "url": "https://www.portfolio.hu/gazdasag/20261206/a-parlamenti-munka-kilencven-szazaleka-nem-latszik-a-kamerakon-tiszas-kepviselo-a-frakcioulesekrol-a-lex-kubatovrol-es-szijjarto-peter-kicsekkolasarol-881280",
+      "domain": "portfolio.hu",
+      "seendate": "20261206T160000Z",
+      "language": "Hungarian",
+      "sourcecountry": "Hungary",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967810+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://800wvhu.iheart.com/content/2026-12-06-nyt-senator-schumer-will-not-seek-re-election-in-2028/",
+      "title": "NYT : Senator Schumer Will Not Seek Re - Election In 2028",
+      "url": "https://800wvhu.iheart.com/content/2026-12-06-nyt-senator-schumer-will-not-seek-re-election-in-2028/",
+      "domain": "800wvhu.iheart.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967814+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.aol.com/articles/attorney-general-todd-blanche-says-151046000.html",
+      "title": "Attorney general Todd Blanche says he hasnt seen evidence that Nvidia CEO Jensen Huang committed crimes after tense congressional hearing",
+      "url": "https://www.aol.com/articles/attorney-general-todd-blanche-says-151046000.html",
+      "domain": "aol.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967816+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://24tv.ua/economy/spetspensiyi-ukrayini-urizhut-komu-zmenshat-viplati-1-sichnya_n3221054",
+      "title": "Спецпенсії в Україні уріжуть - кому зменшать виплати з 1 січня 2027 року",
+      "url": "https://24tv.ua/economy/spetspensiyi-ukrayini-urizhut-komu-zmenshat-viplati-1-sichnya_n3221054",
+      "domain": "24tv.ua",
+      "seendate": "20261206T160000Z",
+      "language": "Ukrainian",
+      "sourcecountry": "Ukraine",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967819+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
+      "title": "Statistically , President Donald Trump Tariffs Are Failing the U . S . Economy and Stock Market",
+      "url": "https://www.fool.com/investing/2026/12/06/statistically-president-donald-trump-tariffs-are-failing-the-us-economy-and-stock-market/",
+      "domain": "fool.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967821+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-100.html",
+      "title": "Magdeburg - So läuft die Ministerpräsidentenwahl in Sachsen - Anhalt ab",
+      "url": "https://www.deutschlandfunk.de/so-laeuft-die-ministerpraesidentenwahl-in-sachsen-anhalt-ab-100.html",
+      "domain": "deutschlandfunk.de",
       "seendate": "20261206T160000Z",
       "language": "German",
       "sourcecountry": "Germany",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111695+00:00",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967823+00:00",
       "topics": [
-        "top"
+        "law"
       ]
     },
     {
-      "id": "https://www.herefordtimes.com/news/26788869.eight-sas-missions-exposed-soldiers-extreme-danger/",
-      "title": "Eight SAS missions that exposed soldiers to extreme danger",
-      "url": "https://www.herefordtimes.com/news/26788869.eight-sas-missions-exposed-soldiers-extreme-danger/",
-      "domain": "herefordtimes.com",
+      "id": "https://hotnews.ro/reactii-dupa-demisia-ministrului-energiei-mos-nicolae-a-inceput-sa-imparta-nuieluse-ministrii-independenti-sunt-legati-la-maini-2423847",
+      "title": "Reacții după demisia ministrului Energiei . „ Moș Nicolae a început să împartă nuielușe . „ Miniștrii independenți sunt legați la mâini",
+      "url": "https://hotnews.ro/reactii-dupa-demisia-ministrului-energiei-mos-nicolae-a-inceput-sa-imparta-nuieluse-ministrii-independenti-sunt-legati-la-maini-2423847",
+      "domain": "hotnews.ro",
+      "seendate": "20261206T160000Z",
+      "language": "Romanian",
+      "sourcecountry": "Romania",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967826+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://leftlanenews.com/tesla-fsd-belgium-speeding-cyclists-signs/3738/",
+      "title": "Belgian test finds Tesla FSD speeding and misreading signs",
+      "url": "https://leftlanenews.com/tesla-fsd-belgium-speeding-cyclists-signs/3738/",
+      "domain": "leftlanenews.com",
       "seendate": "20261206T160000Z",
       "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "top",
-      "fetched_at": "2026-12-06T20:30:23.111697+00:00",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967828+00:00",
       "topics": [
-        "top"
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.cna.com.tw:443/news/aopl/202612060189.aspx",
+      "title": "伊朗首度准許女性考機車駕照 但上路仍得戴頭巾 | 國際",
+      "url": "https://www.cna.com.tw:443/news/aopl/202612060189.aspx",
+      "domain": "cna.com.tw",
+      "seendate": "20261206T160000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967830+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.haitilibre.com/article-49053-haiti-flash-un-haitiano-americain-du-sud-de-la-floride-condamne-pour-trafic-d-armes-a-feu-vers-haiti.html",
+      "title": "Haïti - FLASH : Un Haïtiano - américain du Sud de la Floride condamné pour trafic darmes à feu vers Haïti - HaitiLibre . com : Toutes les nouvelles dHaiti 7 / 7",
+      "url": "https://www.haitilibre.com/article-49053-haiti-flash-un-haitiano-americain-du-sud-de-la-floride-condamne-pour-trafic-d-armes-a-feu-vers-haiti.html",
+      "domain": "haitilibre.com",
+      "seendate": "20261206T160000Z",
+      "language": "French",
+      "sourcecountry": "Haiti",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967832+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://mignews.com/news/economics/skolko-zarabatyvaet-binyamin-netaniyagu-i-deputaty-knesseta.html",
+      "title": "Сколько зарабатывает Биньямин Нетаниягу и депутаты Кнессета",
+      "url": "http://mignews.com/news/economics/skolko-zarabatyvaet-binyamin-netaniyagu-i-deputaty-knesseta.html",
+      "domain": "mignews.com",
+      "seendate": "20261206T160000Z",
+      "language": "Russian",
+      "sourcecountry": "",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967835+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.noticiasnet.com.ar/noticias/2026/12/04/238208-aplicaciones-para-taxis-en-viedma-cuales-son-las-condiciones-que-deberan-cumplir-para-operar",
+      "title": "Aplicaciones para taxis en Viedma : cuáles son las condiciones que deberán cumplir para operar",
+      "url": "https://www.noticiasnet.com.ar/noticias/2026/12/04/238208-aplicaciones-para-taxis-en-viedma-cuales-son-las-condiciones-que-deberan-cumplir-para-operar",
+      "domain": "noticiasnet.com.ar",
+      "seendate": "20261206T160000Z",
+      "language": "Spanish",
+      "sourcecountry": "Argentina",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967837+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.auraavis.no/skjebnedag-for-budsjettforhandlingene-storre-vilje-til-a-komme-til-enighet-i-dag/s/80-5-28552",
+      "title": "Nyheter , Budsjett | Skjebnedag for budsjettforhandlingene : – Større vilje til å komme til enighet i dag",
+      "url": "https://www.auraavis.no/skjebnedag-for-budsjettforhandlingene-storre-vilje-til-a-komme-til-enighet-i-dag/s/80-5-28552",
+      "domain": "auraavis.no",
+      "seendate": "20261206T160000Z",
+      "language": "Norwegian",
+      "sourcecountry": "Norway",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967840+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.hs.fi/helsinki/art-2000012449563.html",
+      "title": "Helsinki ilman natseja - kulkue lähti Narinkkatorilta :  Ei natseja Helsinkiin , ei natseja minnekn",
+      "url": "https://www.hs.fi/helsinki/art-2000012449563.html",
+      "domain": "hs.fi",
+      "seendate": "20261206T160000Z",
+      "language": "Finnish",
+      "sourcecountry": "Finland",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967843+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.jpost.com/middle-east/article-917271",
+      "title": "Hezbollah supporters target politician home amid riots that wounded over 80",
+      "url": "http://www.jpost.com/middle-east/article-917271",
+      "domain": "jpost.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "Israel",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967847+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.cna.com.tw:443/news/acn/202612060193.aspx",
+      "title": "陸股公司大股東占用資金近千億元 中國官方令歸還 | 兩岸",
+      "url": "https://www.cna.com.tw:443/news/acn/202612060193.aspx",
+      "domain": "cna.com.tw",
+      "seendate": "20261206T160000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967849+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://news.china.com/socialgd/10000169/20261206/50009237.html",
+      "title": "李在明回忆戒严 ： 妻子哭着开车送他 危难时刻国民响应号召 _ 新闻频道 _ 中华网",
+      "url": "https://news.china.com/socialgd/10000169/20261206/50009237.html",
+      "domain": "news.china.com",
+      "seendate": "20261206T160000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967851+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.bangla.24livenewspaper.com/post-164625",
+      "title": "রাজনৈতিক উত্থান - পতন ছাপিয়ে বাংলাদেশ - ভারত মৈত্রী ঊর্ধ্বমুখী - 24 Live Newspaper",
+      "url": "https://www.bangla.24livenewspaper.com/post-164625",
+      "domain": "bangla.24livenewspaper.com",
+      "seendate": "20261206T160000Z",
+      "language": "Bengali",
+      "sourcecountry": "Bangladesh",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967856+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wthr.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "title": "Sen . Chuck Schumer , longtime leader of Senate Democrats , will not seek reelection in 2028",
+      "url": "https://www.wthr.com/article/news/nation-world/senator-chuck-schumer-retirement-new-york-times-report/507-44e971f1-0169-453d-919b-000e8bcfadfc",
+      "domain": "wthr.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967858+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.jpost.com/middle-east/article-917276",
+      "title": "Hezbollah escalates as all eyes fall on Lebanon next moves",
+      "url": "http://www.jpost.com/middle-east/article-917276",
+      "domain": "jpost.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "Israel",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967860+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://kdhnews.com/news/world/le-pen-meets-meloni-in-rome-as-europes-conservatives-and-far-right-weigh-their-next/article_1d627b64-7e7e-53d2-baa5-43e4e01fc041.html",
+      "title": "Le Pen meets Meloni in Rome as Europe conservatives and far - right weigh their next moves",
+      "url": "https://kdhnews.com/news/world/le-pen-meets-meloni-in-rome-as-europes-conservatives-and-far-right-weigh-their-next/article_1d627b64-7e7e-53d2-baa5-43e4e01fc041.html",
+      "domain": "kdhnews.com",
+      "seendate": "20261206T160000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967863+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.shikoku-np.co.jp/national/political/article.aspx?id=20261206000510",
+      "title": "政治資金報告書 、 ８割が紙提出 ／ 衆参議員 、 オンライン低迷 | 全国ニュース",
+      "url": "http://www.shikoku-np.co.jp/national/political/article.aspx?id=20261206000510",
+      "domain": "shikoku-np.co.jp",
+      "seendate": "20261206T160000Z",
+      "language": "Japanese",
+      "sourcecountry": "Japan",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967867+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www1.folha.uol.com.br/colunas/ana-cristina-rosa/2026/12/mulher-negra-no-stf-e-reparacao-e-justica-historica.shtml",
+      "title": "Mulher negra no STF é reparao e justiça histórica - 06 / 12 / 2026 - Ana Cristina Rosa",
+      "url": "https://www1.folha.uol.com.br/colunas/ana-cristina-rosa/2026/12/mulher-negra-no-stf-e-reparacao-e-justica-historica.shtml",
+      "domain": "folha.uol.com.br",
+      "seendate": "20261206T160000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967869+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://emtempo.com.br/614624/pais-e-mundo/bolsonaro-recebe-alta-internacao-pneumonia-obstrucao-intestinal/",
+      "title": "Bolsonaro recebe alta após 16 dias internado por obstruo intestinal e pneumonia",
+      "url": "https://emtempo.com.br/614624/pais-e-mundo/bolsonaro-recebe-alta-internacao-pneumonia-obstrucao-intestinal/",
+      "domain": "emtempo.com.br",
+      "seendate": "20261206T160000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967871+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wlz-online.de/politik/trumps-stabschef-miller-wie-er-uralte-gesetze-reaktiviert-zr-94625396.html",
+      "title": "Trumps Stabschef Miller : Wie er uralte Gesetze reaktiviert",
+      "url": "https://www.wlz-online.de/politik/trumps-stabschef-miller-wie-er-uralte-gesetze-reaktiviert-zr-94625396.html",
+      "domain": "wlz-online.de",
+      "seendate": "20261206T160000Z",
+      "language": "German",
+      "sourcecountry": "Germany",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967873+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://piter.tv/event/_individualnie_genopreparati_v_rf/",
+      "title": "В России в 2028 году разрешат индивидуальные генотерапевтические препараты",
+      "url": "https://piter.tv/event/_individualnie_genopreparati_v_rf/",
+      "domain": "piter.tv",
+      "seendate": "20261206T160000Z",
+      "language": "Russian",
+      "sourcecountry": "Russia",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967876+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.hna.de/politik/trumps-stabschef-miller-wie-er-uralte-gesetze-reaktiviert-zr-94625396.html",
+      "title": "Trumps Stabschef Miller : Wie er uralte Gesetze reaktiviert",
+      "url": "https://www.hna.de/politik/trumps-stabschef-miller-wie-er-uralte-gesetze-reaktiviert-zr-94625396.html",
+      "domain": "hna.de",
+      "seendate": "20261206T160000Z",
+      "language": "German",
+      "sourcecountry": "Germany",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967878+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.dhakatimes24.com/2026/12/06/418509",
+      "title": "ইট ভেঙে , দিনমজুরি করে পড়াশোনা , ঢাবি শিক্ষার্থীর পাশে ছাত্রদল নেতা তারিক",
+      "url": "https://www.dhakatimes24.com/2026/12/06/418509",
+      "domain": "dhakatimes24.com",
+      "seendate": "20261206T160000Z",
+      "language": "Bengali",
+      "sourcecountry": "Bangladesh",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967880+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.infobae.com/deportes/2026/12/06/el-escandalo-que-involucra-a-una-figura-del-tenis-por-participar-de-una-exhibicion-cuando-lo-tenia-prohibido/",
+      "title": "El escándalo que involucra a una figura del tenis por participar de una exhibición cuando lo tenía prohibido",
+      "url": "https://www.infobae.com/deportes/2026/12/06/el-escandalo-que-involucra-a-una-figura-del-tenis-por-participar-de-una-exhibicion-cuando-lo-tenia-prohibido/",
+      "domain": "infobae.com",
+      "seendate": "20261206T160000Z",
+      "language": "Spanish",
+      "sourcecountry": "Argentina",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967882+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://navbharattimes.indiatimes.com/india/manish-tewari-papa-is-back-bjp-missing-mp-poster-row-chandigarh/articleshow/136503279.cms",
+      "title": "पापा इज बैक , BJP के  लापता सांसद  वाले पोस्टर पर कांग्रेस सांसद मनीष तिवारी का करारा पलटवार",
+      "url": "https://navbharattimes.indiatimes.com/india/manish-tewari-papa-is-back-bjp-missing-mp-poster-row-chandigarh/articleshow/136503279.cms",
+      "domain": "navbharattimes.indiatimes.com",
+      "seendate": "20261206T160000Z",
+      "language": "Hindi",
+      "sourcecountry": "India",
+      "topic": "law",
+      "fetched_at": "2026-12-07T08:09:56.967885+00:00",
+      "topics": [
+        "law"
       ]
     }
   ]
