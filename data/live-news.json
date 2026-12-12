@@ -1,9 +1,1811 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:06:08.142257+00:00",
+  "generated_at": "2026-12-12T09:35:00.186225+00:00",
   "provider": "GDELT DOC API",
   "window": "rolling 7 days",
   "notice": "Discovery feed only; not exhaustive or independently fact-checked.",
-  "article_count": 0,
-  "articles": []
+  "article_count": 127,
+  "articles": [
+    {
+      "id": "https://www.chinatimes.com/realtimenews/20261212002070-260407",
+      "title": "驗票追回逾120票 張峻律師團揪4大選務異常 19日前提選舉無效 - 政治",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002070-260407",
+      "domain": "chinatimes.com",
+      "seendate": "20261212T083000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204267+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.segye.com:443/newsView/20261209519948",
+      "title": "로봇 병사에 드론항모까지 … 전장에도 中  AI 굴기  [ 세계는 지금 ]",
+      "url": "https://www.segye.com:443/newsView/20261209519948",
+      "domain": "segye.com",
+      "seendate": "20261212T083000Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204290+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.inewsgr.com/27/nikos-leventis-kaneis-den-eide-tipota-sto-251-gna--ta-kena-sto-porisma-tis-ede-gia-ton-thanato-tou-kai-ta-anapantita-erotimata.htm",
+      "title": "Νίκος Λεβέντης : Κανείς δεν είδε τίποτα στο 251 ΓΝΑ – Τα κενά στο πόρισμα της ΕΔΕ για τον θάνατό του και τα αναπάντητα ερωτήματα",
+      "url": "https://www.inewsgr.com/27/nikos-leventis-kaneis-den-eide-tipota-sto-251-gna--ta-kena-sto-porisma-tis-ede-gia-ton-thanato-tou-kai-ta-anapantita-erotimata.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261212T083000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204294+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.mersinhaber.com/haber-mersinde-yasa-disi-bahis-operasyonunda-4-hakem-ve-13-futbolcu-tutuklandi/874368",
+      "title": "Mersinde Yasa Dışı Bahis Operasyonunda 4 Hakem ve 13 Futbolcu Tutuklandı",
+      "url": "https://www.mersinhaber.com/haber-mersinde-yasa-disi-bahis-operasyonunda-4-hakem-ve-13-futbolcu-tutuklandi/874368",
+      "domain": "mersinhaber.com",
+      "seendate": "20261212T083000Z",
+      "language": "Turkish",
+      "sourcecountry": "Turkey",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204296+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.dimokratiki.gr/12-12-2026/venizelos-gia-skandalo-ypoklopon-sovaro-zitima-tapinosis-ke-exeftelismou-ton-dikastikon-archon/",
+      "title": "Βενιζέλος για σκάνδαλο υποκλοπών : « Σοβαρό ζήτημα ταπείνωσης και εξευτελισμού των δικαστικών αρχών »",
+      "url": "https://www.dimokratiki.gr/12-12-2026/venizelos-gia-skandalo-ypoklopon-sovaro-zitima-tapinosis-ke-exeftelismou-ton-dikastikon-archon/",
+      "domain": "dimokratiki.gr",
+      "seendate": "20261212T083000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204298+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.ettoday.net/news/20261212/3287693.htm",
+      "title": "北市議會龍頭之爭添變數 ！ 有綠白合 ？ 林亮君 ： 保有在野合作彈性",
+      "url": "https://www.ettoday.net/news/20261212/3287693.htm",
+      "domain": "ettoday.net",
+      "seendate": "20261212T083000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204300+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://news.yam.md/ro/story/96913532",
+      "title": "Cât pot datora la facturi beneficiarii de compensații fără să riște deconectarea iarna ?",
+      "url": "https://news.yam.md/ro/story/96913532",
+      "domain": "news.yam.md",
+      "seendate": "20261212T083000Z",
+      "language": "Romanian",
+      "sourcecountry": "",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204303+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.hurhaber.com/gundem-haberleri/ticaret-ile-kultur-ve-turizm-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi-524267",
+      "title": "Ticaret ile Kültür ve Turizm bakanlıklarının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
+      "url": "https://www.hurhaber.com/gundem-haberleri/ticaret-ile-kultur-ve-turizm-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi-524267",
+      "domain": "hurhaber.com",
+      "seendate": "20261212T083000Z",
+      "language": "Turkish",
+      "sourcecountry": "Turkey",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204304+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.mersinhaber.com/haber-mersin-merkezli-25-ilde-dev-yasa-disi-bahis-operasyonu-13-futbolcu-ve-4-hakem-dahil-43-tutuklama/874469",
+      "title": "Mersin Merkezli 25 İlde Dev Yasa Dışı Bahis Operasyonu : 13 Futbolcu ve 4 Hakem Dahil 43 Tutuklama",
+      "url": "https://www.mersinhaber.com/haber-mersin-merkezli-25-ilde-dev-yasa-disi-bahis-operasyonu-13-futbolcu-ve-4-hakem-dahil-43-tutuklama/874469",
+      "domain": "mersinhaber.com",
+      "seendate": "20261212T083000Z",
+      "language": "Turkish",
+      "sourcecountry": "Turkey",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204306+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.laprovence.com/article/culture-loisirs/2141616890300915/miss-france-2027-plusieurs-epreuves-un-top-12-designe-mode-de-scrutin-comment-se-deroule-le-concours",
+      "title": "Miss France 2027 : plusieurs épreuves , un top 12 désigné , mode de scrutin ... comment se déroule le concours",
+      "url": "https://www.laprovence.com/article/culture-loisirs/2141616890300915/miss-france-2027-plusieurs-epreuves-un-top-12-designe-mode-de-scrutin-comment-se-deroule-le-concours",
+      "domain": "laprovence.com",
+      "seendate": "20261212T083000Z",
+      "language": "French",
+      "sourcecountry": "France",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204307+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.leaderlive.co.uk/news/26809493.flintshire-man-fined-drink-driving-possessing-drug/",
+      "title": "Flintshire man fined after drink - driving and possessing drug",
+      "url": "https://www.leaderlive.co.uk/news/26809493.flintshire-man-fined-drink-driving-possessing-drug/",
+      "domain": "leaderlive.co.uk",
+      "seendate": "20261212T083000Z",
+      "language": "English",
+      "sourcecountry": "United Kingdom",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204309+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://news.yam.md/ro/story/96913552",
+      "title": "Rusia propune un schimb masiv de prizonieri cu Ucraina înainte de sărbătorile de iarnă",
+      "url": "https://news.yam.md/ro/story/96913552",
+      "domain": "news.yam.md",
+      "seendate": "20261212T083000Z",
+      "language": "Romanian",
+      "sourcecountry": "",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204312+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.news1.co.il/Archive/001-D-527742-00.html",
+      "title": "News1 | גל ברכות חם ללפיד בעולם עם סיום עידן נתניהו - סיכם להיפגש עם רוביו והוזמן לאמירויות",
+      "url": "https://www.news1.co.il/Archive/001-D-527742-00.html",
+      "domain": "news1.co.il",
+      "seendate": "20261212T083000Z",
+      "language": "Hebrew",
+      "sourcecountry": "Israel",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204314+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.yourlocalguardian.co.uk/news/national/26812532.killing-unitedhealthcare-executive-like-act-terrorism-say-prosecutors/",
+      "title": "Killing of UnitedHealthcare executive  like act of terrorism , say prosecutors",
+      "url": "https://www.yourlocalguardian.co.uk/news/national/26812532.killing-unitedhealthcare-executive-like-act-terrorism-say-prosecutors/",
+      "domain": "yourlocalguardian.co.uk",
+      "seendate": "20261212T083000Z",
+      "language": "English",
+      "sourcecountry": "United Kingdom",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204315+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.rbc.ua/rus/news/ssha-dopuskayut-bilsh-masshtabnu-mirnu-ugodu-1797053509.html",
+      "title": "Перемир  я між Україною та Росією - Вітакер натякнув на мирну угоду",
+      "url": "https://www.rbc.ua/rus/news/ssha-dopuskayut-bilsh-masshtabnu-mirnu-ugodu-1797053509.html",
+      "domain": "rbc.ua",
+      "seendate": "20261212T083000Z",
+      "language": "Ukrainian",
+      "sourcecountry": "Ukraine",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204317+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.epochtimes.com/b5/26/12/12/n14905607.htm",
+      "title": "走近新任白宮新聞祕書 ：「 鬥士 」 邁克 · 沃爾茲",
+      "url": "https://www.epochtimes.com/b5/26/12/12/n14905607.htm",
+      "domain": "epochtimes.com",
+      "seendate": "20261212T083000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204318+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.zazoom.it/2026-12-12/la-pelle-in-montagna-ha-bisogno-di-attenzioni-in-piu-a-causa-di-neve-freddo-pungente-rifrazione-dei-raggi-tre-prodotti-da-avere-nel-beauty-case/20046633/",
+      "title": "La pelle in montagna ha bisogno di attenzioni in più a causa di neve freddo pungente rifrazione dei raggi Tre prodotti da avere nel beauty case",
+      "url": "https://www.zazoom.it/2026-12-12/la-pelle-in-montagna-ha-bisogno-di-attenzioni-in-piu-a-causa-di-neve-freddo-pungente-rifrazione-dei-raggi-tre-prodotti-da-avere-nel-beauty-case/20046633/",
+      "domain": "zazoom.it",
+      "seendate": "20261212T083000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204320+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.repubblica.it/green-and-blue/2026/12/12/news/biodiversita_rischio_oceani-425772191/",
+      "title": "Nessun luogo è sicuro : la biodiversità a rischio anche negli abissi oceanici",
+      "url": "https://www.repubblica.it/green-and-blue/2026/12/12/news/biodiversita_rischio_oceani-425772191/",
+      "domain": "repubblica.it",
+      "seendate": "20261212T083000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204321+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
+      "title": "Russian refining sinks to post - Soviet lows on Ukraine attacks",
+      "url": "http://www.israelherald.com/news/279498373/russian-refining-sinks-to-post-soviet-lows-on-ukraine-attacks",
+      "domain": "israelherald.com",
+      "seendate": "20261212T083000Z",
+      "language": "English",
+      "sourcecountry": "Israel",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204323+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101573724/ukraine-warnt-saudi-arabien-kauft-markt-fuer-artillerie-granaten-leer.html",
+      "title": "Ukraine warnt : Saudi - Arabien kauft Markt für Artillerie - Granaten leer",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101573724/ukraine-warnt-saudi-arabien-kauft-markt-fuer-artillerie-granaten-leer.html",
+      "domain": "t-online.de",
+      "seendate": "20261212T083000Z",
+      "language": "German",
+      "sourcecountry": "Germany",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204324+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://news.yam.md/ro/story/96909739",
+      "title": "Vii acasă de sărbători ? Cum obții dinți noi în doar câteva zile prin protetică digitalizată CAD / CAM la Imperial Dent",
+      "url": "https://news.yam.md/ro/story/96909739",
+      "domain": "news.yam.md",
+      "seendate": "20261212T083000Z",
+      "language": "Romanian",
+      "sourcecountry": "",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204326+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.athensvoice.gr/epikairotita/politiki-oikonomia/1003212/tte-anaptuxi-eos-2-to-2027-to-stoihima-ton-ependuseon-meta-to-tameio-anakampsis/",
+      "title": "ΤτΕ : Ανάπτυξη έως 2 % το 2027 - Το στοίχημα των επενδύσεων μετά το Ταμείο Ανάκαμψης",
+      "url": "https://www.athensvoice.gr/epikairotita/politiki-oikonomia/1003212/tte-anaptuxi-eos-2-to-2027-to-stoihima-ton-ependuseon-meta-to-tameio-anakampsis/",
+      "domain": "athensvoice.gr",
+      "seendate": "20261212T083000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204327+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://seoul.co.kr:443/news/plan/listenthecase/2026/12/12/20261212500015",
+      "title": "내가 사라지면 이 아이는 누가 … 4살 아들의 울음소리가 멈춰 세운 비극 , 3년 전  그날  과 닮았다 [ 듣는 그날의 사건현장 ]",
+      "url": "https://seoul.co.kr:443/news/plan/listenthecase/2026/12/12/20261212500015",
+      "domain": "seoul.co.kr",
+      "seendate": "20261212T083000Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204329+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://achaianews.gr/index.php/%CF%8C%CE%BB%CE%B1-%CF%84%CE%B1-%CE%BD%CE%AD%CE%B1-h/%CE%B5%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1/237618-3-000-d85fdbcd",
+      "title": "3 . 000 πλειστηριασμοί ως τα Χριστούγεννα : Σε ασφυκτικό κλοιό χιλιάδες δανειολήπτες σε όλη τη χώρα",
+      "url": "https://achaianews.gr/index.php/%CF%8C%CE%BB%CE%B1-%CF%84%CE%B1-%CE%BD%CE%AD%CE%B1-h/%CE%B5%CE%BB%CE%BB%CE%AC%CE%B4%CE%B1/237618-3-000-d85fdbcd",
+      "domain": "achaianews.gr",
+      "seendate": "20261212T083000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204330+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.que.es/2026/12/12/gafas-con-camara-oversight-board-meta/",
+      "title": "Grabó acoso a desconocidos con sus gafas con cámara y el Oversight Board de Meta lo estudia",
+      "url": "https://www.que.es/2026/12/12/gafas-con-camara-oversight-board-meta/",
+      "domain": "que.es",
+      "seendate": "20261212T083000Z",
+      "language": "Spanish",
+      "sourcecountry": "Spain",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204332+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.tarunmitra.in/state/uttar-pradesh/delimitation-bill-will-be-passed-in-up-also-with-two-thirds/article-176244",
+      "title": "दो - तिहाई बहुमत से यूपी में भी पारित होगा परिसीमन बिल : विधानसभा अध्यक्ष",
+      "url": "https://www.tarunmitra.in/state/uttar-pradesh/delimitation-bill-will-be-passed-in-up-also-with-two-thirds/article-176244",
+      "domain": "tarunmitra.in",
+      "seendate": "20261212T083000Z",
+      "language": "Hindi",
+      "sourcecountry": "India",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204334+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.zazoom.it/2026-12-12/cosa-cambia-ora-con-eisenkot/20046636/",
+      "title": "Cosa cambia ora con Eisenkot ?",
+      "url": "https://www.zazoom.it/2026-12-12/cosa-cambia-ora-con-eisenkot/20046636/",
+      "domain": "zazoom.it",
+      "seendate": "20261212T083000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204336+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
+      "title": "Could Bukele Haiti Gambit Work ? - The American Conservative",
+      "url": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
+      "domain": "theamericanconservative.com",
+      "seendate": "20261212T083000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204337+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://financiarul.ro/finante-si-banci/trotinetele-electrice-de-peste-25-kg-au-nevoie-de-rca-daca-pot-depasi-14-km-h-prin-constructie/",
+      "title": "RCA pentru trotinete electrice depinde de greutate și viteză",
+      "url": "https://financiarul.ro/finante-si-banci/trotinetele-electrice-de-peste-25-kg-au-nevoie-de-rca-daca-pot-depasi-14-km-h-prin-constructie/",
+      "domain": "financiarul.ro",
+      "seendate": "20261212T083000Z",
+      "language": "Romanian",
+      "sourcecountry": "Romania",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204339+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.sabah.com.tr/yasam/yargitaydan-emsal-bosanma-karari-esini-yalniz-birakan-kocaya-kotu-haber-tek-basina-tatile-giden-es-kusurlu-bulundu-7720607",
+      "title": "Yargıtaydan emsal boşanma kararı ! Eşini yalnız bırakan kocaya kötü haber : Tek başına tatile giden eş kusurlu bulundu !",
+      "url": "https://www.sabah.com.tr/yasam/yargitaydan-emsal-bosanma-karari-esini-yalniz-birakan-kocaya-kotu-haber-tek-basina-tatile-giden-es-kusurlu-bulundu-7720607",
+      "domain": "sabah.com.tr",
+      "seendate": "20261212T083000Z",
+      "language": "Turkish",
+      "sourcecountry": "Turkey",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204340+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://navabharat.com/?p=646909",
+      "title": "प्लास्टिक के नए नोटों पर नेताजी और भगत सिंह की तस्वीर होने का दावा , RBI ने दी जानकारी",
+      "url": "https://navabharat.com/?p=646909",
+      "domain": "navabharat.com",
+      "seendate": "20261212T083000Z",
+      "language": "Hindi",
+      "sourcecountry": "India",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204342+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://mercado.com.ar/geopolitica/canada-compromete-hasta-6-millones-de-dolares-canadienses-para-la-ndc-partnership",
+      "title": "Canadá compromete hasta 6 millones de dólares canadienses para la NDC Partnership",
+      "url": "https://mercado.com.ar/geopolitica/canada-compromete-hasta-6-millones-de-dolares-canadienses-para-la-ndc-partnership",
+      "domain": "mercado.com.ar",
+      "seendate": "20261212T083000Z",
+      "language": "Spanish",
+      "sourcecountry": "Argentina",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204343+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.inewsgr.com/93/vamvaki-oi-kalyteres-times-den-antistathmizoun-to-ypsilo-kostos-gia-tous-paragogous--i-agora-me-arithmous.htm",
+      "title": "Βαμβάκι : Οι καλύτερες τιμές δεν αντισταθμίζουν το υψηλό κόστος για τους παραγωγούς – Η αγορά με αριθμούς",
+      "url": "https://www.inewsgr.com/93/vamvaki-oi-kalyteres-times-den-antistathmizoun-to-ypsilo-kostos-gia-tous-paragogous--i-agora-me-arithmous.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261212T083000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204345+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.radikal.com.tr/dunya/ingiltereden-falkland-misillemesi-41427/",
+      "title": "İngiltereden  Falkland misillemesi",
+      "url": "https://www.radikal.com.tr/dunya/ingiltereden-falkland-misillemesi-41427/",
+      "domain": "radikal.com.tr",
+      "seendate": "20261212T083000Z",
+      "language": "Turkish",
+      "sourcecountry": "Turkey",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204346+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.chinatimes.com/realtimenews/20261212002205-260404",
+      "title": "疑聲援巴鈺 ！ 本土劇女星發文 ： 對國家的認同比紅不紅還重要 - 娛樂",
+      "url": "https://www.chinatimes.com/realtimenews/20261212002205-260404",
+      "domain": "chinatimes.com",
+      "seendate": "20261212T083000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204348+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.ta.no/dette-er-matvarene-som-har-steget-mest-i-pris/s/80-50-109622",
+      "title": "Priskrig , Næringsliv | Dette er matvarene som har steget mest i pris",
+      "url": "https://www.ta.no/dette-er-matvarene-som-har-steget-mest-i-pris/s/80-50-109622",
+      "domain": "ta.no",
+      "seendate": "20261212T083000Z",
+      "language": "Norwegian",
+      "sourcecountry": "Norway",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204350+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.telepolis.de/article/Kampf-gegen-Rom-Roms-Privilegien-halten-die-Bataver-nicht-loyal-11551885.html",
+      "title": "Kampf gegen Rom : Roms Privilegien halten die Bataver nicht loyal",
+      "url": "https://www.telepolis.de/article/Kampf-gegen-Rom-Roms-Privilegien-halten-die-Bataver-nicht-loyal-11551885.html",
+      "domain": "telepolis.de",
+      "seendate": "20261212T083000Z",
+      "language": "German",
+      "sourcecountry": "",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204351+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "http://www.dhakacourier.com.bd/news/Reportage/Bleeding-Bangladesh/10698",
+      "title": "Bleeding Bangladesh",
+      "url": "http://www.dhakacourier.com.bd/news/Reportage/Bleeding-Bangladesh/10698",
+      "domain": "dhakacourier.com.bd",
+      "seendate": "20261212T083000Z",
+      "language": "English",
+      "sourcecountry": "Bangladesh",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204353+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.dnews.gr/eidhseis/paixnidia-eksousias/627987/exei-apodeikseis-o-dilian-aftoforakias-o-kontoleon-poioi-tha-katathesoun-stis-21-dekemvriou",
+      "title": "Έχει αποδείξεις ο Ντίλιαν ;- « Αυτοφωράκιας » ο Κοντολέων ;- Ποιοι θα καταθέσουν στις 21 Δεκεμβρίου",
+      "url": "https://www.dnews.gr/eidhseis/paixnidia-eksousias/627987/exei-apodeikseis-o-dilian-aftoforakias-o-kontoleon-poioi-tha-katathesoun-stis-21-dekemvriou",
+      "domain": "dnews.gr",
+      "seendate": "20261212T083000Z",
+      "language": "Greek",
+      "sourcecountry": "",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204354+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.smh.com.au/national/victoria/treaty-is-eternal-one-year-on-crowds-gather-to-celebrate-and-send-message-to-wilson-20261212-p61lwh.html",
+      "title": "Treaty is eternal : One year on , crowds gather to celebrate and send message to Wilson",
+      "url": "https://www.smh.com.au/national/victoria/treaty-is-eternal-one-year-on-crowds-gather-to-celebrate-and-send-message-to-wilson-20261212-p61lwh.html",
+      "domain": "smh.com.au",
+      "seendate": "20261212T083000Z",
+      "language": "English",
+      "sourcecountry": "Australia",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204356+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://times.am/1030327/",
+      "title": "Ձյուն , մառախուղ և ջերմաստիճանի բարձրացում . ինչպիսի ՞ եղանակ է սպասվում Հայաստանում",
+      "url": "https://times.am/1030327/",
+      "domain": "times.am",
+      "seendate": "20261212T083000Z",
+      "language": "Armenian",
+      "sourcecountry": "Armenia",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204357+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.haberler.com/guncel/prof-dr-kekecoglu-elektromanyetik-alanlarin-20518188-haberi/",
+      "title": "Prof . Dr . Kekeçoğlu elektromanyetik alanların arıların yönünü bozduğunu söyledi",
+      "url": "https://www.haberler.com/guncel/prof-dr-kekecoglu-elektromanyetik-alanlarin-20518188-haberi/",
+      "domain": "haberler.com",
+      "seendate": "20261212T083000Z",
+      "language": "Turkish",
+      "sourcecountry": "Turkey",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204358+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.gmx.ch/magazine/politik/russland-krieg-ukraine/selenskyj-laedt-trump-ukraine-idee-43044312",
+      "title": "Selenskyj lädt Trump in die Ukraine ein – und hat eine Idee",
+      "url": "https://www.gmx.ch/magazine/politik/russland-krieg-ukraine/selenskyj-laedt-trump-ukraine-idee-43044312",
+      "domain": "gmx.ch",
+      "seendate": "20261212T083000Z",
+      "language": "German",
+      "sourcecountry": "Switzerland",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204360+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.haberekspres.com.tr/irak-devlet-bakani-s-400-hava-savunma-sistemini-istedi",
+      "title": "Irak Devlet Bakanı S - 400 hava savunma sistemini istedi",
+      "url": "https://www.haberekspres.com.tr/irak-devlet-bakani-s-400-hava-savunma-sistemini-istedi",
+      "domain": "haberekspres.com.tr",
+      "seendate": "20261212T083000Z",
+      "language": "Turkish",
+      "sourcecountry": "Turkey",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204361+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://uainfo.org/blognews/1797053986-tramp-pid-chas-rozmovi-iz-zelenskim-pidvishchuvav-golos--.html",
+      "title": "Трамп під час розмови із Зеленським підвищував голос ,",
+      "url": "https://uainfo.org/blognews/1797053986-tramp-pid-chas-rozmovi-iz-zelenskim-pidvishchuvav-golos--.html",
+      "domain": "uainfo.org",
+      "seendate": "20261212T083000Z",
+      "language": "Ukrainian",
+      "sourcecountry": "Ukraine",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204364+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://n.yam.com/Article/20261212524706",
+      "title": "青年行動成就一件好事 慈濟賦能開啟萬千可能",
+      "url": "https://n.yam.com/Article/20261212524706",
+      "domain": "n.yam.com",
+      "seendate": "20261212T083000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204365+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://times.am/1030312/",
+      "title": "Կալանավորներին ուղեկցող մեքենաների 80 տոկոսի պակաս , հաստիքների կեսը ՝ թափուր . արդարադատությունը ՝ սպասման մեջ է . « Ժողովուրդ »",
+      "url": "https://times.am/1030312/",
+      "domain": "times.am",
+      "seendate": "20261212T083000Z",
+      "language": "Armenian",
+      "sourcecountry": "Armenia",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204367+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.nikkei.com/article/DGXZQOFD121BH0S6A211C2000000/",
+      "title": "津田塾大の萱野教授 、 愛知県知事選出馬を表明 「 県の未来に危機感 」",
+      "url": "https://www.nikkei.com/article/DGXZQOFD121BH0S6A211C2000000/",
+      "domain": "nikkei.com",
+      "seendate": "20261212T083000Z",
+      "language": "Japanese",
+      "sourcecountry": "Japan",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204368+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1950270-persib-resmi-masuk-pot-1-acl-2-afc-umumkan-jadwal-drawing-16-besar-dan-3-calon-lawan",
+      "title": "Persib Resmi Masuk Pot 1 ACL 2 , AFC Umumkan Jadwal Drawing 16 Besar dan 3 Calon Lawan",
+      "url": "https://www.viva.co.id/bola/1950270-persib-resmi-masuk-pot-1-acl-2-afc-umumkan-jadwal-drawing-16-besar-dan-3-calon-lawan",
+      "domain": "viva.co.id",
+      "seendate": "20261212T083000Z",
+      "language": "Indonesian",
+      "sourcecountry": "Indonesia",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271116+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://bartamanpatrika.com/news/ed-has-apologized-after-55-hours-of-harassment-rahul-gandhi",
+      "title": "৫৫ ঘণ্টা হেনস্তার পর ক্ষমা চেয়েছে ইডি : রাহুল গান্ধী",
+      "url": "https://bartamanpatrika.com/news/ed-has-apologized-after-55-hours-of-harassment-rahul-gandhi",
+      "domain": "bartamanpatrika.com",
+      "seendate": "20261212T013000Z",
+      "language": "Bengali",
+      "sourcecountry": "India",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204370+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://iz.ru/2218082/2026-12-12/v-posolstve-rf-prokommentirovali-otkaz-shveitcarii-ot-matchei-so-sbornoi-rossii",
+      "title": "Посольство РФ об отказе Швейцарии от матчей с Россией : новости 12 декабря",
+      "url": "https://iz.ru/2218082/2026-12-12/v-posolstve-rf-prokommentirovali-otkaz-shveitcarii-ot-matchei-so-sbornoi-rossii",
+      "domain": "iz.ru",
+      "seendate": "20261212T013000Z",
+      "language": "Russian",
+      "sourcecountry": "Russia",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204371+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://baomoi.com/schengen-t50003928.epi",
+      "title": "Tin tức Schengen - Hình ảnh và video clip nóng mới nhất",
+      "url": "https://baomoi.com/schengen-t50003928.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261212T013000Z",
+      "language": "Vietnamese",
+      "sourcecountry": "Vietnam",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204373+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.lechodelaval.ca/actualites-nationale/un-agent-du-contre-espionnage-va-etre-condamne-pour-avoir-divulgue-des-informations/42245",
+      "title": "Un agent du contre - espionnage va être condamné pour avoir divulgué des informations",
+      "url": "https://www.lechodelaval.ca/actualites-nationale/un-agent-du-contre-espionnage-va-etre-condamne-pour-avoir-divulgue-des-informations/42245",
+      "domain": "lechodelaval.ca",
+      "seendate": "20261212T013000Z",
+      "language": "French",
+      "sourcecountry": "Canada",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204374+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://nypost.com/2026/12/11/opinion/quit-the-stalling-ban-congressional-stock-trading-now/",
+      "title": "Quit the stalling : Ban congressional stock - trading NOW",
+      "url": "https://nypost.com/2026/12/11/opinion/quit-the-stalling-ban-congressional-stock-trading-now/",
+      "domain": "nypost.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204375+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.correiobraziliense.com.br/politica/2026/12/7553368-andre-mendonca-reage-a-investigacao-e-fala-em-tentativa-de-intimidacao.html",
+      "title": "André Mendonça reage a investigao e fala em  tentativa de intimidao",
+      "url": "https://www.correiobraziliense.com.br/politica/2026/12/7553368-andre-mendonca-reage-a-investigacao-e-fala-em-tentativa-de-intimidacao.html",
+      "domain": "correiobraziliense.com.br",
+      "seendate": "20261212T013000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204377+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.dailygazette.com/hv360/ap/national/wisdom-believed-to-be-the-worlds-oldest-wild-bird-spotted-by-biologist-on-hawaiian-island/article_22a1d86f-4fff-5019-b02e-a3602b1b18af.html",
+      "title": "Wisdom , believed to be the world oldest wild bird , spotted by biologist on Hawaiian island",
+      "url": "https://www.dailygazette.com/hv360/ap/national/wisdom-believed-to-be-the-worlds-oldest-wild-bird-spotted-by-biologist-on-hawaiian-island/article_22a1d86f-4fff-5019-b02e-a3602b1b18af.html",
+      "domain": "dailygazette.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204378+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.eluniversal.com.mx/mundo/medios-reportan-grave-estado-de-salud-de-daniel-ortega-no-aparece-en-publico-desde-hace-mas-de-un-mes/",
+      "title": "Medios reportan salud de Daniel Ortega como grave ; no aparece en público desde hace más de un mes",
+      "url": "https://www.eluniversal.com.mx/mundo/medios-reportan-grave-estado-de-salud-de-daniel-ortega-no-aparece-en-publico-desde-hace-mas-de-un-mes/",
+      "domain": "eluniversal.com.mx",
+      "seendate": "20261212T013000Z",
+      "language": "Spanish",
+      "sourcecountry": "Mexico",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204380+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.ilgiorno.it/pavia/cronaca/neonato-morto-per-il-freddo-nel-passeggikno-gz2th3ud",
+      "title": "Gelo e povertà uccidono nel 2026 : così un neonato è morto per il freddo nel passeggino",
+      "url": "https://www.ilgiorno.it/pavia/cronaca/neonato-morto-per-il-freddo-nel-passeggikno-gz2th3ud",
+      "domain": "ilgiorno.it",
+      "seendate": "20261212T013000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204381+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.wgcu.org/arts-and-culture/2026-12-11/several-craft-fairs-dot-southwest-florida-this-weekend",
+      "title": "Several craft fairs dot Southwest Florida this weekend",
+      "url": "https://www.wgcu.org/arts-and-culture/2026-12-11/several-craft-fairs-dot-southwest-florida-this-weekend",
+      "domain": "wgcu.org",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204382+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.estense.com/2026/1222551/porta-paola-quattro-destinazioni-in-sette-anni-fiorentini-e-il-centro-delle-mura-dove-va/",
+      "title": "Porta Paola , quattro destinazioni in sette anni . Fiorentini : « E il Centro delle Mura dove va ?»",
+      "url": "https://www.estense.com/2026/1222551/porta-paola-quattro-destinazioni-in-sette-anni-fiorentini-e-il-centro-delle-mura-dove-va/",
+      "domain": "estense.com",
+      "seendate": "20261212T013000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204384+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.capradio.org/articles/2026/12/11/in-election-focused-on-affordability-voters-in-this-california-city-doubled-a-soda-tax/",
+      "title": "In election focused on affordability , voters in this California city doubled a soda tax",
+      "url": "https://www.capradio.org/articles/2026/12/11/in-election-focused-on-affordability-voters-in-this-california-city-doubled-a-soda-tax/",
+      "domain": "capradio.org",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204386+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://diy.zol.com.cn/1282/12826730.html",
+      "title": "H610主板性价比推荐 游戏玩家高稳低功耗首选",
+      "url": "https://diy.zol.com.cn/1282/12826730.html",
+      "domain": "diy.zol.com.cn",
+      "seendate": "20261212T013000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204388+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.qatar-tribune.com/article/269308/latest-news/king-of-netherlands-visits-qatar-foundation",
+      "title": "King of Netherlands visits Qatar Foundation",
+      "url": "https://www.qatar-tribune.com/article/269308/latest-news/king-of-netherlands-visits-qatar-foundation",
+      "domain": "qatar-tribune.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "Qatar",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204389+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://bsnews.it/2026/12/12/ucraina-tajani-centrodestra-in-grado-di-fare-sintesi-sinistra-divisa/",
+      "title": "Ucraina , Tajani  Centrodestra in grado di fare sintesi , sinistra divisa",
+      "url": "https://bsnews.it/2026/12/12/ucraina-tajani-centrodestra-in-grado-di-fare-sintesi-sinistra-divisa/",
+      "domain": "bsnews.it",
+      "seendate": "20261212T013000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204391+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "http://russian.news.cn/20261212/db50f5172cfd4371b976448eac3e7a58/c.html",
+      "title": "Нанкинская резня -- неоспоримый факт , подкрепленный неопровержимыми доказательствами -- МИД КНР _ Russian . news . cn",
+      "url": "http://russian.news.cn/20261212/db50f5172cfd4371b976448eac3e7a58/c.html",
+      "domain": "russian.news.cn",
+      "seendate": "20261212T013000Z",
+      "language": "Russian",
+      "sourcecountry": "China",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204392+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.wboc.com/news/national/supreme-court-to-weigh-challenge-to-nationwide-horse-racing-anti-doping-law/article_fd210e8b-3640-5a8a-a1c6-0ff3a9e64688.html",
+      "title": "Supreme Court to weigh challenge to nationwide horse racing anti - doping law",
+      "url": "https://www.wboc.com/news/national/supreme-court-to-weigh-challenge-to-nationwide-horse-racing-anti-doping-law/article_fd210e8b-3640-5a8a-a1c6-0ff3a9e64688.html",
+      "domain": "wboc.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204395+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://nationalpost.com/press-releases/business-wire/sangoma-technologies-corporation-obtains-final-court-approval-and-all-required-regulatory-approvals-for-plan-of-arrangement-with-brc-group-holdings-inc/",
+      "title": "Sangoma Technologies Corporation Obtains Final Court Approval and All Required Regulatory Approvals for Plan of Arrangement with BRC Group Holdings , Inc .",
+      "url": "https://nationalpost.com/press-releases/business-wire/sangoma-technologies-corporation-obtains-final-court-approval-and-all-required-regulatory-approvals-for-plan-of-arrangement-with-brc-group-holdings-inc/",
+      "domain": "nationalpost.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204396+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.citizensvoice.com/2026/12/11/oklahoma-killing/",
+      "title": "Murder case dropped against freed Oklahoma death row prisoner featured in  The Innocent Man",
+      "url": "https://www.citizensvoice.com/2026/12/11/oklahoma-killing/",
+      "domain": "citizensvoice.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204399+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.goskagit.com/news/nation/judge-declines-to-release-girl-accused-in-nyc-subway-clash-that-led-to-chinese-chef/article_7b141ad9-172e-5d70-b352-8cfcbce923b7.html",
+      "title": "Judge declines to release girl accused in NYC subway clash that led to Chinese chef beating death | National News",
+      "url": "http://www.goskagit.com/news/nation/judge-declines-to-release-girl-accused-in-nyc-subway-clash-that-led-to-chinese-chef/article_7b141ad9-172e-5d70-b352-8cfcbce923b7.html",
+      "domain": "goskagit.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204400+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.hawaiinewsnow.com/2026/12/12/economic-outlook-still-cloudy-despite-storms-passing-uhero-forecasts/",
+      "title": "Economic outlook still cloudy despite storms passing , UHERO forecasts",
+      "url": "https://www.hawaiinewsnow.com/2026/12/12/economic-outlook-still-cloudy-despite-storms-passing-uhero-forecasts/",
+      "domain": "hawaiinewsnow.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204401+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.163.com/dy/article/LDUGNCMO0514BE2Q.html",
+      "title": "最值得追的顶流网红 ， 在这呢",
+      "url": "https://www.163.com/dy/article/LDUGNCMO0514BE2Q.html",
+      "domain": "163.com",
+      "seendate": "20261212T013000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204403+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.bostonherald.com/2026/12/11/gotye-doechii-lawsuit/",
+      "title": "Doechii sued by singer Gotye , who says in $10M suit he hasnt been paid for sample on her  Anxiety",
+      "url": "https://www.bostonherald.com/2026/12/11/gotye-doechii-lawsuit/",
+      "domain": "bostonherald.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204404+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://game.zol.com.cn/1282/12826626.html",
+      "title": "深渊传奇 重响首支预告公布 ， Steam页面上线并全面支持简体中文",
+      "url": "https://game.zol.com.cn/1282/12826626.html",
+      "domain": "game.zol.com.cn",
+      "seendate": "20261212T013000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204406+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://www.etoday.co.kr/news/view/2660009",
+      "title": "국제유가 , 이란 전쟁 완화 기대에 급락⋯브렌트 6 % ↓ [ 상보 ]",
+      "url": "https://www.etoday.co.kr/news/view/2660009",
+      "domain": "etoday.co.kr",
+      "seendate": "20261212T013000Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204407+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.estadao.com.br/economia/cade-instaura-processo-contra-a-meta-por-restricoes-a-oferta-de-ia-no-whatsapp/",
+      "title": "Cade instaura processo contra a Meta por restries à oferta de IA no WhatsApp",
+      "url": "https://www.estadao.com.br/economia/cade-instaura-processo-contra-a-meta-por-restricoes-a-oferta-de-ia-no-whatsapp/",
+      "domain": "estadao.com.br",
+      "seendate": "20261212T013000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204409+00:00",
+      "topics": [
+        "top"
+      ]
+    },
+    {
+      "id": "https://news.wjct.org/2026-12-11/due-process-questions-central-to-third-country-and-other-immigration-cases",
+      "title": "Due process questions central to  third - country  and other immigration cases",
+      "url": "https://news.wjct.org/2026-12-11/due-process-questions-central-to-third-country-and-other-immigration-cases",
+      "domain": "news.wjct.org",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "top",
+      "fetched_at": "2026-12-12T09:33:54.204410+00:00",
+      "topics": [
+        "top",
+        "law"
+      ]
+    },
+    {
+      "id": "https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order/",
+      "title": "Could California Pull the Plug on AI ? Gavin Newsom Signs New Executive Order",
+      "url": "https://ivn.us/gavin-newsom-california-ai-shutdown-executive-order/",
+      "domain": "ivn.us",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271124+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+      "url": "https://www.wgcu.org/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+      "domain": "wgcu.org",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271131+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://yucatan.quadratin.com.mx/sucesos/profepa-clausura-madereria-en-merida/",
+      "title": "Profepa clausura maderería en Mérida - Noticias de Yucatán",
+      "url": "https://yucatan.quadratin.com.mx/sucesos/profepa-clausura-madereria-en-merida/",
+      "domain": "yucatan.quadratin.com.mx",
+      "seendate": "20261212T013000Z",
+      "language": "Spanish",
+      "sourcecountry": "Mexico",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271135+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.bordertelegraph.com/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
+      "title": "Bryant told to  urgently review  decision against pulling of Stormont Brake",
+      "url": "https://www.bordertelegraph.com/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
+      "domain": "bordertelegraph.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United Kingdom",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271139+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.darlingtonandstocktontimes.co.uk/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
+      "title": "Bryant told to  urgently review  decision against pulling of Stormont Brake",
+      "url": "https://www.darlingtonandstocktontimes.co.uk/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
+      "domain": "darlingtonandstocktontimes.co.uk",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United Kingdom",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271141+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.radioseoul1650.com/archives/165230",
+      "title": "측근  한준호 임명할까 말까 …  지지율 최저  이 대통령 선택은",
+      "url": "https://www.radioseoul1650.com/archives/165230",
+      "domain": "radioseoul1650.com",
+      "seendate": "20261212T013000Z",
+      "language": "Korean",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271149+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+      "title": "PM Modi four - nation tour LIVE : Modi set to address diaspora rally at Toronto Rogers Centre",
+      "url": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+      "domain": "thehindu.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "India",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271151+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.voachinese.com/a/nvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211/8234046.html",
+      "title": "英伟达CEO黄仁勋就安全疏漏致歉 ， 承诺遏制超级智能芯片违规流向中国",
+      "url": "https://www.voachinese.com/a/nvidia-ceo-apologizes-for-security-lapses-vows-to-curb-si-chip-diversion-to-china-20261211/8234046.html",
+      "domain": "voachinese.com",
+      "seendate": "20261212T013000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271157+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+      "title": "For nine days , millions of Americans have been locked out of their retirement accounts",
+      "url": "https://www.wvasfm.org/business/2026-12-11/for-nine-days-millions-of-americans-have-been-locked-out-of-their-retirement-accounts",
+      "domain": "wvasfm.org",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271158+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wboc.com/news/proposed-maryland-alcohol-tax-increase-raises-concerns-among-eastern-shore-businesses/article_18cd2576-7dbd-4ff3-84ee-6dc89418f9c6.html",
+      "title": "Proposed Maryland alcohol tax increase raises concerns among Eastern Shore businesses",
+      "url": "https://www.wboc.com/news/proposed-maryland-alcohol-tax-increase-raises-concerns-among-eastern-shore-businesses/article_18cd2576-7dbd-4ff3-84ee-6dc89418f9c6.html",
+      "domain": "wboc.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271160+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.ilmessaggero.it/economia/idroelettrico_manovra_stralcio_sindaci_regioni-9945771.html",
+      "title": "Idroelettrico , sono tutti contro : per lo stralcio anche i sindaci con Regioni e parte del governo",
+      "url": "https://www.ilmessaggero.it/economia/idroelettrico_manovra_stralcio_sindaci_regioni-9945771.html",
+      "domain": "ilmessaggero.it",
+      "seendate": "20261212T013000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271162+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://baomoi.com/tong-thong-nga-vladimir-putin-viet-nam-la-nguoi-ban-lau-nam-cua-nga-c56736273.epi",
+      "title": "Tổng thống Nga Vladimir Putin : Việt Nam là người bạn lâu năm của Nga",
+      "url": "https://baomoi.com/tong-thong-nga-vladimir-putin-viet-nam-la-nguoi-ban-lau-nam-cua-nga-c56736273.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261212T013000Z",
+      "language": "Vietnamese",
+      "sourcecountry": "Vietnam",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271164+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.canal26.com/turismo/2026/12/11/fue-proyectado-en-tierras-del-hermano-de-rosas-en-1856-cambio-de-ubicacion-y-homenajea-al-procer-que-perdio-la-voz-tras-la-revolucion-de-mayo/",
+      "title": "Fue proyectado en tierras del hermano de Rosas en 1856 , cambió de ubicación y homenajea al prócer que perdió la voz tras la Revolución de Mayo",
+      "url": "https://www.canal26.com/turismo/2026/12/11/fue-proyectado-en-tierras-del-hermano-de-rosas-en-1856-cambio-de-ubicacion-y-homenajea-al-procer-que-perdio-la-voz-tras-la-revolucion-de-mayo/",
+      "domain": "canal26.com",
+      "seendate": "20261212T013000Z",
+      "language": "Spanish",
+      "sourcecountry": "",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271165+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.ilmessaggero.it/politica/tajani_incontro_marina_berlusconi_alleanza_radicali-9945769.html",
+      "title": "Tajani , lincontro con Marina Berlusconi e lalleanza con i Radicali",
+      "url": "https://www.ilmessaggero.it/politica/tajani_incontro_marina_berlusconi_alleanza_radicali-9945769.html",
+      "domain": "ilmessaggero.it",
+      "seendate": "20261212T013000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271167+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://bsnews.it/2026/12/12/ue-pichetto-su-ets-passi-avanti-ma-restano-aperte-questioni-di-fondo/",
+      "title": "Ue , Pichetto  Su Ets passi avanti ma restano aperte questioni di fondo",
+      "url": "https://bsnews.it/2026/12/12/ue-pichetto-su-ets-passi-avanti-ma-restano-aperte-questioni-di-fondo/",
+      "domain": "bsnews.it",
+      "seendate": "20261212T013000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271169+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wtvr.com/news/local-news/if-other-states-can-do-it-why-isnt-virginia-watchdog-questions-secrecy-surrounding-child-deaths",
+      "title": "Virginia Children Ombudsman calls for more transparency about child deaths",
+      "url": "https://www.wtvr.com/news/local-news/if-other-states-can-do-it-why-isnt-virginia-watchdog-questions-secrecy-surrounding-child-deaths",
+      "domain": "wtvr.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271170+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://nationalpost.com/press-releases/business-wire/gold-reserve-announces-legal-action-against-uae-owned-company-international-resources-to-defend-its-interest-in-siembra-minera/",
+      "title": "Gold Reserve Announces Legal Action Against UAE - Owned Company , International Resources , to Defend Its Interest in Siembra Minera",
+      "url": "https://nationalpost.com/press-releases/business-wire/gold-reserve-announces-legal-action-against-uae-owned-company-international-resources-to-defend-its-interest-in-siembra-minera/",
+      "domain": "nationalpost.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271171+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.freemalaysiatoday.com/category/nation/2026/12/12/gps-gets-29-seat-headstart-but-bigger-test-lies-ahead",
+      "title": "GPS gets 29 - seat headstart , but bigger test lies ahead",
+      "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/12/gps-gets-29-seat-headstart-but-bigger-test-lies-ahead",
+      "domain": "freemalaysiatoday.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "Malaysia",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271173+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://24-ore.com/departamenti-i-drejtesise-hap-rrugen-per-perjashtimin-e-migranteve-pa-status-ligjor-nga-regjistrimi-i-popullsise/",
+      "title": "Departamenti i Drejtësisë hap rrugën për përjashtimin e migrantëve pa status ligjor nga regjistrimi i popullsisë",
+      "url": "https://24-ore.com/departamenti-i-drejtesise-hap-rrugen-per-perjashtimin-e-migranteve-pa-status-ligjor-nga-regjistrimi-i-popullsise/",
+      "domain": "24-ore.com",
+      "seendate": "20261212T013000Z",
+      "language": "Albanian",
+      "sourcecountry": "Albania",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271174+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://life.ru/p/iz-slovakii-s-toporom-evrodeputat-prepodnes-medvedevu-neobychnyy-prezent",
+      "title": "Евродепутат из Словакии Блага подарил Медведеву национальный топор",
+      "url": "https://life.ru/p/iz-slovakii-s-toporom-evrodeputat-prepodnes-medvedevu-neobychnyy-prezent",
+      "domain": "life.ru",
+      "seendate": "20261212T013000Z",
+      "language": "Russian",
+      "sourcecountry": "Russia",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271176+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.hometownregister.com/news/national/newsom-calls-for-guardrails-says-ai-is-moving-fast/article_eb4f52d5-6eee-573e-80fa-3acb6ff9aeeb.html",
+      "title": "Newsom calls for guardrails , says  AI is moving fast  | National",
+      "url": "https://www.hometownregister.com/news/national/newsom-calls-for-guardrails-says-ai-is-moving-fast/article_eb4f52d5-6eee-573e-80fa-3acb6ff9aeeb.html",
+      "domain": "hometownregister.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271177+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.163.com/dy/article/LDUGPOF605118O8G.html",
+      "title": "早报｜GPT - 6 . 3 Astra发布 ， 额度翻三倍 /《 影之刃零 》 获TGA最佳动作游戏 / OpenAI在上海设子公司",
+      "url": "https://www.163.com/dy/article/LDUGPOF605118O8G.html",
+      "domain": "163.com",
+      "seendate": "20261212T013000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271179+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://bartamanpatrika.com/news/rules-of-succession",
+      "title": "উত্তরাধিকারীর নিয়মকানুন",
+      "url": "https://bartamanpatrika.com/news/rules-of-succession",
+      "domain": "bartamanpatrika.com",
+      "seendate": "20261212T013000Z",
+      "language": "Bengali",
+      "sourcecountry": "India",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271180+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/total-metals-announces-closing-of-first-tranche-of-non-brokered-private-placement/",
+      "title": "Total Metals Announces Closing of First Tranche of Non - Brokered Private Placement",
+      "url": "https://www.stratfordbeaconherald.com/press-releases/globe-newswire/total-metals-announces-closing-of-first-tranche-of-non-brokered-private-placement/",
+      "domain": "stratfordbeaconherald.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271181+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.publimetro.cl/noticias/2026/12/11/gabriel-boric-insta-a-la-oposicion-a-presentar-propuestas-concretas-echar-la-culpa-al-gobierno-anterior-no-soluciona-nada/",
+      "title": "Gabriel Boric insta a la oposición a presentar propuestas concretas :  Echar la culpa al gobierno anterior no soluciona nada  – Publimetro Chile",
+      "url": "https://www.publimetro.cl/noticias/2026/12/11/gabriel-boric-insta-a-la-oposicion-a-presentar-propuestas-concretas-echar-la-culpa-al-gobierno-anterior-no-soluciona-nada/",
+      "domain": "publimetro.cl",
+      "seendate": "20261212T013000Z",
+      "language": "Spanish",
+      "sourcecountry": "Chile",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271183+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://noticiasdatv.uol.com.br/noticia/televisao/apos-onda-de-cortes-sbt-assegura-futuro-do-viva-a-noite-e-anuncia-edicoes-ineditas-160763",
+      "title": "Após onda de cortes , SBT nega fim do Viva a Noite e anuncia  edies inéditas",
+      "url": "https://noticiasdatv.uol.com.br/noticia/televisao/apos-onda-de-cortes-sbt-assegura-futuro-do-viva-a-noite-e-anuncia-edicoes-ineditas-160763",
+      "domain": "noticiasdatv.uol.com.br",
+      "seendate": "20261212T013000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271184+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.sankei.com/article/20261212-3KCRPWIJQVJ75IYGHKMRIJWXIQ/",
+      "title": "サイバー攻撃で非常事態 米東部メリーランド州宣言 、 25州で確認",
+      "url": "https://www.sankei.com/article/20261212-3KCRPWIJQVJ75IYGHKMRIJWXIQ/",
+      "domain": "sankei.com",
+      "seendate": "20261212T013000Z",
+      "language": "Japanese",
+      "sourcecountry": "Japan",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271186+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.gx94radio.com/2026/12/11/canola-prices-poised-for-spring-highs-canary-seed-outlook-cautiously-optimistic/",
+      "title": "Canola prices poised for spring highs , canary seed outlook cautiously optimistic",
+      "url": "https://www.gx94radio.com/2026/12/11/canola-prices-poised-for-spring-highs-canary-seed-outlook-cautiously-optimistic/",
+      "domain": "gx94radio.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271187+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.winnipegfreepress.com/business/2026/12/11/farm-optimism-takes-hit-survey",
+      "title": "Farm optimism takes hit : survey – Winnipeg Free Press",
+      "url": "https://www.winnipegfreepress.com/business/2026/12/11/farm-optimism-takes-hit-survey",
+      "domain": "winnipegfreepress.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271188+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.semana.com/politica/articulo/canciller-omar-bula-lidero-agenda-internacional-en-belgica-e-italia-estos-son-los-detalles-y-acuerdos/202644/",
+      "title": "Canciller Omar Bula lideró agenda internacional en Bélgica e Italia : estos son los detalles y acuerdos",
+      "url": "https://www.semana.com/politica/articulo/canciller-omar-bula-lidero-agenda-internacional-en-belgica-e-italia-estos-son-los-detalles-y-acuerdos/202644/",
+      "domain": "semana.com",
+      "seendate": "20261212T013000Z",
+      "language": "Spanish",
+      "sourcecountry": "Colombia",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271190+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://prabhanews.com/deepam-controversy-bjp-search-for-tamil-identity-tamil-nadu-politics/",
+      "title": "Deepam Controversy : తమిళ గుర్తింపు కోసం బీజేపీ అన్వేషణ .. దీపం వివాదం కీలక మలుపు ! - Andhra Prabha | Telugu News Daily , Latest Telugu News , Latest తెలుగు వార్తలు and LIVE Updates | Breaking News in AP and Telangana",
+      "url": "https://prabhanews.com/deepam-controversy-bjp-search-for-tamil-identity-tamil-nadu-politics/",
+      "domain": "prabhanews.com",
+      "seendate": "20261212T013000Z",
+      "language": "Telugu",
+      "sourcecountry": "India",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271192+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.hexham-courant.co.uk/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
+      "title": "Bryant told to  urgently review  decision against pulling of Stormont Brake",
+      "url": "https://www.hexham-courant.co.uk/news/national/26812444.bryant-told-urgently-review-decision-pulling-stormont-brake/",
+      "domain": "hexham-courant.co.uk",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United Kingdom",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271193+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.marshallindependent.com/news/local-news/2026/12/hemp-ban-takes-effect-some-stores-halt-sales/",
+      "title": "Hemp ban takes effect ; some stores halt sales - Marshall Independent",
+      "url": "https://www.marshallindependent.com/news/local-news/2026/12/hemp-ban-takes-effect-some-stores-halt-sales/",
+      "domain": "marshallindependent.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271195+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.etoday.co.kr/news/view/2659961",
+      "title": "[ 주간증시전망 ] 美 · 中 정상회담 · PPI 주목 … 다음주 코스피 5000~5900선 전망",
+      "url": "https://www.etoday.co.kr/news/view/2659961",
+      "domain": "etoday.co.kr",
+      "seendate": "20261212T013000Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271196+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.portalsamorzadowy.pl/gospodarka-komunalna/rachunki-za-ogrzewanie-o-50-proc-w-gore-spoldzielnie-odlaczaja-bloki-od-cieplowni,687733.html",
+      "title": "Rachunki za ogrzewanie o 50 proc . w górę . Spółdzielnie odłączają bloki od ciepłowni",
+      "url": "https://www.portalsamorzadowy.pl/gospodarka-komunalna/rachunki-za-ogrzewanie-o-50-proc-w-gore-spoldzielnie-odlaczaja-bloki-od-cieplowni,687733.html",
+      "domain": "portalsamorzadowy.pl",
+      "seendate": "20261212T013000Z",
+      "language": "Polish",
+      "sourcecountry": "Poland",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271197+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wboc.com/news/national/mississippi-approves-new-house-and-senate-maps-to-boost-republican-seats/article_a6797198-5ad0-5b3e-b08e-7d0fcde4816d.html",
+      "title": "Mississippi approves new House and Senate maps to boost Republican seats",
+      "url": "https://www.wboc.com/news/national/mississippi-approves-new-house-and-senate-maps-to-boost-republican-seats/article_a6797198-5ad0-5b3e-b08e-7d0fcde4816d.html",
+      "domain": "wboc.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271199+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.atlantanewsfirst.com/2026/12/11/peach-drop-could-be-making-return-ring-2027/",
+      "title": "Peach Drop could be making return to ring in 2027",
+      "url": "https://www.atlantanewsfirst.com/2026/12/11/peach-drop-could-be-making-return-ring-2027/",
+      "domain": "atlantanewsfirst.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271201+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvpsp3027577.shtml",
+      "title": "以色列新防长 ： 无意吞并加沙土地 恢复打击定居者暴力",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvpsp3027577.shtml",
+      "domain": "finance.sina.com.cn",
+      "seendate": "20261212T013000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271203+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://tn.com.ar/politica/2026/12/11/el-gobierno-prepara-un-decreto-estrategico-de-defensa-y-condiciona-su-publicacion-a-la-sancion-de-la-ley-malvinas/",
+      "title": "El Gobierno prepara un decreto estratégico de Defensa y condiciona su publicación a la sanción de la Ley Malvinas",
+      "url": "https://tn.com.ar/politica/2026/12/11/el-gobierno-prepara-un-decreto-estrategico-de-defensa-y-condiciona-su-publicacion-a-la-sancion-de-la-ley-malvinas/",
+      "domain": "tn.com.ar",
+      "seendate": "20261212T013000Z",
+      "language": "Spanish",
+      "sourcecountry": "Argentina",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271204+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.news4jax.com/entertainment/2026/12/11/doechii-sued-by-singer-gotye-who-says-in-10m-suit-he-hasnt-been-paid-for-sample-on-her-anxiety/",
+      "title": "Doechii sued by singer Gotye , who says in $10M suit he hasnt been paid for sample on her  Anxiety",
+      "url": "https://www.news4jax.com/entertainment/2026/12/11/doechii-sued-by-singer-gotye-who-says-in-10m-suit-he-hasnt-been-paid-for-sample-on-her-anxiety/",
+      "domain": "news4jax.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271206+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/city/goa/in-vote-close-to-midnight-goa-ratifies-delimit-bill-30-7/articleshow/136666094.cms",
+      "title": "In vote close to midnight , Goa ratifies delimit bill 30 - 7",
+      "url": "https://timesofindia.indiatimes.com/city/goa/in-vote-close-to-midnight-goa-ratifies-delimit-bill-30-7/articleshow/136666094.cms",
+      "domain": "timesofindia.indiatimes.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "India",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271207+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://wbex.iheart.com/content/2026-12-11-trump-on-netanyahu-ousting-it-was-time/",
+      "title": "Trump On Netanyahu Ousting :  It Was Time  | Newsradio 92 . 7 WBEX",
+      "url": "https://wbex.iheart.com/content/2026-12-11-trump-on-netanyahu-ousting-it-was-time/",
+      "domain": "wbex.iheart.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271209+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.stratfordbeaconherald.com/press-releases/business-wire/gold-reserve-announces-legal-action-against-uae-owned-company-international-resources-to-defend-its-interest-in-siembra-minera/",
+      "title": "Gold Reserve Announces Legal Action Against UAE - Owned Company , International Resources , to Defend Its Interest in Siembra Minera",
+      "url": "https://www.stratfordbeaconherald.com/press-releases/business-wire/gold-reserve-announces-legal-action-against-uae-owned-company-international-resources-to-defend-its-interest-in-siembra-minera/",
+      "domain": "stratfordbeaconherald.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271210+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.laverdad.es/murcia/vox-frenara-reforma-pp-ley-mar-menor-20261211234858-nt.html",
+      "title": "Vox no frenará la reforma del PP para una ley del Mar Menor abierta a más cambios en 2027",
+      "url": "https://www.laverdad.es/murcia/vox-frenara-reforma-pp-ley-mar-menor-20261211234858-nt.html",
+      "domain": "laverdad.es",
+      "seendate": "20261212T013000Z",
+      "language": "Spanish",
+      "sourcecountry": "Spain",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271212+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://24-ore.com/gjyqtari-federal-bllokon-rregulloren-e-trump-it-qe-do-tu-hiqte-subvencionet-e-strehimit-familjeve-me-status-te-perzier-imigracioni/",
+      "title": "Gjyqtari federal bllokon rregulloren e Trump - it që do tu hiqte subvencionet e strehimit familjeve me status të përzier imigracioni – 24 ore",
+      "url": "https://24-ore.com/gjyqtari-federal-bllokon-rregulloren-e-trump-it-qe-do-tu-hiqte-subvencionet-e-strehimit-familjeve-me-status-te-perzier-imigracioni/",
+      "domain": "24-ore.com",
+      "seendate": "20261212T013000Z",
+      "language": "Albanian",
+      "sourcecountry": "Albania",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271213+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://kenh14.vn/nam-chinh-nhu-y-cat-tuong-tut-doc-vi-on-ao-kien-tung-u70-song-binh-lang-21526121110024221.chn",
+      "title": "Nam chính Như Ý Cát Tường tụt dốc vì ồn ào kiện tụng , U70 sống bình lặng",
+      "url": "https://kenh14.vn/nam-chinh-nhu-y-cat-tuong-tut-doc-vi-on-ao-kien-tung-u70-song-binh-lang-21526121110024221.chn",
+      "domain": "kenh14.vn",
+      "seendate": "20261212T013000Z",
+      "language": "Vietnamese",
+      "sourcecountry": "Vietnam",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271215+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.midweekherald.co.uk/news/26812334.south-west-mps-clash-3bn-westminster-restoration-plan/",
+      "title": "South West MPs clash over £3bn Westminster restoration plan",
+      "url": "https://www.midweekherald.co.uk/news/26812334.south-west-mps-clash-3bn-westminster-restoration-plan/",
+      "domain": "midweekherald.co.uk",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United Kingdom",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271216+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://hotaugusta.com/2026/12/11/gotye-sues-doechii-over-anxiety-sample-seeks-at-least-10-million/",
+      "title": "Gotye Sues Doechii Over  Anxiety  Sample , Seeks At Least $10 Million",
+      "url": "https://hotaugusta.com/2026/12/11/gotye-sues-doechii-over-anxiety-sample-seeks-at-least-10-million/",
+      "domain": "hotaugusta.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271217+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://n.yam.com/Article/20261212991081",
+      "title": "防範失控AI 加州州長發布行政命令推緊急停機機制",
+      "url": "https://n.yam.com/Article/20261212991081",
+      "domain": "n.yam.com",
+      "seendate": "20261212T013000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271219+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.bostonherald.com/2026/12/11/redistricting-mississippi/",
+      "title": "Mississippi approves new House and Senate maps to boost Republican seats",
+      "url": "https://www.bostonherald.com/2026/12/11/redistricting-mississippi/",
+      "domain": "bostonherald.com",
+      "seendate": "20261212T013000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271221+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.maariv.co.il/economy/israel/article-1397326",
+      "title": "הוא ראה את המנהלים על המסך - אבל אף אחד מהם לא היה אמיתי",
+      "url": "https://www.maariv.co.il/economy/israel/article-1397326",
+      "domain": "maariv.co.il",
+      "seendate": "20261212T013000Z",
+      "language": "Hebrew",
+      "sourcecountry": "Israel",
+      "topic": "law",
+      "fetched_at": "2026-12-12T09:34:12.271222+00:00",
+      "topics": [
+        "law"
+      ]
+    }
+  ]
 }
