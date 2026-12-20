@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T21:18:57.568711+00:00",
+  "generated_at": "2026-12-20T05:00:02.579203+00:00",
   "provider": "GDELT DOC API",
   "window": "rolling 7 days",
   "notice": "Discovery feed only; not exhaustive or independently fact-checked.",
-  "article_count": 135,
+  "article_count": 75,
   "articles": [
     {
       "id": "https://theeagleonline.com.ng/2027-why-tinubu-shouldnt-be-moving-around-to-campaign-yahaya-bello/",
@@ -15,7 +15,7 @@
       "language": "English",
       "sourcecountry": "Nigeria",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357182+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153815+00:00",
       "topics": [
         "top"
       ]
@@ -29,7 +29,7 @@
       "language": "Spanish",
       "sourcecountry": "Colombia",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357204+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153838+00:00",
       "topics": [
         "top"
       ]
@@ -43,7 +43,7 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357208+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153842+00:00",
       "topics": [
         "top"
       ]
@@ -57,7 +57,7 @@
       "language": "Chinese",
       "sourcecountry": "Singapore",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357212+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153845+00:00",
       "topics": [
         "top"
       ]
@@ -71,7 +71,7 @@
       "language": "Finnish",
       "sourcecountry": "Finland",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357214+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153848+00:00",
       "topics": [
         "top"
       ]
@@ -85,7 +85,7 @@
       "language": "Spanish",
       "sourcecountry": "Spain",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357220+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153852+00:00",
       "topics": [
         "top"
       ]
@@ -99,7 +99,7 @@
       "language": "English",
       "sourcecountry": "India",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357222+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153854+00:00",
       "topics": [
         "top"
       ]
@@ -113,7 +113,7 @@
       "language": "Russian",
       "sourcecountry": "Russia",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357225+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153855+00:00",
       "topics": [
         "top"
       ]
@@ -127,7 +127,7 @@
       "language": "Polish",
       "sourcecountry": "Lebanon",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357227+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153857+00:00",
       "topics": [
         "top"
       ]
@@ -141,10 +141,9 @@
       "language": "Malay",
       "sourcecountry": "Malaysia",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357232+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153861+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -156,7 +155,7 @@
       "language": "Bengali",
       "sourcecountry": "Bangladesh",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357235+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153863+00:00",
       "topics": [
         "top"
       ]
@@ -170,10 +169,9 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357237+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153865+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -185,7 +183,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357240+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153867+00:00",
       "topics": [
         "top"
       ]
@@ -199,10 +197,9 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357242+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153869+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -214,7 +211,7 @@
       "language": "Slovenian",
       "sourcecountry": "Slovenia",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357246+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153872+00:00",
       "topics": [
         "top"
       ]
@@ -228,7 +225,7 @@
       "language": "English",
       "sourcecountry": "Nigeria",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357249+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153874+00:00",
       "topics": [
         "top"
       ]
@@ -242,10 +239,9 @@
       "language": "German",
       "sourcecountry": "Austria",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357251+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153876+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -257,7 +253,7 @@
       "language": "Romanian",
       "sourcecountry": "Romania",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357261+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153880+00:00",
       "topics": [
         "top"
       ]
@@ -271,7 +267,7 @@
       "language": "English",
       "sourcecountry": "Jamaica",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357263+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153882+00:00",
       "topics": [
         "top"
       ]
@@ -285,7 +281,7 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357265+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153883+00:00",
       "topics": [
         "top"
       ]
@@ -299,7 +295,7 @@
       "language": "English",
       "sourcecountry": "Malta",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357267+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153885+00:00",
       "topics": [
         "top"
       ]
@@ -313,7 +309,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357270+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153887+00:00",
       "topics": [
         "top"
       ]
@@ -327,7 +323,7 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357272+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153888+00:00",
       "topics": [
         "top"
       ]
@@ -341,10 +337,9 @@
       "language": "Malay",
       "sourcecountry": "Malaysia",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357274+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153890+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -356,7 +351,7 @@
       "language": "Turkish",
       "sourcecountry": "Turkey",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357276+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153892+00:00",
       "topics": [
         "top"
       ]
@@ -370,10 +365,9 @@
       "language": "English",
       "sourcecountry": "India",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357279+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153894+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -385,10 +379,9 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357281+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153896+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -400,10 +393,9 @@
       "language": "Albanian",
       "sourcecountry": "",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357283+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153898+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -415,7 +407,7 @@
       "language": "Japanese",
       "sourcecountry": "Japan",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357288+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153901+00:00",
       "topics": [
         "top"
       ]
@@ -429,7 +421,7 @@
       "language": "Italian",
       "sourcecountry": "Italy",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357290+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153903+00:00",
       "topics": [
         "top"
       ]
@@ -443,7 +435,7 @@
       "language": "Malay",
       "sourcecountry": "Malaysia",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357292+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153905+00:00",
       "topics": [
         "top"
       ]
@@ -457,7 +449,7 @@
       "language": "Spanish",
       "sourcecountry": "Mexico",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357294+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153907+00:00",
       "topics": [
         "top"
       ]
@@ -471,7 +463,7 @@
       "language": "Bengali",
       "sourcecountry": "Bangladesh",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357297+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153909+00:00",
       "topics": [
         "top"
       ]
@@ -485,7 +477,7 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357299+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153911+00:00",
       "topics": [
         "top"
       ]
@@ -499,7 +491,7 @@
       "language": "Turkish",
       "sourcecountry": "Turkey",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357301+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153912+00:00",
       "topics": [
         "top"
       ]
@@ -513,7 +505,7 @@
       "language": "English",
       "sourcecountry": "United Kingdom",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357304+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153914+00:00",
       "topics": [
         "top"
       ]
@@ -527,7 +519,7 @@
       "language": "English",
       "sourcecountry": "Nigeria",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357306+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153916+00:00",
       "topics": [
         "top"
       ]
@@ -541,7 +533,7 @@
       "language": "French",
       "sourcecountry": "",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357310+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153918+00:00",
       "topics": [
         "top"
       ]
@@ -555,7 +547,7 @@
       "language": "Nepali",
       "sourcecountry": "Nepal",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357312+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153921+00:00",
       "topics": [
         "top"
       ]
@@ -569,10 +561,9 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357315+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153923+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -584,7 +575,7 @@
       "language": "Spanish",
       "sourcecountry": "Uruguay",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357317+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153925+00:00",
       "topics": [
         "top"
       ]
@@ -598,10 +589,9 @@
       "language": "Romanian",
       "sourcecountry": "Romania",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357319+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153927+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -613,10 +603,9 @@
       "language": "Italian",
       "sourcecountry": "Italy",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357321+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153928+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -628,7 +617,7 @@
       "language": "Greek",
       "sourcecountry": "",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357324+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153930+00:00",
       "topics": [
         "top"
       ]
@@ -642,10 +631,9 @@
       "language": "Greek",
       "sourcecountry": "Cyprus",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357326+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153932+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -657,10 +645,9 @@
       "language": "English",
       "sourcecountry": "Ghana",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357328+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153934+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -672,7 +659,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357330+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153936+00:00",
       "topics": [
         "top"
       ]
@@ -686,7 +673,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357334+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153940+00:00",
       "topics": [
         "top"
       ]
@@ -700,7 +687,7 @@
       "language": "Italian",
       "sourcecountry": "Italy",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357337+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153941+00:00",
       "topics": [
         "top"
       ]
@@ -714,7 +701,7 @@
       "language": "Finnish",
       "sourcecountry": "Finland",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357339+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153943+00:00",
       "topics": [
         "top"
       ]
@@ -728,7 +715,7 @@
       "language": "Czech",
       "sourcecountry": "Czech Republic",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357342+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153945+00:00",
       "topics": [
         "top"
       ]
@@ -742,7 +729,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357344+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153947+00:00",
       "topics": [
         "top"
       ]
@@ -756,7 +743,7 @@
       "language": "Czech",
       "sourcecountry": "Czech Republic",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357346+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153949+00:00",
       "topics": [
         "top"
       ]
@@ -770,7 +757,7 @@
       "language": "English",
       "sourcecountry": "Russia",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357349+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153950+00:00",
       "topics": [
         "top"
       ]
@@ -784,7 +771,7 @@
       "language": "Hindi",
       "sourcecountry": "India",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357351+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153952+00:00",
       "topics": [
         "top"
       ]
@@ -798,10 +785,9 @@
       "language": "Greek",
       "sourcecountry": "Greece",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357353+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153954+00:00",
       "topics": [
-        "top",
-        "law"
+        "top"
       ]
     },
     {
@@ -813,7 +799,7 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357355+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153956+00:00",
       "topics": [
         "top"
       ]
@@ -827,7 +813,7 @@
       "language": "English",
       "sourcecountry": "Nigeria",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357358+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153957+00:00",
       "topics": [
         "top"
       ]
@@ -841,7 +827,7 @@
       "language": "Arabic",
       "sourcecountry": "Lebanon",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357360+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153959+00:00",
       "topics": [
         "top"
       ]
@@ -855,7 +841,7 @@
       "language": "Spanish",
       "sourcecountry": "Argentina",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357362+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153961+00:00",
       "topics": [
         "top"
       ]
@@ -869,7 +855,7 @@
       "language": "Spanish",
       "sourcecountry": "Spain",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357364+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153963+00:00",
       "topics": [
         "top"
       ]
@@ -883,7 +869,7 @@
       "language": "English",
       "sourcecountry": "Azerbaijan",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357367+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153964+00:00",
       "topics": [
         "top"
       ]
@@ -897,7 +883,7 @@
       "language": "Arabic",
       "sourcecountry": "Jordan",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357369+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153966+00:00",
       "topics": [
         "top"
       ]
@@ -911,7 +897,7 @@
       "language": "Russian",
       "sourcecountry": "Russia",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357371+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153968+00:00",
       "topics": [
         "top"
       ]
@@ -925,7 +911,7 @@
       "language": "Ukrainian",
       "sourcecountry": "Ukraine",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357375+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153972+00:00",
       "topics": [
         "top"
       ]
@@ -939,7 +925,7 @@
       "language": "German",
       "sourcecountry": "Germany",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357378+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153974+00:00",
       "topics": [
         "top"
       ]
@@ -953,7 +939,7 @@
       "language": "German",
       "sourcecountry": "Germany",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357380+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153976+00:00",
       "topics": [
         "top"
       ]
@@ -967,7 +953,7 @@
       "language": "English",
       "sourcecountry": "United Kingdom",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357384+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153980+00:00",
       "topics": [
         "top"
       ]
@@ -981,7 +967,7 @@
       "language": "Turkish",
       "sourcecountry": "Turkey",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357386+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153982+00:00",
       "topics": [
         "top"
       ]
@@ -995,7 +981,7 @@
       "language": "Russian",
       "sourcecountry": "Russia",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357389+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153984+00:00",
       "topics": [
         "top"
       ]
@@ -1009,7 +995,7 @@
       "language": "Hindi",
       "sourcecountry": "India",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357391+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153987+00:00",
       "topics": [
         "top"
       ]
@@ -1023,7 +1009,7 @@
       "language": "Italian",
       "sourcecountry": "Italy",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357395+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153989+00:00",
       "topics": [
         "top"
       ]
@@ -1037,7 +1023,7 @@
       "language": "Chinese",
       "sourcecountry": "Taiwan",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357397+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153991+00:00",
       "topics": [
         "top"
       ]
@@ -1051,7 +1037,7 @@
       "language": "French",
       "sourcecountry": "Lebanon",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357399+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153993+00:00",
       "topics": [
         "top"
       ]
@@ -1065,850 +1051,9 @@
       "language": "English",
       "sourcecountry": "United Kingdom",
       "topic": "top",
-      "fetched_at": "2026-12-19T21:17:50.357402+00:00",
+      "fetched_at": "2026-12-20T04:59:04.153994+00:00",
       "topics": [
-        "top",
-        "law"
-      ]
-    },
-    {
-      "id": "http://www.tennesseedaily.com/news/279512919/nhl-roundup-sabres-win-fourth-straight-game-in-ot-in-comeback-fashion",
-      "title": "NHL roundup : Sabres win fourth straight game in OT in comeback fashion",
-      "url": "http://www.tennesseedaily.com/news/279512919/nhl-roundup-sabres-win-fourth-straight-game-in-ot-in-comeback-fashion",
-      "domain": "tennesseedaily.com",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963668+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.kxlf.com/news/montana-ranchers-disappointed-by-farm-bill-while-food-assistance-advocates-welcome-snap-relief",
-      "title": "New farm bill could have major impact on Montana ranchers , families",
-      "url": "https://www.kxlf.com/news/montana-ranchers-disappointed-by-farm-bill-while-food-assistance-advocates-welcome-snap-relief",
-      "domain": "kxlf.com",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963685+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.reviewonline.com/news/local-news/2026/12/east-liverpool-council-approves-grant-application/",
-      "title": "East Liverpool council approves grant application",
-      "url": "https://www.reviewonline.com/news/local-news/2026/12/east-liverpool-council-approves-grant-application/",
-      "domain": "reviewonline.com",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963699+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://lifestyle.sindonews.com/read/1785159/187/jill-gladys-maafkan-suami-di-tengah-proses-cerai-sepakat-jalani-co-parenting-1797660725",
-      "title": "Jill Gladys Maafkan Suami di Tengah Proses Cerai , Sepakat Jalani Co - Parenting",
-      "url": "https://lifestyle.sindonews.com/read/1785159/187/jill-gladys-maafkan-suami-di-tengah-proses-cerai-sepakat-jalani-co-parenting-1797660725",
-      "domain": "lifestyle.sindonews.com",
-      "seendate": "20261219T083000Z",
-      "language": "Indonesian",
-      "sourcecountry": "Indonesia",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963702+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.capital.gr/tax/4037039/mparaz-51-700-forologikon-elegxon-to-2027-poies-upotheseis-mpainoun-sto-mikroskopio-tis-eforias/",
-      "title": "Μπαράζ 51 . 700 φορολογικών ελέγχων το 2027 - Ποιες υποθέσεις μπαίνουν στο ...",
-      "url": "https://www.capital.gr/tax/4037039/mparaz-51-700-forologikon-elegxon-to-2027-poies-upotheseis-mpainoun-sto-mikroskopio-tis-eforias/",
-      "domain": "capital.gr",
-      "seendate": "20261219T083000Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963706+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "http://www.legaldaily.com.cn/index/content/2026-12/19/content_9511520.html",
-      "title": "辽宁省律师协会11月工作动态",
-      "url": "http://www.legaldaily.com.cn/index/content/2026-12/19/content_9511520.html",
-      "domain": "legaldaily.com.cn",
-      "seendate": "20261219T083000Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963714+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.dnews.gr/eidhseis/texnologia/629305/star-tou-onlyfans-aperripse-protasi-6-5-ekat-dolarion-gia-psifiako-klono-i-dikastiki-diamaxi-me-tis-etaireies-ai",
-      "title": "Σταρ του OnlyFans απέρριψε πρόταση 6 , 5 εκατ . δολαρίων για ψηφιακό κλώνο - Η δικαστική διαμάχη με τις εταιρείες AI",
-      "url": "https://www.dnews.gr/eidhseis/texnologia/629305/star-tou-onlyfans-aperripse-protasi-6-5-ekat-dolarion-gia-psifiako-klono-i-dikastiki-diamaxi-me-tis-etaireies-ai",
-      "domain": "dnews.gr",
-      "seendate": "20261219T083000Z",
-      "language": "Greek",
-      "sourcecountry": "",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963725+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.politis.com.cy/politis-news/koinonia/1086404/21-kataghghelies-me-onomata-kai-diefthynseis-ghia-katakhriseis-tkipriakwn-perioysiwn-se-lighotero-apo-dyo-mines-leitoyrghias-tis-psifiakis-platformas-toy-ypes",
-      "title": "21 καταγγελίες με ονόματα και διευθύνσεις για καταχρήσεις τ / κυπριακών περιουσιών - Σε λιγότερο από δύο μήνες λειτουργίας της ψηφιακής πλατφόρμας του ΥΠΕΣ",
-      "url": "https://www.politis.com.cy/politis-news/koinonia/1086404/21-kataghghelies-me-onomata-kai-diefthynseis-ghia-katakhriseis-tkipriakwn-perioysiwn-se-lighotero-apo-dyo-mines-leitoyrghias-tis-psifiakis-platformas-toy-ypes",
-      "domain": "politis.com.cy",
-      "seendate": "20261219T083000Z",
-      "language": "Greek",
-      "sourcecountry": "Cyprus",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963742+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.pan.am/ru/630459",
-      "title": "Арам I и представители АРФ « Дашнакцутюн » подчеркнули необходимость общенационального единства",
-      "url": "https://www.pan.am/ru/630459",
-      "domain": "pan.am",
-      "seendate": "20261219T083000Z",
-      "language": "Russian",
-      "sourcecountry": "",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963744+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.fakt.pl/pieniadze/karol-nawrocki-i-500-dni-prezydentury-ekonomista-ocenil-realizacje-jego-obietnic/9x1smnb",
-      "title": "Karol Nawrocki i 500 dni prezydentury . Ekonomista ocenił realizację jego obietnic",
-      "url": "https://www.fakt.pl/pieniadze/karol-nawrocki-i-500-dni-prezydentury-ekonomista-ocenil-realizacje-jego-obietnic/9x1smnb",
-      "domain": "fakt.pl",
-      "seendate": "20261219T083000Z",
-      "language": "Polish",
-      "sourcecountry": "Poland",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963746+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.balkanweb.com/lituania-merr-presidencen-e-be-se-zotohet-te-negocioje-per-kosoven-por-nuk-garanton-hapa-konkrete-ne-2027/",
-      "title": "Lituania merr presidencën e BE - së , zotohet të negociojë për Kosovën , por nuk garanton hapa konkretë në 2027",
-      "url": "https://www.balkanweb.com/lituania-merr-presidencen-e-be-se-zotohet-te-negocioje-per-kosoven-por-nuk-garanton-hapa-konkrete-ne-2027/",
-      "domain": "balkanweb.com",
-      "seendate": "20261219T083000Z",
-      "language": "Albanian",
-      "sourcecountry": "Albania",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963749+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://udayavani.com/national-news/government-benefits-cannot-be-denied-on-the-grounds-that-a-name-is-missing-from-the-electoral-roll-086781",
-      "title": "ಮತಪಟ್ಟಿಯಲ್ಲಿ ಹೆಸರಿಲ್ಲವೆಂದು ಸರಕಾರಿ ಸೌಲಭ್ಯ ನಿರಾಕರಿಸುವಂತಿಲ್ಲ : ಸುಪ್ರೀಂಕೋರ್ಟ್ | Udayavani - Latest Kannada News , Udayavani Newspaper",
-      "url": "https://udayavani.com/national-news/government-benefits-cannot-be-denied-on-the-grounds-that-a-name-is-missing-from-the-electoral-roll-086781",
-      "domain": "udayavani.com",
-      "seendate": "20261219T083000Z",
-      "language": "Kannada",
-      "sourcecountry": "India",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963751+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://thecatholicherald.com/article/week-in-review-dec-18",
-      "title": "The Week in Review : Steubenville saved , a statue beheaded , Pizzaballa visits Taybeh",
-      "url": "https://thecatholicherald.com/article/week-in-review-dec-18",
-      "domain": "thecatholicherald.com",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963753+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.semana.com/politica/articulo/los-7503-millones-para-proyectos-culturales-que-la-alcaldia-de-yahir-acuna-pago-a-nombre-del-empresario-del-cuestionado-pae/202611/",
-      "title": "Los $7 . 503 millones para proyectos culturales que la Alcaldía de Yahir Acuña pagó a nombre del empresario del cuestionado PAE",
-      "url": "https://www.semana.com/politica/articulo/los-7503-millones-para-proyectos-culturales-que-la-alcaldia-de-yahir-acuna-pago-a-nombre-del-empresario-del-cuestionado-pae/202611/",
-      "domain": "semana.com",
-      "seendate": "20261219T083000Z",
-      "language": "Spanish",
-      "sourcecountry": "Colombia",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963756+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.radiofarda.com/a/33923959.html",
-      "title": "کاخ سفید فروش « شش میلیارد دلار » تسلیحات به اسرائیل را تأیید کرده است",
-      "url": "https://www.radiofarda.com/a/33923959.html",
-      "domain": "radiofarda.com",
-      "seendate": "20261219T083000Z",
-      "language": "Persian",
-      "sourcecountry": "Iran",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963758+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://theeagleonline.com.ng/only-god-can-stop-obi-kwankwaso-presidency-galadima/",
-      "title": "Only God can stop Obi - Kwankwaso presidency - Galadima",
-      "url": "https://theeagleonline.com.ng/only-god-can-stop-obi-kwankwaso-presidency-galadima/",
-      "domain": "theeagleonline.com.ng",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "Nigeria",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963760+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.sentinelassam.com/breakingnews/rbi-governor-sanjay-malhotra-visits-shillong-meets-conrad-sangma-ahead-of-626th-board-meeting",
-      "title": "RBI Governor Sanjay Malhotra Visits Shillong for 626th Board Meet",
-      "url": "https://www.sentinelassam.com/breakingnews/rbi-governor-sanjay-malhotra-visits-shillong-meets-conrad-sangma-ahead-of-626th-board-meeting",
-      "domain": "sentinelassam.com",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "India",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963762+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.topky.sk/cl/10/9585283/Simecka-chce-porazit-Fica--Spojenie-s-Demokratmi-je-len-prvy-krok--Prezradil--co-bude-nasledovat",
-      "title": "Šimečka chce poraziť Fica : Spojenie s Demokratmi je len prvý krok ! Prezradil , čo bude nasledovať",
-      "url": "https://www.topky.sk/cl/10/9585283/Simecka-chce-porazit-Fica--Spojenie-s-Demokratmi-je-len-prvy-krok--Prezradil--co-bude-nasledovat",
-      "domain": "topky.sk",
-      "seendate": "20261219T083000Z",
-      "language": "Slovak",
-      "sourcecountry": "Slovak Republic",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963766+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.qzwb.com/gb/content/2026-12/19/content_9267980.htm",
-      "title": "为促进共同发展聚合力 为完善全球治理谋动力 国际社会高度评价习近平主席出席二十国集团领导人第二十一次峰会 - 泉州网",
-      "url": "https://www.qzwb.com/gb/content/2026-12/19/content_9267980.htm",
-      "domain": "qzwb.com",
-      "seendate": "20261219T083000Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963769+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.lifo.gr/now/world/kina-anthropoeidi-rompot-rythmizoyn-tin-kykloforia-kai-kathodigoyn-pezoys-stoys-20degc",
-      "title": "Κίνα : Ανθρωποειδή ρομπότ ρυθμίζουν την κυκλοφορία και καθοδηγούν πεζούς στους - 20°C",
-      "url": "https://www.lifo.gr/now/world/kina-anthropoeidi-rompot-rythmizoyn-tin-kykloforia-kai-kathodigoyn-pezoys-stoys-20degc",
-      "domain": "lifo.gr",
-      "seendate": "20261219T083000Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963771+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.larepublica.co/caja-fuerte/el-caso-mangione-ya-tiene-su-primera-condena-4550551",
-      "title": "El caso Mangione ya tiene su primera condena",
-      "url": "https://www.larepublica.co/caja-fuerte/el-caso-mangione-ya-tiene-su-primera-condena-4550551",
-      "domain": "larepublica.co",
-      "seendate": "20261219T083000Z",
-      "language": "Spanish",
-      "sourcecountry": "Colombia",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963773+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.haberport.com/haber/caldirandaki-yurtlar-arasi-voleybol-turnuvasinda-kupa-sevinci/90841",
-      "title": "Çaldırandaki yurtlar arası voleybol turnuvasında kupa sevinci",
-      "url": "https://www.haberport.com/haber/caldirandaki-yurtlar-arasi-voleybol-turnuvasinda-kupa-sevinci/90841",
-      "domain": "haberport.com",
-      "seendate": "20261219T083000Z",
-      "language": "Turkish",
-      "sourcecountry": "Turkey",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963775+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.kmjnow.com/2026/12/18/top-25-roundup-no-13-indiana-blasts-mizzou-to-continue-historic-start/",
-      "title": "Top 25 roundup : No . 13 Indiana blasts Mizzou to continue historic start",
-      "url": "https://www.kmjnow.com/2026/12/18/top-25-roundup-no-13-indiana-blasts-mizzou-to-continue-historic-start/",
-      "domain": "kmjnow.com",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963780+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.haberay.com.tr/en-dusuk-emekli-ayliginin-30-bin-tl-olmasi-icin-gereken-artis-919h",
-      "title": "En düşük emekli aylığının 30 bin TL olması için gereken artış",
-      "url": "https://www.haberay.com.tr/en-dusuk-emekli-ayliginin-30-bin-tl-olmasi-icin-gereken-artis-919h",
-      "domain": "haberay.com.tr",
-      "seendate": "20261219T083000Z",
-      "language": "Turkish",
-      "sourcecountry": "Turkey",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963782+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://udn.com/news/story/7328/9950459",
-      "title": "台東首座極限運動公園明年5月完工 ！ 8名玩家搶先試玩 | 基宜花東 | 地方",
-      "url": "https://udn.com/news/story/7328/9950459",
-      "domain": "udn.com",
-      "seendate": "20261219T083000Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963786+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://chimpreports.com/beware-of-guilt-by-association-commercial-cases-should-not-be-turned-into-espionage-stories/",
-      "title": "Beware of Guilt by Association : Commercial Cases Should Not Be Turned into  Espionage Stories",
-      "url": "https://chimpreports.com/beware-of-guilt-by-association-commercial-cases-should-not-be-turned-into-espionage-stories/",
-      "domain": "chimpreports.com",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "Uganda",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963788+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://news.finance.ua/ua/novyy-mytnyy-kodeks-nablyzhennya-do-yevropy",
-      "title": "Новий Митний кодекс : наближення до Європи ? Finance . ua",
-      "url": "https://news.finance.ua/ua/novyy-mytnyy-kodeks-nablyzhennya-do-yevropy",
-      "domain": "news.finance.ua",
-      "seendate": "20261219T083000Z",
-      "language": "Ukrainian",
-      "sourcecountry": "Ukraine",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963791+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.birgun.net/haber/milyonlarca-emekliyi-ilgilendiriyor-meclise-kanun-teklifi-verildi-752923",
-      "title": "Milyonlarca emekliyi ilgilendiriyor : Meclise kanun teklifi verildi",
-      "url": "https://www.birgun.net/haber/milyonlarca-emekliyi-ilgilendiriyor-meclise-kanun-teklifi-verildi-752923",
-      "domain": "birgun.net",
-      "seendate": "20261219T083000Z",
-      "language": "Turkish",
-      "sourcecountry": "Turkey",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963793+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.politis.com.cy/cyprus/paideia/1086486/aperghiako-podariko-me-to-kalimera-toy-2027-sta-kharakwmata-ekpaideftikes-orghanwseis-kai-ypoyrghio-paidias",
-      "title": "Απεργιακό ποδαρικό με το καλημέρα του 2027 - Στα χαρακώματα εκπαιδευτικές οργανώσεις και Υπουργείο Παιδείας",
-      "url": "https://www.politis.com.cy/cyprus/paideia/1086486/aperghiako-podariko-me-to-kalimera-toy-2027-sta-kharakwmata-ekpaideftikes-orghanwseis-kai-ypoyrghio-paidias",
-      "domain": "politis.com.cy",
-      "seendate": "20261219T083000Z",
-      "language": "Greek",
-      "sourcecountry": "Cyprus",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963795+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.infobae.com/nicaragua/2026/12/19/el-regimen-de-nicaragua-le-quita-poder-al-ejercito-en-medio-de-la-incertidumbre-por-la-salud-del-dictador-daniel-ortega/",
-      "title": "El régimen de Nicaragua le quita poder al Ejército en medio de la incertidumbre por la salud del dictador Daniel Ortega",
-      "url": "https://www.infobae.com/nicaragua/2026/12/19/el-regimen-de-nicaragua-le-quita-poder-al-ejercito-en-medio-de-la-incertidumbre-por-la-salud-del-dictador-daniel-ortega/",
-      "domain": "infobae.com",
-      "seendate": "20261219T083000Z",
-      "language": "Spanish",
-      "sourcecountry": "Argentina",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963797+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.zazoom.it/2026-12-19/it-wallet-dal-24-dicembre-arriva-il-portafoglio-digitale-europeo-quali-documenti-si-potranno-avere-sullapp-io-e-come-funziona/20077079/",
-      "title": "IT - Wallet dal 24 dicembre arriva il portafoglio digitale europeo | quali documenti si potranno avere sullapp IO e come funziona",
-      "url": "https://www.zazoom.it/2026-12-19/it-wallet-dal-24-dicembre-arriva-il-portafoglio-digitale-europeo-quali-documenti-si-potranno-avere-sullapp-io-e-come-funziona/20077079/",
-      "domain": "zazoom.it",
-      "seendate": "20261219T083000Z",
-      "language": "Italian",
-      "sourcecountry": "Italy",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963800+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.haberturk.com/ekonomi/hepsiburada-nasdaq-borsasindan-gonullu-olarak-cikma-karari-aldi-3936203",
-      "title": "Hepsiburada , Nasdaq borsasından gönüllü olarak çıkma kararı aldı",
-      "url": "https://www.haberturk.com/ekonomi/hepsiburada-nasdaq-borsasindan-gonullu-olarak-cikma-karari-aldi-3936203",
-      "domain": "haberturk.com",
-      "seendate": "20261219T083000Z",
-      "language": "Turkish",
-      "sourcecountry": "Turkey",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963802+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.newindianexpress.com/india/2026/Dec/19/delhi-court-directs-bjp-leader-swamy-to-appear-for-cross-examination-in-national-herald-case-on-jan-13",
-      "title": "Delhi court directs BJP leader Swamy to appear for cross - examination in National Herald case on Jan 13",
-      "url": "https://www.newindianexpress.com/india/2026/Dec/19/delhi-court-directs-bjp-leader-swamy-to-appear-for-cross-examination-in-national-herald-case-on-jan-13",
-      "domain": "newindianexpress.com",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "India",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963804+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.derwesten.de/politik/afd-innenminister-buettner-verfassungsschutz-akten-siegmund-id302220169.html",
-      "title": "AfD - Innenminister prüft eigene Partei – und plötzlich geht alles ganz schnell",
-      "url": "https://www.derwesten.de/politik/afd-innenminister-buettner-verfassungsschutz-akten-siegmund-id302220169.html",
-      "domain": "derwesten.de",
-      "seendate": "20261219T083000Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963807+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html",
-      "title": "El Consejo de Estado rechaza la vía de Sánchez para resolver el IVA de RTVE : 1 . 000 millones de euros en juego",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html",
-      "domain": "elmundo.es",
-      "seendate": "20261219T083000Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963809+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://prachatai.com/journal/2026/12/119836",
-      "title": "ภาคประชาชนผิดหวัง กมธ . สธ . สส . เดินตามรอย สว . ยกร่างแก้กฎหมายบัตรทองไร้เงาประชาชน เปิดทาง  ออนท็อป  รักษาตามกำลังซื้อ",
-      "url": "https://prachatai.com/journal/2026/12/119836",
-      "domain": "prachatai.com",
-      "seendate": "20261219T083000Z",
-      "language": "Thai",
-      "sourcecountry": "Thailand",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963811+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.hawaiinewsnow.com/2026/12/19/police-union-leaders-hawaii-new-york-california-tackle-staffing-shortages/",
-      "title": "Police union leaders from Hawaii , New York , California tackle staffing shortages",
-      "url": "https://www.hawaiinewsnow.com/2026/12/19/police-union-leaders-hawaii-new-york-california-tackle-staffing-shortages/",
-      "domain": "hawaiinewsnow.com",
-      "seendate": "20261219T083000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963813+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://uzmanpara.milliyet.com.tr/uzmanpara/olumunden-bir-gun-once-tum-servetini-vakfa-birakti-yargitaydan-dikkat-ceken-miras-karari-7724926",
-      "title": "Ölümünden bir gün önce tüm servetini vakfa bıraktı ! Yargıtaydan dikkat çeken miras kararı",
-      "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/olumunden-bir-gun-once-tum-servetini-vakfa-birakti-yargitaydan-dikkat-ceken-miras-karari-7724926",
-      "domain": "uzmanpara.milliyet.com.tr",
-      "seendate": "20261219T083000Z",
-      "language": "Turkish",
-      "sourcecountry": "Turkey",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963815+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.canarias7.es/canarias/gran-canaria/justicia-obliga-ayuntamiento-santa-brigida-reconocer-trabajador-20261219072000-nt.html",
-      "title": "La Justicia obliga al Ayuntamiento de Santa Brígida a reconocer a un trabajador su derecho a la flexibilidad horaria para atender a un hijo con discapacidad",
-      "url": "https://www.canarias7.es/canarias/gran-canaria/justicia-obliga-ayuntamiento-santa-brigida-reconocer-trabajador-20261219072000-nt.html",
-      "domain": "canarias7.es",
-      "seendate": "20261219T083000Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963818+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.lansi-savo.fi/uutissuomalainen/10057907",
-      "title": "Yön uutiskooste | Luigi Mangione tuomittiin 35 vuoden vankeuteen , s jatkuu harmaana ja sateisena , Trump sanoo tapaavansa Pohjois - Korean Kimin ensi vuonna",
-      "url": "https://www.lansi-savo.fi/uutissuomalainen/10057907",
-      "domain": "lansi-savo.fi",
-      "seendate": "20261219T083000Z",
-      "language": "Finnish",
-      "sourcecountry": "Finland",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963820+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.ghanamma.com/2026/12/19/ghana-must-consider-restrictions-on-social-media-access-for-children-under-16-apaak-33/",
-      "title": "Ghana must consider restrictions on social media access for children under 16 – Apaak – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/19/ghana-must-consider-restrictions-on-social-media-access-for-children-under-16-apaak-33/",
-      "domain": "ghanamma.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "Ghana",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963822+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://newschannel9.com/news/nation-world/its-life-changing-congress-passes-sweeping-veterans-benefit-package-compensation-bill-america",
-      "title": "It life - changing : Congress passes sweeping veterans benefit package",
-      "url": "https://newschannel9.com/news/nation-world/its-life-changing-congress-passes-sweeping-veterans-benefit-package-compensation-bill-america",
-      "domain": "newschannel9.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963824+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://online-news.it/ucraina-zaluzhny-presenta-le-dimissioni-da-ambasciatore-a-londra-si-riapre-il-dibattito-sul-suo-futuro-politico/",
-      "title": "Ucraina , Zaluzhny presenta le dimissioni da ambasciatore a Londra : si riapre il dibattito sul suo futuro politico",
-      "url": "https://online-news.it/ucraina-zaluzhny-presenta-le-dimissioni-da-ambasciatore-a-londra-si-riapre-il-dibattito-sul-suo-futuro-politico/",
-      "domain": "online-news.it",
-      "seendate": "20261219T010000Z",
-      "language": "Italian",
-      "sourcecountry": "Italy",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963827+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://n.yam.com/Article/20261219118014",
-      "title": "世界局勢台灣的覺醒 | 蕃新聞",
-      "url": "https://n.yam.com/Article/20261219118014",
-      "domain": "n.yam.com",
-      "seendate": "20261219T010000Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963829+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.medicaldaily.com/no-betting-patients-act-clinical-trial-fda-bets-482560",
-      "title": "Bipartisan No Betting on Patients Act Would Ban Wagers on Clinical Trials and FDA Drug Approval Decisions",
-      "url": "https://www.medicaldaily.com/no-betting-patients-act-clinical-trial-fda-bets-482560",
-      "domain": "medicaldaily.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963833+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
-      "title": "La ola de ciberataques pilla al Gobierno con una Ley de Ciberseguridad que lleva dos años en un cajón y un expediente abierto por la Comisión Europea",
-      "url": "https://www.elmundo.es/economia/empresas/2026/12/18/6b256e4afdddff6d608b4585.html",
-      "domain": "elmundo.es",
-      "seendate": "20261219T010000Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963835+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://talkradio1080.iheart.com/content/2026-12-18-ncaa-seeks-to-block-texas-tech-qb-from-playoff-game/",
-      "title": "NCAA Seeks To Block Texas Tech QB From Playoff Game",
-      "url": "https://talkradio1080.iheart.com/content/2026-12-18-ncaa-seeks-to-block-texas-tech-qb-from-playoff-game/",
-      "domain": "talkradio1080.iheart.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963837+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://finance.eastmoney.com/a/202612193959693662.html",
-      "title": "凌晨 ， 科技股全线大涨 ！ 万亿AI巨头 ， 连续飙升 _ 东方财富网",
-      "url": "https://finance.eastmoney.com/a/202612193959693662.html",
-      "domain": "finance.eastmoney.com",
-      "seendate": "20261219T010000Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963840+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.kcbd.com/2026/12/18/ncaa-asks-appeals-court-stop-order-that-granted-castellanos-eligibility/",
-      "title": "Appeals court rejects NCAA request , Castellanos remains eligible for Saturday game",
-      "url": "https://www.kcbd.com/2026/12/18/ncaa-asks-appeals-court-stop-order-that-granted-castellanos-eligibility/",
-      "domain": "kcbd.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963842+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.mining.com/press-release/?id=6b25c06ab92d1e01e4eed035",
-      "title": "Press Release",
-      "url": "https://www.mining.com/press-release/?id=6b25c06ab92d1e01e4eed035",
-      "domain": "mining.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "Canada",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963844+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://royaldutchshellplc.com/2026/12/19/shells-offshore-oil-ambitions-in-uruguay-hit-judicial-barrier-as-court-orders-suspension-of-exploration-in-nations-whale-and-dolphin-sanctuary/",
-      "title": "Shell Offshore Oil Ambitions in Uruguay Hit Judicial Barrier as Court Orders Suspension of Exploration in Nation Whale and Dolphin Sanctuary – Royal Dutch Shell Plc . com",
-      "url": "https://royaldutchshellplc.com/2026/12/19/shells-offshore-oil-ambitions-in-uruguay-hit-judicial-barrier-as-court-orders-suspension-of-exploration-in-nations-whale-and-dolphin-sanctuary/",
-      "domain": "royaldutchshellplc.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "Netherlands",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963847+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://lancasteronline.com/news/national/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution/article_313e2bf3-bf82-50b0-ad96-7331cb7f34f1.html",
-      "title": "Richard Glossip says he was called the  cat man  of death row after avoiding execution 9 times",
-      "url": "https://lancasteronline.com/news/national/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution/article_313e2bf3-bf82-50b0-ad96-7331cb7f34f1.html",
-      "domain": "lancasteronline.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963849+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.libertaddigital.com/espana/2026-12-18/vox-marca-una-linea-roja-con-la-politica-exterior-para-la-formacion-de-un-nuevo-gobierno-7505550/",
-      "title": "VOX marca una línea roja con la política exterior para la formación de un nuevo gobierno",
-      "url": "https://www.libertaddigital.com/espana/2026-12-18/vox-marca-una-linea-roja-con-la-politica-exterior-para-la-formacion-de-un-nuevo-gobierno-7505550/",
-      "domain": "libertaddigital.com",
-      "seendate": "20261219T010000Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963851+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.donga.com/news/Economy/article/all/20261219/135229715/1",
-      "title": "서울 집값 치솟자 경기 지역 경매 찾아나선 실수요자들",
-      "url": "https://www.donga.com/news/Economy/article/all/20261219/135229715/1",
-      "domain": "donga.com",
-      "seendate": "20261219T010000Z",
-      "language": "Korean",
-      "sourcecountry": "South Korea",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963854+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.rand.org/pubs/commentary/2026/12/regulation-tightened-and-gun-deaths-fell-now-rules.html",
-      "title": "Regulation Tightened and Gun Deaths Fell . Now Rules Are Looser . Will the Toll Grow Again ?",
-      "url": "https://www.rand.org/pubs/commentary/2026/12/regulation-tightened-and-gun-deaths-fell-now-rules.html",
-      "domain": "rand.org",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963881+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.novinite.com/view_news.php?id=242120",
-      "title": "Greece Forecasts 2 . 3 % Growth as Public Debt Falls to 128 . 5 % of GDP - Novinite . com",
-      "url": "https://www.novinite.com/view_news.php?id=242120",
-      "domain": "novinite.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "Bulgaria",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963884+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://www.ettoday.net/news/20261219/3291387.htm",
-      "title": "今晨國際頭條 ／ 川普威脅從南韓撤軍 黃仁勳曾向拜登遊說中國政策",
-      "url": "https://www.ettoday.net/news/20261219/3291387.htm",
-      "domain": "ettoday.net",
-      "seendate": "20261219T010000Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963887+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://kenya-today.com/report-somalia-parliament-speaker-accuses-kenyas-nis-chief-of-sheltering-al-shabaab-44945/",
-      "title": "Somalia Parliament Speaker Accuses Kenya NIS Chief of Sheltering Al Shabaab",
-      "url": "https://kenya-today.com/report-somalia-parliament-speaker-accuses-kenyas-nis-chief-of-sheltering-al-shabaab-44945/",
-      "domain": "kenya-today.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "Kenya",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963889+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://newschannel9.com/news/nation-world/new-lawsuit-seeks-footage-of-ilhan-omar-home-search-as-court-records-reveal-special-search-judical-watch",
-      "title": "New lawsuit seeks footage of Ilhan Omar home search as court records reveal special search",
-      "url": "https://newschannel9.com/news/nation-world/new-lawsuit-seeks-footage-of-ilhan-omar-home-search-as-court-records-reveal-special-search-judical-watch",
-      "domain": "newschannel9.com",
-      "seendate": "20261219T010000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963891+00:00",
-      "topics": [
-        "law"
-      ]
-    },
-    {
-      "id": "https://baijiahao.baidu.com/s?id=1884871994775388084",
-      "title": "6人AI作弊被罚 ， 韩国严惩高考严重作弊 ： 10年不能考",
-      "url": "https://baijiahao.baidu.com/s?id=1884871994775388084",
-      "domain": "baijiahao.baidu.com",
-      "seendate": "20261219T010000Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "law",
-      "fetched_at": "2026-12-19T21:18:06.963894+00:00",
-      "topics": [
-        "law"
+        "top"
       ]
     }
   ]
