@@ -1,9 +1,1060 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T06:04:52.858614+00:00",
+  "generated_at": "2026-12-24T13:53:18.400367+00:00",
   "provider": "GDELT DOC API",
   "window": "rolling 7 days",
   "notice": "Discovery feed only; not exhaustive or independently fact-checked.",
-  "article_count": 0,
-  "articles": []
+  "article_count": 75,
+  "articles": [
+    {
+      "id": "https://newsmonkey.be/belgie-wil-inlichtingendiensten-meer-macht-geven-om-terrorisme-spionage-en-cyberaanvallen-te-verstoren/",
+      "title": "België wil inlichtingendiensten meer macht geven",
+      "url": "https://newsmonkey.be/belgie-wil-inlichtingendiensten-meer-macht-geven-om-terrorisme-spionage-en-cyberaanvallen-te-verstoren/",
+      "domain": "newsmonkey.be",
+      "seendate": "20261224T011500Z",
+      "language": "Dutch",
+      "sourcecountry": "Belgium",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524013+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.yucatan.com.mx/mundo/2026/12/23/trump-chips-inteligencia-artificial-nvidia-restricciones-china.html",
+      "title": "Trump reserva para EE . UU . LOS chips de inteligencia artificial más avanzados",
+      "url": "https://www.yucatan.com.mx/mundo/2026/12/23/trump-chips-inteligencia-artificial-nvidia-restricciones-china.html",
+      "domain": "yucatan.com.mx",
+      "seendate": "20261224T011500Z",
+      "language": "Spanish",
+      "sourcecountry": "Mexico",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524033+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://spravy.pozri.sk/clanok/dvaja-utocnici-zo-slovenskej-extraligy-sa-predstavia-na-prestiznom-spenglerovom-pohari-kto-a-ako-to-je-mozne/1618394",
+      "title": "Dvaja útočníci zo slovenskej extraligy sa predstavia na prestížnom Spenglerovom pohári . Kto a ako to je možné ?",
+      "url": "https://spravy.pozri.sk/clanok/dvaja-utocnici-zo-slovenskej-extraligy-sa-predstavia-na-prestiznom-spenglerovom-pohari-kto-a-ako-to-je-mozne/1618394",
+      "domain": "spravy.pozri.sk",
+      "seendate": "20261224T011500Z",
+      "language": "Slovak",
+      "sourcecountry": "Slovak Republic",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524037+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261224000264",
+      "title": "감성코퍼레이션 , 스노우피크 다운 제품군 확대",
+      "url": "https://www.newspim.com/news/view/20261224000264",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524040+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://musavat.com/news/geleceyin-neqliyyat-xeritesinde-azerbaycan-turkiye-gurcustan-ve-ermenistan_1314983.html",
+      "title": "Gələcəyin nəqliyyat xəritəsində Azərbaycan , Türkiyə , Gürcüstan və Ermənistan ...",
+      "url": "https://musavat.com/news/geleceyin-neqliyyat-xeritesinde-azerbaycan-turkiye-gurcustan-ve-ermenistan_1314983.html",
+      "domain": "musavat.com",
+      "seendate": "20261224T011500Z",
+      "language": "Azerbaijani",
+      "sourcecountry": "Azerbaijan",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524043+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://crooksandliars.com/2026/12/missouri-sos-mistakenly-certifies-house",
+      "title": "Missouri SOS Mistakenly Certifies House Members For 4 - Year Terms",
+      "url": "https://crooksandliars.com/2026/12/missouri-sos-mistakenly-certifies-house",
+      "domain": "crooksandliars.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524045+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.bignewsnetwork.com/news/279521685/trump-signs-farm-bill-into-law",
+      "title": "Trump signs farm bill into law",
+      "url": "http://www.bignewsnetwork.com/news/279521685/trump-signs-farm-bill-into-law",
+      "domain": "bignewsnetwork.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524047+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261224000195",
+      "title": "SK트리켐 ,  2026 노사문화대상  대통령상 수상",
+      "url": "https://www.newspim.com/news/view/20261224000195",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524049+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261224000250",
+      "title": "대원제약 , 두 번째 신약 도전장 … P - CAB  파도원  품목허가 신청",
+      "url": "https://www.newspim.com/news/view/20261224000250",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524051+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://ctmirror.org/2026/12/23/chatbots-popular-but-many-residents-are-wary-survey-shows/",
+      "title": "Chatbots popular , but many residents are wary , survey shows",
+      "url": "https://ctmirror.org/2026/12/23/chatbots-popular-but-many-residents-are-wary-survey-shows/",
+      "domain": "ctmirror.org",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524053+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://online-news.it/caregiver-familiari-arriva-la-legge-nazionale-fino-a-400-euro-al-mese-ma-e-scontro-sui-requisiti-e-sulle-tutele/",
+      "title": "Caregiver familiari , arriva la legge nazionale : fino a 400 euro al mese , ma è scontro sui requisiti e sulle tutele",
+      "url": "https://online-news.it/caregiver-familiari-arriva-la-legge-nazionale-fino-a-400-euro-al-mese-ma-e-scontro-sui-requisiti-e-sulle-tutele/",
+      "domain": "online-news.it",
+      "seendate": "20261224T011500Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524055+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://noticiassin.com/mundo/2026/12/24/la-exposicion-prenatal-a-desastres-naturales-altera-hormonas-del-estres-infantiles-2195267/",
+      "title": "La exposición prenatal a desastres naturales altera hormonas del estrés infantiles",
+      "url": "https://noticiassin.com/mundo/2026/12/24/la-exposicion-prenatal-a-desastres-naturales-altera-hormonas-del-estres-infantiles-2195267/",
+      "domain": "noticiassin.com",
+      "seendate": "20261224T011500Z",
+      "language": "Spanish",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524057+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wikitree.co.kr/articles/1185978",
+      "title": "국회 앞에 모인 대학생들  우리만큼 치열하게 토론했나 … 복붙  표현 상처받아",
+      "url": "https://www.wikitree.co.kr/articles/1185978",
+      "domain": "wikitree.co.kr",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524059+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.proceso.com.mx/reportajes/2026/5/2/rebasados-los-servicios-de-inteligencia-en-medio-de-las-tensiones-con-eu-por-el-narco-372166.html",
+      "title": "Rebasados , los servicios de inteligencia en medio de las tensiones con EU por el narco",
+      "url": "https://www.proceso.com.mx/reportajes/2026/5/2/rebasados-los-servicios-de-inteligencia-en-medio-de-las-tensiones-con-eu-por-el-narco-372166.html",
+      "domain": "proceso.com.mx",
+      "seendate": "20261224T011500Z",
+      "language": "Spanish",
+      "sourcecountry": "Mexico",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524061+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://biz.heraldcorp.com/article/10979379",
+      "title": "아동 · 청소년  잊힐 권리  보장 … 부모가 올린 게시물 삭제 지원도",
+      "url": "https://biz.heraldcorp.com/article/10979379",
+      "domain": "biz.heraldcorp.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524066+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.kmib.co.kr/article/20261224500117",
+      "title": "김민석  탄핵 철회론 , 선 넘으면 경고⋯대학생들과는 대화",
+      "url": "https://www.kmib.co.kr/article/20261224500117",
+      "domain": "kmib.co.kr",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524068+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.standard-freeholder.com/press-releases/business-wire/prime-drink-group-agrees-to-extension-of-deadline-to-acquire-prime-capital-investments-inc/",
+      "title": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc .",
+      "url": "https://www.standard-freeholder.com/press-releases/business-wire/prime-drink-group-agrees-to-extension-of-deadline-to-acquire-prime-capital-investments-inc/",
+      "domain": "standard-freeholder.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524070+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.elperiodico.cat/politica/20261224/alvarez-toledo-posa-capdavant-congres-137805255",
+      "title": "Álvarez de Toledo es posa al capdavant del Congrés per esmenar lera Sánchez",
+      "url": "https://www.elperiodico.cat/politica/20261224/alvarez-toledo-posa-capdavant-congres-137805255",
+      "domain": "elperiodico.cat",
+      "seendate": "20261224T011500Z",
+      "language": "Catalan",
+      "sourcecountry": "Spain",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524072+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.1049thewolf.com/2026/12/23/doj-central-illinois-landlord-agrees-to-pay-over-1m-to-resolve-harassment-lawsuit/",
+      "title": "DOJ : Central Illinois landlord agrees to pay over $1M to resolve harassment lawsuit",
+      "url": "https://www.1049thewolf.com/2026/12/23/doj-central-illinois-landlord-agrees-to-pay-over-1m-to-resolve-harassment-lawsuit/",
+      "domain": "1049thewolf.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524074+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://powertalk1360.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
+      "title": "Pres Trump Signs Farm Bill Into Law | PowerTalk 1360 KFIV",
+      "url": "https://powertalk1360.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
+      "domain": "powertalk1360.iheart.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524076+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://news.ltn.com.tw/news/politics/breakingnews/5682158",
+      "title": "日本美女議員公開挺台 ！ 矢板明夫揭 「 欣賞台灣原因 」： 與賴品妤有關 - 政治",
+      "url": "https://news.ltn.com.tw/news/politics/breakingnews/5682158",
+      "domain": "news.ltn.com.tw",
+      "seendate": "20261224T011500Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524079+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261224000248",
+      "title": "강태영 NH농협은행장 연임 … 임기 1년 연장",
+      "url": "https://www.newspim.com/news/view/20261224000248",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524081+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://reason.com/2026/12/23/a-detroit-suburbs-top-cops-used-flock-cameras-to-track-a-critic-a-federal-lawsuit-says/",
+      "title": "A Detroit Suburb Top Cops Used Flock Cameras To Track a Critic , a Federal Lawsuit Says",
+      "url": "https://reason.com/2026/12/23/a-detroit-suburbs-top-cops-used-flock-cameras-to-track-a-critic-a-federal-lawsuit-says/",
+      "domain": "reason.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524083+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.thehindubusinessline.com/opinion/going-beyond-incremental-reform-in-corporate-law/article71849750.ece",
+      "title": "Going beyond incremental reform in corporate law - The HinduBusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/going-beyond-incremental-reform-in-corporate-law/article71849750.ece",
+      "domain": "thehindubusinessline.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "India",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524085+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.malaysiakini.com/news/917098-yoursay-politicians-work-for-rakyat-not-the-other-way-around",
+      "title": "YOURSAY | Politicians work for rakyat , not the other way around",
+      "url": "https://www.malaysiakini.com/news/917098-yoursay-politicians-work-for-rakyat-not-the-other-way-around",
+      "domain": "malaysiakini.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Malaysia",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524087+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://news.mail.ru/incident/73593033/",
+      "title": "Звонок из прошлого : После взрыва под Киевом фамилия полковника ГУР всплыла в истории с угрозами журналисту",
+      "url": "https://news.mail.ru/incident/73593033/",
+      "domain": "news.mail.ru",
+      "seendate": "20261224T011500Z",
+      "language": "Russian",
+      "sourcecountry": "Russia",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524088+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.etoday.co.kr/news/view/2664741",
+      "title": "공사비 갈등 넘고 인허가 속도 내고⋯서울시 , 정비사업 3만 가구 착공",
+      "url": "https://www.etoday.co.kr/news/view/2664741",
+      "domain": "etoday.co.kr",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524091+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.whec.com/ap-top-news/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/",
+      "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
+      "url": "https://www.whec.com/ap-top-news/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go/",
+      "domain": "whec.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524092+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.nbd.com.cn/articles/2026-12-24/4686071.html",
+      "title": "翻倍  牛股  突发公告 ： 拟终止重大资产重组",
+      "url": "https://www.nbd.com.cn/articles/2026-12-24/4686071.html",
+      "domain": "nbd.com.cn",
+      "seendate": "20261224T011500Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524094+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://wpde.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice",
+      "title": "Somali refugees offered $3 , 000 and a flight to leave US by Feb . 15 or face deportation",
+      "url": "https://wpde.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice",
+      "domain": "wpde.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524096+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261224000169",
+      "title": "카카오맵 , 초 단위 서울  초정밀 버스  시범 운영",
+      "url": "https://www.newspim.com/news/view/20261224000169",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524097+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/24/the-myth-of-unanimity-what-ghanaians-actually-think-about-the-anti-lgbtq-bill-57/",
+      "title": "The myth of unanimity : What Ghanaians actually think about the Anti - LGBTQ+ Bill – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/24/the-myth-of-unanimity-what-ghanaians-actually-think-about-the-anti-lgbtq-bill-57/",
+      "domain": "ghanamma.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Ghana",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524099+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://baomoi.com/co-phieu-hnx-chuyen-sang-hose-nha-dau-tu-huong-loi-gi-c56833475.epi",
+      "title": "Cổ phiếu HNX chuyển sang HoSE : Nhà đầu tư hưởng lợi gì ?",
+      "url": "https://baomoi.com/co-phieu-hnx-chuyen-sang-hose-nha-dau-tu-huong-loi-gi-c56833475.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261224T011500Z",
+      "language": "Vietnamese",
+      "sourcecountry": "Vietnam",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524101+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://baomoi.com/giao-duc-nam-2026-nhung-be-boi-gay-chan-dong-va-cuoc-cai-to-chua-tung-co-c56833554.epi",
+      "title": "Giáo dục năm 2026 : Những bê bối gây chấn động và cuộc cải tổ chưa từng có",
+      "url": "https://baomoi.com/giao-duc-nam-2026-nhung-be-boi-gay-chan-dong-va-cuoc-cai-to-chua-tung-co-c56833554.epi",
+      "domain": "baomoi.com",
+      "seendate": "20261224T011500Z",
+      "language": "Vietnamese",
+      "sourcecountry": "Vietnam",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524103+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://townhall.com/news/amy-curtis/2026/12/23/rachel-maddow-doge-election-interference-n2688539",
+      "title": "Rachel Maddow Calls for Prosecutions , Alleging DOGE Stole Information to  Interfere  in Midterms",
+      "url": "https://townhall.com/news/amy-curtis/2026/12/23/rachel-maddow-doge-election-interference-n2688539",
+      "domain": "townhall.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524106+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261224000187",
+      "title": "교원투어 여행이지 , 내년  몽골 울란바토르 마라톤 참가  패키지 출시",
+      "url": "https://www.newspim.com/news/view/20261224000187",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524108+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/24/techiman-north-assembly-disburses-gh%E2%82%B5270000-to-empower-80-persons-with-disabilities-10/",
+      "title": "Techiman North Assembly disburses GH₵270 , 000 to empower 80 persons with disabilities – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/24/techiman-north-assembly-disburses-gh%E2%82%B5270000-to-empower-80-persons-with-disabilities-10/",
+      "domain": "ghanamma.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Ghana",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524110+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://runews24.ru/politics/24/12/2026/prezident-polshi-trebuet-vernut-pugoviczu-v-mire-kulturnyix-lyudej-ee-vozvrashhayut",
+      "title": "Президент Польши требует вернуть пуговицу : « В мире культурных людей ее возвращают »",
+      "url": "https://runews24.ru/politics/24/12/2026/prezident-polshi-trebuet-vernut-pugoviczu-v-mire-kulturnyix-lyudej-ee-vozvrashhayut",
+      "domain": "runews24.ru",
+      "seendate": "20261224T011500Z",
+      "language": "Russian",
+      "sourcecountry": "Russia",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524112+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261222000285",
+      "title": "AI 비서가 건 전화입니다 … KT · 피클 , 통화 인증체계 만든다",
+      "url": "https://www.newspim.com/news/view/20261222000285",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524113+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://english.news.cn/northamerica/20261224/30396105ea3e454998c639132bf894f7/c.html",
+      "title": "Trump signs farm bill into law - Xinhua",
+      "url": "https://english.news.cn/northamerica/20261224/30396105ea3e454998c639132bf894f7/c.html",
+      "domain": "english.news.cn",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524115+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://ktxs.com/news/nation-world/white-house-stresses-enforcement-of-existing-laws-as-congress-seeks-ai-safeguards",
+      "title": "White House stresses enforcement of existing laws as Congress seeks AI safeguards",
+      "url": "https://ktxs.com/news/nation-world/white-house-stresses-enforcement-of-existing-laws-as-congress-seeks-ai-safeguards",
+      "domain": "ktxs.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524117+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wikitree.co.kr/articles/1185971",
+      "title": "개교 40년 만의 첫 학생총회에서 반대 단 2명 … 포스텍도 탄핵소추 규탄",
+      "url": "https://www.wikitree.co.kr/articles/1185971",
+      "domain": "wikitree.co.kr",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524119+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.intelligencer.ca/press-releases/newsfile/sranan-gold-closes-oversubscribed-private-placement-for-approximately-c2-96-million/",
+      "title": "Sranan Gold Closes Oversubscribed Private Placement for Approximately C$2 . 96 Million",
+      "url": "https://www.intelligencer.ca/press-releases/newsfile/sranan-gold-closes-oversubscribed-private-placement-for-approximately-c2-96-million/",
+      "domain": "intelligencer.ca",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524121+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://tucson.com/news/local/border/article_17b828e4-a8b7-41e2-8e2e-eddca2dcd722.html",
+      "title": "DHS waives more laws in Arizona tribal border wall fight",
+      "url": "https://tucson.com/news/local/border/article_17b828e4-a8b7-41e2-8e2e-eddca2dcd722.html",
+      "domain": "tucson.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524123+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.tigerrag.com/lsu-hiring-ncaa-baggage-king-jeremy-pruitt-as-dc-is-far-fetched-says-national-writer-on-tiger-rag-radio/",
+      "title": "LSU Hiring NCAA Baggage King Jeremy Pruitt As DC Is  Far - Fetched , Says National Writer On Tiger Rag Radio",
+      "url": "https://www.tigerrag.com/lsu-hiring-ncaa-baggage-king-jeremy-pruitt-as-dc-is-far-fetched-says-national-writer-on-tiger-rag-radio/",
+      "domain": "tigerrag.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524124+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://laopinion.com/2026/12/23/organizaciones-demandan-al-irs-y-al-tesoro-por-nueva-regla-que-frena-creditos-fiscales-a-inmigrantes/",
+      "title": "Organizaciones demandan al IRS y al Tesoro por nueva regla que frena créditos fiscales a inmigrantes",
+      "url": "https://laopinion.com/2026/12/23/organizaciones-demandan-al-irs-y-al-tesoro-por-nueva-regla-que-frena-creditos-fiscales-a-inmigrantes/",
+      "domain": "laopinion.com",
+      "seendate": "20261224T011500Z",
+      "language": "Spanish",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524126+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.1049thewolf.com/2026/12/23/durbin-returns-to-illinois-as-a-citizen-after-44-years-in-federal-office/",
+      "title": "Durbin returns to Illinois  as a citizen  after 44 years in federal office",
+      "url": "https://www.1049thewolf.com/2026/12/23/durbin-returns-to-illinois-as-a-citizen-after-44-years-in-federal-office/",
+      "domain": "1049thewolf.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524128+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://thanhnien.vn/nam-cuoi-thi-3-mon-vao-lop-10-luu-y-gi-cho-nhung-nam-sau-185261223224425866.htm",
+      "title": "Năm cuối thi 3 môn vào lớp 10 , lưu ý gì cho những năm sau ?",
+      "url": "https://thanhnien.vn/nam-cuoi-thi-3-mon-vao-lop-10-luu-y-gi-cho-nhung-nam-sau-185261223224425866.htm",
+      "domain": "thanhnien.vn",
+      "seendate": "20261224T011500Z",
+      "language": "Vietnamese",
+      "sourcecountry": "Vietnam",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524130+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.chinatimes.com/realtimenews/20261223005267-260407",
+      "title": "角逐高市副議長未果 李雨庭批協調小組 ： 究竟發揮什麼作用 - 政治",
+      "url": "https://www.chinatimes.com/realtimenews/20261223005267-260407",
+      "domain": "chinatimes.com",
+      "seendate": "20261224T011500Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524131+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.163.com/dy/article/LETCOGCN0519DDQ2.html",
+      "title": "芯片股反攻 ， 道指重回50000点 ！ 英伟达涨超4 %， 稀土板块上演过山车 ， 金银V型反转",
+      "url": "https://www.163.com/dy/article/LETCOGCN0519DDQ2.html",
+      "domain": "163.com",
+      "seendate": "20261224T011500Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524133+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wsaz.com/2026/12/23/department-children-youth-completes-review-county-agency-responses-involving-vinton-county-family/",
+      "title": "Department of Children and Youth completes review of county agency responses involving Vinton County family",
+      "url": "https://www.wsaz.com/2026/12/23/department-children-youth-completes-review-county-agency-responses-involving-vinton-county-family/",
+      "domain": "wsaz.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524135+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wikitree.co.kr/articles/1185995",
+      "title": "[ 대학가 탄핵 반발 ]  이명박 때 광우병 시위처럼 걷잡을 수 없을 것",
+      "url": "https://www.wikitree.co.kr/articles/1185995",
+      "domain": "wikitree.co.kr",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524137+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.vecernji.ba/vijesti/blagdani-su-izazov-za-osobe-s-iritabilnim-crijevima-nutricionistica-otkriva-kako-izbjeci-tegobe-2025406",
+      "title": "Blagdani su izazov za osobe s iritabilnim crijevima : Nutricionistica otkriva kako izbjeći tegobe",
+      "url": "https://www.vecernji.ba/vijesti/blagdani-su-izazov-za-osobe-s-iritabilnim-crijevima-nutricionistica-otkriva-kako-izbjeci-tegobe-2025406",
+      "domain": "vecernji.ba",
+      "seendate": "20261224T011500Z",
+      "language": "Croatian",
+      "sourcecountry": "Bosnia-Herzegovina",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524140+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/24/huudu-yahaya-laid-to-rest-in-tamale-52/",
+      "title": "Huudu Yahaya Laid To Rest In Tamale – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/24/huudu-yahaya-laid-to-rest-in-tamale-52/",
+      "domain": "ghanamma.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Ghana",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524144+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.intelligencer.ca/press-releases/business-wire/prime-drink-group-agrees-to-extension-of-deadline-to-acquire-prime-capital-investments-inc/",
+      "title": "Prime Drink Group Agrees to Extension of Deadline to Acquire Prime Capital Investments Inc .",
+      "url": "https://www.intelligencer.ca/press-releases/business-wire/prime-drink-group-agrees-to-extension-of-deadline-to-acquire-prime-capital-investments-inc/",
+      "domain": "intelligencer.ca",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524146+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wikitree.co.kr/articles/1185990",
+      "title": "한동훈 , 대학생 행진에  2026 빛의 혁명 … 이재명 대통령은 숨지 말고 나오라",
+      "url": "https://www.wikitree.co.kr/articles/1185990",
+      "domain": "wikitree.co.kr",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524148+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://laopinion.com/2026/12/23/encuesta-revela-que-mayoria-de-ciudadanos-cree-que-trump-veto-ley-sobre-epstein-para-protegerse-y-encubrir-a-otros/",
+      "title": "Encuesta revela que mayoría de ciudadanos cree que Trump vetó ley sobre Epstein para protegerse y encubrir a otros",
+      "url": "https://laopinion.com/2026/12/23/encuesta-revela-que-mayoria-de-ciudadanos-cree-que-trump-veto-ley-sobre-epstein-para-protegerse-y-encubrir-a-otros/",
+      "domain": "laopinion.com",
+      "seendate": "20261224T011500Z",
+      "language": "Spanish",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524149+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261224000190",
+      "title": "한샘 , 올해 56개 기관에 유휴 가구 기부",
+      "url": "https://www.newspim.com/news/view/20261224000190",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524151+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261224000275",
+      "title": "에이치케이 , 원전 해체 관련 특허 3건 확보",
+      "url": "https://www.newspim.com/news/view/20261224000275",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524153+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://drimble.nl/economie/analyse/109001331/media-china-dreigt-export-aardmetalen-verder-af-te-knijpen.html",
+      "title": "Media : China dreigt export aardmetalen verder af te knijpen",
+      "url": "https://drimble.nl/economie/analyse/109001331/media-china-dreigt-export-aardmetalen-verder-af-te-knijpen.html",
+      "domain": "drimble.nl",
+      "seendate": "20261224T011500Z",
+      "language": "Dutch",
+      "sourcecountry": "Netherlands",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524155+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://wwmt.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice",
+      "title": "Somali refugees offered $3 , 000 and a flight to leave US by Feb . 15 or face deportation",
+      "url": "https://wwmt.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice",
+      "domain": "wwmt.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524157+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.kmib.co.kr/article/20261224500058",
+      "title": "美 · 中 무역휴전 내년 7월까지 연장⋯중국 보복 , 일단 수면 아래로",
+      "url": "https://www.kmib.co.kr/article/20261224500058",
+      "domain": "kmib.co.kr",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524158+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://arabic.euronews.com/2026/12/23/nvidia-will-retain-ownership-of-ai-chips-in-uncertain-deals-says-huang",
+      "title": "إنفيديا تحتفظ بملكية رقائق الذكاء الاصطناعي في الصفقات المشكوك في مشتريها",
+      "url": "https://arabic.euronews.com/2026/12/23/nvidia-will-retain-ownership-of-ai-chips-in-uncertain-deals-says-huang",
+      "domain": "arabic.euronews.com",
+      "seendate": "20261224T011500Z",
+      "language": "Arabic",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524160+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.inquisitr.com/andy-burnham-christmas-message-homeless-charity/",
+      "title": "Andy Burnham skips Downing Street for homeless charity",
+      "url": "https://www.inquisitr.com/andy-burnham-christmas-message-homeless-charity/",
+      "domain": "inquisitr.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524162+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.elperiodico.cat/politica/20261224/fiscalia-europea-demana-suprem-supervisi-137804380",
+      "title": "La Fiscalia Europea demana al Suprem que supervisi la investigació sobre Vox",
+      "url": "https://www.elperiodico.cat/politica/20261224/fiscalia-europea-demana-suprem-supervisi-137804380",
+      "domain": "elperiodico.cat",
+      "seendate": "20261224T011500Z",
+      "language": "Catalan",
+      "sourcecountry": "Spain",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524165+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://news.ltn.com.tw/news/world/breakingnews/5682180",
+      "title": "聯合國秘書長接班陷僵 波拉德暫代領導人至明年2月底 - 國際",
+      "url": "https://news.ltn.com.tw/news/world/breakingnews/5682180",
+      "domain": "news.ltn.com.tw",
+      "seendate": "20261224T011500Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524168+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://wtag.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
+      "title": "Pres Trump Signs Farm Bill Into Law",
+      "url": "https://wtag.iheart.com/content/2026-12-23-pres-trump-signs-farm-bill-into-law/",
+      "domain": "wtag.iheart.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524169+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.closermag.fr/people/clint-eastwood-le-medecin-legiste-du-comte-de-monterey-revele-la-vraie-cause-de-sa-mort-en-vertu-de-la-legislation-californienne-3676441",
+      "title": "Clint Eastwood : le médecin légiste du comté de Monterey révèle la vraie cause de sa mort  en vertu de la législation californienne",
+      "url": "https://www.closermag.fr/people/clint-eastwood-le-medecin-legiste-du-comte-de-monterey-revele-la-vraie-cause-de-sa-mort-en-vertu-de-la-legislation-californienne-3676441",
+      "domain": "closermag.fr",
+      "seendate": "20261224T011500Z",
+      "language": "French",
+      "sourcecountry": "France",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524171+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://macaudailytimes.com.mo/govt-to-provide-annual-childcare-supplement-of-up-to-mop18000.html",
+      "title": "Govt to provide annual childcare supplement of up to MOP18 , 000 – MACAU DAILY TIMES 澳門每日時報",
+      "url": "https://macaudailytimes.com.mo/govt-to-provide-annual-childcare-supplement-of-up-to-mop18000.html",
+      "domain": "macaudailytimes.com.mo",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Macau",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524173+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://punchng.com/from-nelfund-to-national-assembly-library/",
+      "title": "Gbajabiamila and NELFUND : How the student loan Bill succeede",
+      "url": "https://punchng.com/from-nelfund-to-national-assembly-library/",
+      "domain": "punchng.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Nigeria",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524175+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://foxbaltimore.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice",
+      "title": "Somali refugees offered $3 , 000 and a flight to leave US by Feb . 15 or face deportation",
+      "url": "https://foxbaltimore.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice",
+      "domain": "foxbaltimore.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524176+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wikitree.co.kr/articles/1185941",
+      "title": "인연 끊고 싶냐  아버지 전화까지 … 전남대서도  탄핵소추 규탄  91 % 찬성",
+      "url": "https://www.wikitree.co.kr/articles/1185941",
+      "domain": "wikitree.co.kr",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524178+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://interior-news.com/2026/12/23/days-after-kelowna-rcmp-shakeup-city-opens-bid-for-tiered-policing-review/",
+      "title": "Days after Kelowna RCMP shakeup , city opens bid for tiered policing review | The Interior News",
+      "url": "https://interior-news.com/2026/12/23/days-after-kelowna-rcmp-shakeup-city-opens-bid-for-tiered-policing-review/",
+      "domain": "interior-news.com",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524180+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261224000237",
+      "title": "교보증권 , 세전 연 5 . 94 % 추구 월지급식 ELB 공모",
+      "url": "https://www.newspim.com/news/view/20261224000237",
+      "domain": "newspim.com",
+      "seendate": "20261224T011500Z",
+      "language": "Korean",
+      "sourcecountry": "South Korea",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524183+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.budapesttimes.hu/hungary/in-praise-of-the-brave/",
+      "title": "In praise of the brave - The Budapest Times",
+      "url": "https://www.budapesttimes.hu/hungary/in-praise-of-the-brave/",
+      "domain": "budapesttimes.hu",
+      "seendate": "20261224T011500Z",
+      "language": "English",
+      "sourcecountry": "Hungary",
+      "topic": "law",
+      "fetched_at": "2026-12-24T13:52:27.524185+00:00",
+      "topics": [
+        "law"
+      ]
+    }
+  ]
 }
