@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T22:55:52.771716+00:00",
+  "generated_at": "2026-12-26T05:53:45.003240+00:00",
   "provider": "GDELT DOC API",
   "window": "rolling 7 days",
   "notice": "Discovery feed only; not exhaustive or independently fact-checked.",
-  "article_count": 138,
+  "article_count": 75,
   "articles": [
     {
       "id": "https://www1.folha.uol.com.br/mercado/2026/12/governo-divulga-calendario-de-pagamento-do-bolsa-familia-em-2027-veja-datas.shtml",
@@ -15,7 +15,7 @@
       "language": "Portuguese",
       "sourcecountry": "Brazil",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245547+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488502+00:00",
       "topics": [
         "markets"
       ]
@@ -29,7 +29,7 @@
       "language": "Serbian",
       "sourcecountry": "Serbia",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245571+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488526+00:00",
       "topics": [
         "markets"
       ]
@@ -43,7 +43,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245574+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488529+00:00",
       "topics": [
         "markets"
       ]
@@ -57,10 +57,9 @@
       "language": "English",
       "sourcecountry": "India",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245575+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488531+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -72,7 +71,7 @@
       "language": "Spanish",
       "sourcecountry": "Spain",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245577+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488532+00:00",
       "topics": [
         "markets"
       ]
@@ -86,7 +85,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245581+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488536+00:00",
       "topics": [
         "markets"
       ]
@@ -100,7 +99,7 @@
       "language": "Serbian",
       "sourcecountry": "",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245582+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488537+00:00",
       "topics": [
         "markets"
       ]
@@ -114,7 +113,7 @@
       "language": "Serbian",
       "sourcecountry": "Serbia",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245584+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488539+00:00",
       "topics": [
         "markets"
       ]
@@ -128,7 +127,7 @@
       "language": "Turkish",
       "sourcecountry": "Turkey",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245585+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488540+00:00",
       "topics": [
         "markets"
       ]
@@ -142,7 +141,7 @@
       "language": "English",
       "sourcecountry": "United Kingdom",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245588+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488543+00:00",
       "topics": [
         "markets"
       ]
@@ -156,7 +155,7 @@
       "language": "Turkish",
       "sourcecountry": "Turkey",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245590+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488545+00:00",
       "topics": [
         "markets"
       ]
@@ -170,7 +169,7 @@
       "language": "Turkish",
       "sourcecountry": "Turkey",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245591+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488546+00:00",
       "topics": [
         "markets"
       ]
@@ -184,7 +183,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245593+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488547+00:00",
       "topics": [
         "markets"
       ]
@@ -198,7 +197,7 @@
       "language": "French",
       "sourcecountry": "France",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245595+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488549+00:00",
       "topics": [
         "markets"
       ]
@@ -212,7 +211,7 @@
       "language": "Serbian",
       "sourcecountry": "",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245596+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488550+00:00",
       "topics": [
         "markets"
       ]
@@ -226,7 +225,7 @@
       "language": "Norwegian",
       "sourcecountry": "Norway",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245598+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488551+00:00",
       "topics": [
         "markets"
       ]
@@ -240,7 +239,7 @@
       "language": "Albanian",
       "sourcecountry": "Albania",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245599+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488552+00:00",
       "topics": [
         "markets"
       ]
@@ -254,7 +253,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245601+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488554+00:00",
       "topics": [
         "markets"
       ]
@@ -268,7 +267,7 @@
       "language": "Spanish",
       "sourcecountry": "Argentina",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245604+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488557+00:00",
       "topics": [
         "markets"
       ]
@@ -282,7 +281,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245605+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488560+00:00",
       "topics": [
         "markets"
       ]
@@ -296,7 +295,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245607+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488561+00:00",
       "topics": [
         "markets"
       ]
@@ -310,7 +309,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245608+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488562+00:00",
       "topics": [
         "markets"
       ]
@@ -324,7 +323,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245610+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488563+00:00",
       "topics": [
         "markets"
       ]
@@ -338,10 +337,9 @@
       "language": "English",
       "sourcecountry": "Ireland",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245612+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488565+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -353,10 +351,9 @@
       "language": "Swedish",
       "sourcecountry": "Sweden",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245613+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488566+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -368,7 +365,7 @@
       "language": "English",
       "sourcecountry": "India",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245615+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488568+00:00",
       "topics": [
         "markets"
       ]
@@ -382,10 +379,9 @@
       "language": "English",
       "sourcecountry": "United Kingdom",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245616+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488569+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -397,10 +393,9 @@
       "language": "Indonesian",
       "sourcecountry": "Indonesia",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245618+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488570+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -412,7 +407,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245620+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488573+00:00",
       "topics": [
         "markets"
       ]
@@ -426,7 +421,7 @@
       "language": "English",
       "sourcecountry": "Ireland",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245622+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488574+00:00",
       "topics": [
         "markets"
       ]
@@ -440,7 +435,7 @@
       "language": "Hindi",
       "sourcecountry": "India",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245623+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488576+00:00",
       "topics": [
         "markets"
       ]
@@ -454,7 +449,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245624+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488577+00:00",
       "topics": [
         "markets"
       ]
@@ -468,10 +463,9 @@
       "language": "Greek",
       "sourcecountry": "Greece",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245626+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488578+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -483,7 +477,7 @@
       "language": "Serbian",
       "sourcecountry": "Serbia",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245627+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488580+00:00",
       "topics": [
         "markets"
       ]
@@ -497,7 +491,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245629+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488581+00:00",
       "topics": [
         "markets"
       ]
@@ -511,7 +505,7 @@
       "language": "English",
       "sourcecountry": "Niger",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245630+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488582+00:00",
       "topics": [
         "markets"
       ]
@@ -525,7 +519,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245632+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488583+00:00",
       "topics": [
         "markets"
       ]
@@ -539,7 +533,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245633+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488585+00:00",
       "topics": [
         "markets"
       ]
@@ -553,7 +547,7 @@
       "language": "Greek",
       "sourcecountry": "Greece",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245635+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488586+00:00",
       "topics": [
         "markets"
       ]
@@ -567,7 +561,7 @@
       "language": "Greek",
       "sourcecountry": "Greece",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245636+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488587+00:00",
       "topics": [
         "markets"
       ]
@@ -581,7 +575,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245637+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488589+00:00",
       "topics": [
         "markets"
       ]
@@ -595,7 +589,7 @@
       "language": "Ukrainian",
       "sourcecountry": "Ukraine",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245666+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488590+00:00",
       "topics": [
         "markets"
       ]
@@ -609,7 +603,7 @@
       "language": "Indonesian",
       "sourcecountry": "Indonesia",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245669+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488591+00:00",
       "topics": [
         "markets"
       ]
@@ -623,7 +617,7 @@
       "language": "Russian",
       "sourcecountry": "Russia",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245671+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488592+00:00",
       "topics": [
         "markets"
       ]
@@ -637,10 +631,9 @@
       "language": "Greek",
       "sourcecountry": "Greece",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245673+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488594+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -652,7 +645,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245676+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488595+00:00",
       "topics": [
         "markets"
       ]
@@ -666,7 +659,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245678+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488596+00:00",
       "topics": [
         "markets"
       ]
@@ -680,7 +673,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245681+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488600+00:00",
       "topics": [
         "markets"
       ]
@@ -694,7 +687,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245683+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488601+00:00",
       "topics": [
         "markets"
       ]
@@ -708,7 +701,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245685+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488602+00:00",
       "topics": [
         "markets"
       ]
@@ -722,10 +715,9 @@
       "language": "English",
       "sourcecountry": "Greece",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245687+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488604+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -737,7 +729,7 @@
       "language": "English",
       "sourcecountry": "Sri Lanka",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245689+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488606+00:00",
       "topics": [
         "markets"
       ]
@@ -751,7 +743,7 @@
       "language": "English",
       "sourcecountry": "Ghana",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245691+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488608+00:00",
       "topics": [
         "markets"
       ]
@@ -765,7 +757,7 @@
       "language": "Spanish",
       "sourcecountry": "Argentina",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245693+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488609+00:00",
       "topics": [
         "markets"
       ]
@@ -779,7 +771,7 @@
       "language": "Greek",
       "sourcecountry": "Greece",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245696+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488611+00:00",
       "topics": [
         "markets"
       ]
@@ -793,7 +785,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245698+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488612+00:00",
       "topics": [
         "markets"
       ]
@@ -807,7 +799,7 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245700+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488613+00:00",
       "topics": [
         "markets"
       ]
@@ -821,10 +813,9 @@
       "language": "Spanish",
       "sourcecountry": "Argentina",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245702+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488615+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -836,7 +827,7 @@
       "language": "Albanian",
       "sourcecountry": "Albania",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245705+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488616+00:00",
       "topics": [
         "markets"
       ]
@@ -850,7 +841,7 @@
       "language": "Indonesian",
       "sourcecountry": "Indonesia",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245707+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488617+00:00",
       "topics": [
         "markets"
       ]
@@ -864,10 +855,9 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245709+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488619+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -879,7 +869,7 @@
       "language": "German",
       "sourcecountry": "Germany",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245711+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488620+00:00",
       "topics": [
         "markets"
       ]
@@ -893,7 +883,7 @@
       "language": "Vietnamese",
       "sourcecountry": "Vietnam",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245712+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488622+00:00",
       "topics": [
         "markets"
       ]
@@ -907,7 +897,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245714+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488623+00:00",
       "topics": [
         "markets"
       ]
@@ -921,7 +911,7 @@
       "language": "English",
       "sourcecountry": "Ghana",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245715+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488624+00:00",
       "topics": [
         "markets"
       ]
@@ -935,7 +925,7 @@
       "language": "English",
       "sourcecountry": "India",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245717+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488626+00:00",
       "topics": [
         "markets"
       ]
@@ -949,7 +939,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245718+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488627+00:00",
       "topics": [
         "markets"
       ]
@@ -963,7 +953,7 @@
       "language": "Russian",
       "sourcecountry": "Russia",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245720+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488630+00:00",
       "topics": [
         "markets"
       ]
@@ -977,7 +967,7 @@
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245723+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488633+00:00",
       "topics": [
         "markets"
       ]
@@ -991,7 +981,7 @@
       "language": "Serbian",
       "sourcecountry": "Serbia",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245724+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488634+00:00",
       "topics": [
         "markets"
       ]
@@ -1005,7 +995,7 @@
       "language": "Japanese",
       "sourcecountry": "Japan",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245726+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488635+00:00",
       "topics": [
         "markets"
       ]
@@ -1019,7 +1009,7 @@
       "language": "Chinese",
       "sourcecountry": "",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245728+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488637+00:00",
       "topics": [
         "markets"
       ]
@@ -1033,10 +1023,9 @@
       "language": "Turkish",
       "sourcecountry": "Turkey",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245729+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488638+00:00",
       "topics": [
-        "markets",
-        "conflict"
+        "markets"
       ]
     },
     {
@@ -1048,7 +1037,7 @@
       "language": "Japanese",
       "sourcecountry": "Japan",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245731+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488639+00:00",
       "topics": [
         "markets"
       ]
@@ -1062,892 +1051,9 @@
       "language": "English",
       "sourcecountry": "United States",
       "topic": "markets",
-      "fetched_at": "2026-12-25T22:55:10.245732+00:00",
+      "fetched_at": "2026-12-26T05:53:05.488640+00:00",
       "topics": [
-        "markets",
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5937320/menbud-perkuat-jejak-budaya-borobudur-dan-persahabatan-ri-sri-lanka",
-      "title": "Menbud perkuat jejak budaya Borobudur dan persahabatan RI - Sri Lanka",
-      "url": "https://www.antaranews.com/berita/5937320/menbud-perkuat-jejak-budaya-borobudur-dan-persahabatan-ri-sri-lanka",
-      "domain": "antaranews.com",
-      "seendate": "20261225T120000Z",
-      "language": "Indonesian",
-      "sourcecountry": "Indonesia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920117+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.hespress.com/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D9%8A%D8%A8%D9%8A-%D8%AA%D8%A7%D8%B2%D8%A9-%D9%82%D8%A8%D9%84-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-1861203.html",
-      "title": "الصنايبي :  تازة قبل غزة  .. والمصلحة الوطنية المغربية فوق كل اعتبار",
-      "url": "https://www.hespress.com/%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D9%8A%D8%A8%D9%8A-%D8%AA%D8%A7%D8%B2%D8%A9-%D9%82%D8%A8%D9%84-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D9%84%D8%AD%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-1861203.html",
-      "domain": "hespress.com",
-      "seendate": "20261225T120000Z",
-      "language": "Arabic",
-      "sourcecountry": "Morocco",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920136+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.20minutos.es/internacional/iran-responde-las-amenazas-trump-le-advierte-si-le-ataca-nuevo-paralizara-produccion-petroleo-gas-durante-anos_7077694_0.html",
-      "title": "Irán responde a las amenazas de Trump y le advierte : si le ataca de nuevo paralizará la producción de petróleo y gas durante años",
-      "url": "https://www.20minutos.es/internacional/iran-responde-las-amenazas-trump-le-advierte-si-le-ataca-nuevo-paralizara-produccion-petroleo-gas-durante-anos_7077694_0.html",
-      "domain": "20minutos.es",
-      "seendate": "20261225T120000Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920138+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.larazon.es/internacional/rusia-acusa-kiev-mas-3500-violaciones-tregua-navidad_202612256b2e5688ca3ee244ee0b7fe8.html",
-      "title": "Rusia acusa a Kiev de más de 3 . 500 violaciones de la tregua de Navidad",
-      "url": "https://www.larazon.es/internacional/rusia-acusa-kiev-mas-3500-violaciones-tregua-navidad_202612256b2e5688ca3ee244ee0b7fe8.html",
-      "domain": "larazon.es",
-      "seendate": "20261225T120000Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920142+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://thestatesmanonline.com/minister-imposes-curfew-and-weapons-ban-in-bunkpurugu/",
-      "title": "Minister imposes curfew and weapons ban in Bunkpurugu – The New Statesman :: Ghana Oldest Mainstream Newspaper since 1949",
-      "url": "https://thestatesmanonline.com/minister-imposes-curfew-and-weapons-ban-in-bunkpurugu/",
-      "domain": "thestatesmanonline.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Ghana",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920143+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.newspressnow.com/news/world_news/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_92ffea39-ec81-5637-8d38-db810b9515a2.html",
-      "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-      "url": "https://www.newspressnow.com/news/world_news/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article_92ffea39-ec81-5637-8d38-db810b9515a2.html",
-      "domain": "newspressnow.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920145+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://naslovi.net/2026-12-25/nin/arakci-otvaranje-ormuskog-moreuza-zavisi-od-obustavljanja-americke-agresije/42788747",
-      "title": "Arakči : Otvaranje Ormuskog moreuza zavisi od obustavljanja američke agresije",
-      "url": "https://naslovi.net/2026-12-25/nin/arakci-otvaranje-ormuskog-moreuza-zavisi-od-obustavljanja-americke-agresije/42788747",
-      "domain": "naslovi.net",
-      "seendate": "20261225T120000Z",
-      "language": "Bosnian",
-      "sourcecountry": "Serbia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920149+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://m24digital.com/un-colectivero-y-un-pasajero-terminaron-a-los-golpes-en-moreno/",
-      "title": "Un colectivero y un pasajero terminaron a los golpes en Moreno – M24Digital",
-      "url": "https://m24digital.com/un-colectivero-y-un-pasajero-terminaron-a-los-golpes-en-moreno/",
-      "domain": "m24digital.com",
-      "seendate": "20261225T120000Z",
-      "language": "Spanish",
-      "sourcecountry": "Argentina",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920152+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5937332/menteri-kebudayaan-dorong-kerja-sama-permuseuman-indonesia-sri-lanka",
-      "title": "Menteri Kebudayaan dorong kerja sama permuseuman Indonesia -- Sri Lanka",
-      "url": "https://www.antaranews.com/berita/5937332/menteri-kebudayaan-dorong-kerja-sama-permuseuman-indonesia-sri-lanka",
-      "domain": "antaranews.com",
-      "seendate": "20261225T120000Z",
-      "language": "Indonesian",
-      "sourcecountry": "Indonesia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920155+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://sixactualites.fr/actualites/treve-de-noel-moscou-et-kiev-saccusent-mutuellement-de-violations/135074/",
-      "title": "Trêve de Noël : Moscou et Kiev saccusent mutuellement de violations",
-      "url": "https://sixactualites.fr/actualites/treve-de-noel-moscou-et-kiev-saccusent-mutuellement-de-violations/135074/",
-      "domain": "sixactualites.fr",
-      "seendate": "20261225T120000Z",
-      "language": "French",
-      "sourcecountry": "France",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920159+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.braintreeandwithamtimes.co.uk/news/26847358.last-time-snowed-christmas-essex/",
-      "title": "When was the last time it snowed at Christmas in Essex ? | Braintree and Witham Times",
-      "url": "https://www.braintreeandwithamtimes.co.uk/news/26847358.last-time-snowed-christmas-essex/",
-      "domain": "braintreeandwithamtimes.co.uk",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920160+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://1prime.ru/20261225/turpotok-876377591.html",
-      "title": "АТОР рассказала , в какие страны россияне ездили отдыхать в 2026 году",
-      "url": "https://1prime.ru/20261225/turpotok-876377591.html",
-      "domain": "1prime.ru",
-      "seendate": "20261225T120000Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920161+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://web.de/magazine/wissen/psychologie/bloedem-geschenk-freude-vortaeuschen-ehrlich-etikette-42866728",
-      "title": "Bei blödem Geschenk Freude vortäuschen oder ehrlich sein ? Das sagt die Etikette",
-      "url": "https://web.de/magazine/wissen/psychologie/bloedem-geschenk-freude-vortaeuschen-ehrlich-etikette-42866728",
-      "domain": "web.de",
-      "seendate": "20261225T120000Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920163+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://baijiahao.baidu.com/s?id=1885542212851524932",
-      "title": "新闻访谈｜  让现场说话 ， 让物证发声",
-      "url": "https://baijiahao.baidu.com/s?id=1885542212851524932",
-      "domain": "baijiahao.baidu.com",
-      "seendate": "20261225T120000Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920164+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://life.ru/p/chuzhie-dengi-na-svoi-nuzhdy-kiev-vnov-natselilsya-na-rossiyskie-milliardy",
-      "title": "Bloomberg : Киев призвал использовать российские активы для финансирования ВСУ",
-      "url": "https://life.ru/p/chuzhie-dengi-na-svoi-nuzhdy-kiev-vnov-natselilsya-na-rossiyskie-milliardy",
-      "domain": "life.ru",
-      "seendate": "20261225T120000Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920166+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.arabnews.com/middle-east/israeli-strikes-hit-across-gaza-3017749",
-      "title": "Arab News | Israeli strikes hit across Gaza",
-      "url": "https://www.arabnews.com/middle-east/israeli-strikes-hit-across-gaza-3017749",
-      "domain": "arabnews.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Saudi Arabia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920169+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.hespress.com/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%85%D9%86-%D8%B6%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-1861262.html",
-      "title": "الصين تحذر واشنطن من ضرب كوبا",
-      "url": "https://www.hespress.com/%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%AD%D8%B0%D8%B1-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D9%85%D9%86-%D8%B6%D8%B1%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-1861262.html",
-      "domain": "hespress.com",
-      "seendate": "20261225T120000Z",
-      "language": "Arabic",
-      "sourcecountry": "Morocco",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920170+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.euronews.com/2026/12/25/italy-partners-with-un-to-bring-refugees-to-europe-through-vocational-training",
-      "title": "Italy and UN partner on experimental vocational training programme for refugees",
-      "url": "https://www.euronews.com/2026/12/25/italy-partners-with-un-to-bring-refugees-to-europe-through-vocational-training",
-      "domain": "euronews.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920171+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.dailyliberal.com.au/story/9414095/finland-says-downed-object-likely-a-russian-missile/",
-      "title": "Finland says downed object likely a Russian missile",
-      "url": "https://www.dailyliberal.com.au/story/9414095/finland-says-downed-object-likely-a-russian-missile/",
-      "domain": "dailyliberal.com.au",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Australia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920176+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://vn.20minut.ua/lyudi/rizdvo-pid-zahistom-geroyiv-istoriyi-tih-hto-boronit-ukrayinu-12016282.html",
-      "title": "Різдво під захистом Героїв . Історії тих , хто боронить Україну - 20 хвилин",
-      "url": "https://vn.20minut.ua/lyudi/rizdvo-pid-zahistom-geroyiv-istoriyi-tih-hto-boronit-ukrayinu-12016282.html",
-      "domain": "vn.20minut.ua",
-      "seendate": "20261225T120000Z",
-      "language": "Ukrainian",
-      "sourcecountry": "Ukraine",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920177+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.lankanewspapers.com/2026/12/25/joseph-pararajasingham-assassination-21-years-on-no-one-has-been-convicted",
-      "title": "Joseph Pararajasingham Assassination : 21 Years On , No One Has Been Convicted",
-      "url": "https://www.lankanewspapers.com/2026/12/25/joseph-pararajasingham-assassination-21-years-on-no-one-has-been-convicted",
-      "domain": "lankanewspapers.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Sri Lanka",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920180+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.rsi.ch/info/mondo/Ucraina-raid-nella-tregua-di-Natale-vittime-tra-i-civili--4343545.html",
-      "title": "Ucraina , raid nella tregua di Natale : vittime tra i civili",
-      "url": "https://www.rsi.ch/info/mondo/Ucraina-raid-nella-tregua-di-Natale-vittime-tra-i-civili--4343545.html",
-      "domain": "rsi.ch",
-      "seendate": "20261225T120000Z",
-      "language": "Italian",
-      "sourcecountry": "Switzerland",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920183+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.lalsace.fr/societe/2026/12/25/messe-de-noel-le-pape-leon-xiv-appelle-a-la-paix-de-l-ukraine-a-bethleem",
-      "title": "Religion . Messe de Noël : le pape Léon XIV appelle à la paix , de lUkraine à Bethléem",
-      "url": "https://www.lalsace.fr/societe/2026/12/25/messe-de-noel-le-pape-leon-xiv-appelle-a-la-paix-de-l-ukraine-a-bethleem",
-      "domain": "lalsace.fr",
-      "seendate": "20261225T120000Z",
-      "language": "French",
-      "sourcecountry": "France",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920185+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.rigzone.com/news/wire/woodside_ships_first_lng_from_125b_project-25-dec-2026-185387-article/",
-      "title": "Woodside Ships First LNG From $12 . 5B Project",
-      "url": "https://www.rigzone.com/news/wire/woodside_ships_first_lng_from_125b_project-25-dec-2026-185387-article/",
-      "domain": "rigzone.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920187+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.ibtimes.co.uk/zelenskyy-accuses-russia-christmas-ceasefire-violations-1840865",
-      "title": "Zelenskyy Says Russia Violated Christmas Ceasefire as Drone and Artillery Fire Left Dead and Wounded",
-      "url": "https://www.ibtimes.co.uk/zelenskyy-accuses-russia-christmas-ceasefire-violations-1840865",
-      "domain": "ibtimes.co.uk",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920189+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.aamuposti.fi/uutissuomalainen/10072817",
-      "title": "Kiina vaatii Yhdysvaltoja lopettamaan Kuuban uhkailun",
-      "url": "https://www.aamuposti.fi/uutissuomalainen/10072817",
-      "domain": "aamuposti.fi",
-      "seendate": "20261225T120000Z",
-      "language": "Finnish",
-      "sourcecountry": "Finland",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920190+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "http://en.people.cn/n3/2026/1225/c90000-20533291.html",
-      "title": "China urges U . S . to stop threat of force against Cuba - People Daily Online",
-      "url": "http://en.people.cn/n3/2026/1225/c90000-20533291.html",
-      "domain": "en.people.cn",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920192+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.sofokleousin.gr/techin/ipa-kina-polemos-gia-tin-texniti-noimosyni-me-opla-ta-mikrotsip-k",
-      "title": "ΗΠΑ – Κίνα : Πόλεμος για την τεχνητή νοημοσύνη με όπλα τα μικροτσίπ και τις σπάνιες γαίες",
-      "url": "https://www.sofokleousin.gr/techin/ipa-kina-polemos-gia-tin-texniti-noimosyni-me-opla-ta-mikrotsip-k",
-      "domain": "sofokleousin.gr",
-      "seendate": "20261225T120000Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920196+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.vesti.ru/ns/v-ator-rasskazali-v-kakie-strany-rossiyane-ezdili-otdykhat-v-2026-godu",
-      "title": "В АТОР рассказали , в какие страны россияне ездили отдыхать в 2026 году",
-      "url": "https://www.vesti.ru/ns/v-ator-rasskazali-v-kakie-strany-rossiyane-ezdili-otdykhat-v-2026-godu",
-      "domain": "vesti.ru",
-      "seendate": "20261225T120000Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920197+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "http://www.irishsun.com/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
-      "title": "Ex - Bangladesh FM urges Tarique Rahman to hold dialogue with Awami League , says Dhaka",
-      "url": "http://www.irishsun.com/news/279524321/ex-bangladesh-fm-urges-tarique-rahman-to-hold-dialogue-with-awami-league-says-dhaka-living-in-a-fool-paradise",
-      "domain": "irishsun.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Ireland",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920199+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.protothema.gr/economy/article/1932847/teli-kukloforias-2027-odigos-gia-tin-pliromi-ta-prostima-kai-tin-psifiaki-akinisia/",
-      "title": "Τέλη κυκλοφορίας 2027 : Οδηγός για την πληρωμή , τα πρόστιμα και την ψηφιακή ακινησία",
-      "url": "https://www.protothema.gr/economy/article/1932847/teli-kukloforias-2027-odigos-gia-tin-pliromi-ta-prostima-kai-tin-psifiaki-akinisia/",
-      "domain": "protothema.gr",
-      "seendate": "20261225T120000Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920201+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.clevelandjewishnews.com/jns/iaf-shin-bet-slay-three-hamas-terrorists-in-central-gaza/article_8bba6ba8-d539-5d7e-b1ff-37e11675e8fd.html",
-      "title": "IAF , Shin Bet slay three Hamas terrorists in central Gaza",
-      "url": "https://www.clevelandjewishnews.com/jns/iaf-shin-bet-slay-three-hamas-terrorists-in-central-gaza/article_8bba6ba8-d539-5d7e-b1ff-37e11675e8fd.html",
-      "domain": "clevelandjewishnews.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Israel",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920203+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.clevelandjewishnews.com/jns/idf-shin-bet-kill-three-hamas-terrorists-in-central-gaza/article_2afe10e7-d3dd-5e6d-a781-5da0c7b5df85.html",
-      "title": "IDF , Shin Bet kill three Hamas terrorists in central Gaza",
-      "url": "https://www.clevelandjewishnews.com/jns/idf-shin-bet-kill-three-hamas-terrorists-in-central-gaza/article_2afe10e7-d3dd-5e6d-a781-5da0c7b5df85.html",
-      "domain": "clevelandjewishnews.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Israel",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920204+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
-      "title": "Finnish president says downed object was likely a Russian cruise missile",
-      "url": "https://www.clickorlando.com/news/world/2026/12/25/finnish-president-says-downed-object-was-likely-a-russian-cruise-missile/",
-      "domain": "clickorlando.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920206+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.arabnews.com/business/isdbs-2026-big-ticket-infrastructure-new-partnerships-and-a-baku-milestone-3016833",
-      "title": "Arab News | IsDB 2026 : Big - ticket infrastructure , new partnerships and a Baku milestone",
-      "url": "https://www.arabnews.com/business/isdbs-2026-big-ticket-infrastructure-new-partnerships-and-a-baku-milestone-3016833",
-      "domain": "arabnews.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Saudi Arabia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920207+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://1prime.ru/20261225/gaz-876375863.html",
-      "title": "Четыре газовоза  Ямал СПГ  встали на маршрутах перед санкциями , пишет Ъ",
-      "url": "https://1prime.ru/20261225/gaz-876375863.html",
-      "domain": "1prime.ru",
-      "seendate": "20261225T120000Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920209+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.antena3.ro/externe/rusia-acuza-nato-de-agresiune-si-ameninta-cu-forta-de-craciun-atacul-unui-stat-nato-va-fi-considerat-un-atac-al-intregii-aliante-816085.html",
-      "title": "Rusia acuză NATO de agresiune și amenință cu forța , de Crăciun : „ Atacul unui stat NATO va fi considerat un atac al întregii alianțe",
-      "url": "https://www.antena3.ro/externe/rusia-acuza-nato-de-agresiune-si-ameninta-cu-forta-de-craciun-atacul-unui-stat-nato-va-fi-considerat-un-atac-al-intregii-aliante-816085.html",
-      "domain": "antena3.ro",
-      "seendate": "20261225T120000Z",
-      "language": "Romanian",
-      "sourcecountry": "Romania",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920210+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.ottopagine.it/italia/attualita/447911/roma-vietato-il-concerto-del-coro-russo-mosca-attacca-i-gesuiti.shtml",
-      "title": "Roma , vietato il concerto del coro russo : Mosca attacca i gesuiti",
-      "url": "https://www.ottopagine.it/italia/attualita/447911/roma-vietato-il-concerto-del-coro-russo-mosca-attacca-i-gesuiti.shtml",
-      "domain": "ottopagine.it",
-      "seendate": "20261225T120000Z",
-      "language": "Italian",
-      "sourcecountry": "Italy",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920212+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://life.ru/p/pohitil-i-spryatal-telo-u-vodoema-na-kubani-zavershili-rassledovanie-ubiystva",
-      "title": "На Кубани мужчина предстанет перед судом за похищение и убийство ребёнка",
-      "url": "https://life.ru/p/pohitil-i-spryatal-telo-u-vodoema-na-kubani-zavershili-rassledovanie-ubiystva",
-      "domain": "life.ru",
-      "seendate": "20261225T120000Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920213+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.jns.org/news/israel-news/iaf-shin-bet-slay-three-hamas-terrorists-in-central-gaza",
-      "title": "IAF , Shin Bet slay three Hamas terrorists in central Gaza",
-      "url": "https://www.jns.org/news/israel-news/iaf-shin-bet-slay-three-hamas-terrorists-in-central-gaza",
-      "domain": "jns.org",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Israel",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920215+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.publico.es/sociedad/educacion/ayuso-exige-docentes-huelga-madrid-poner-notas-12-enero.html",
-      "title": "Ayuso recrudece su pulso con los docentes en huelga y les exige poner las notas antes del 12 de enero",
-      "url": "https://www.publico.es/sociedad/educacion/ayuso-exige-docentes-huelga-madrid-poner-notas-12-enero.html",
-      "domain": "publico.es",
-      "seendate": "20261225T120000Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920216+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://1prime.ru/20261225/ator-876373053.html",
-      "title": "В АТОР рассказали , сколько туристов приезжают в Россию из Китая",
-      "url": "https://1prime.ru/20261225/ator-876373053.html",
-      "domain": "1prime.ru",
-      "seendate": "20261225T120000Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920218+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://ichannela.com/news/detail/000000566218.do",
-      "title": "민주당 상처 덜 받는 길은  탄핵 취소",
-      "url": "https://ichannela.com/news/detail/000000566218.do",
-      "domain": "ichannela.com",
-      "seendate": "20261225T120000Z",
-      "language": "Korean",
-      "sourcecountry": "South Korea",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920220+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://tienphong.vn/cho-em-trai-hoc-lop-12-lai-o-to-hai-anh-em-bi-phat-34-trieu-dong-post1906320.tpo",
-      "title": "Cho em trai học lớp 12 lái ô tô , hai anh em bị phạt 34 triệu đồng",
-      "url": "https://tienphong.vn/cho-em-trai-hoc-lop-12-lai-o-to-hai-anh-em-bi-phat-34-trieu-dong-post1906320.tpo",
-      "domain": "tienphong.vn",
-      "seendate": "20261225T120000Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920222+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.nigerianeye.com/2026/12/osun-govt-denies-receiving-christmas.html",
-      "title": "Osun Govt Denies Receiving Christmas Rice from FG - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
-      "url": "https://www.nigerianeye.com/2026/12/osun-govt-denies-receiving-christmas.html",
-      "domain": "nigerianeye.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Nigeria",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920224+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.the-independent.com/arts-entertainment/tv/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-b3108336.html",
-      "title": "All the celebrities we lost in 2026 – from Clint Eastwood to Dolly Parton",
-      "url": "https://www.the-independent.com/arts-entertainment/tv/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-b3108336.html",
-      "domain": "the-independent.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920226+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://maszol.ro/kulfold/Ujrakezdesre-es-remenyre-buzditott-a-latin-patriarka-a-betlehemi-ejfeli-szentmisen",
-      "title": "Újrakezdésre és reményre buzdított a latin pátriárka a betlehemi éjféli szentmisén .",
-      "url": "https://maszol.ro/kulfold/Ujrakezdesre-es-remenyre-buzditott-a-latin-patriarka-a-betlehemi-ejfeli-szentmisen",
-      "domain": "maszol.ro",
-      "seendate": "20261225T120000Z",
-      "language": "Hungarian",
-      "sourcecountry": "Romania",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920228+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.blic.rs/vesti/hronika/beogradjanka-zapalila-decku-auto-u-gluvo-doba-noci-kamere-otkrile-sve/m8pp5c1",
-      "title": "Beograđanka zapalila dečku auto u gluvo doba noći : Kamere otkrile sve !",
-      "url": "https://www.blic.rs/vesti/hronika/beogradjanka-zapalila-decku-auto-u-gluvo-doba-noci-kamere-otkrile-sve/m8pp5c1",
-      "domain": "blic.rs",
-      "seendate": "20261225T120000Z",
-      "language": "Serbian",
-      "sourcecountry": "Serbia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920230+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.ibtimes.co.uk/trump-said-hes-my-friend-about-putin-november-then-russia-ignored-his-plea-before-christmas-1840861",
-      "title": "Trump Said  He My Friend  About Putin in November Then Russia Ignored His Plea Before Christmas Truce",
-      "url": "https://www.ibtimes.co.uk/trump-said-hes-my-friend-about-putin-november-then-russia-ignored-his-plea-before-christmas-1840861",
-      "domain": "ibtimes.co.uk",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920231+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
-      "title": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania , Gaza y Sudán",
-      "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
-      "domain": "elpais.com",
-      "seendate": "20261225T120000Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920232+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://diyarbakirsoz.com/turkiye/yargitaydan-modifiye-arac-karari-573020",
-      "title": "Yargıtaydan modifiye araç kararı | diyarbakirsoz . com",
-      "url": "https://diyarbakirsoz.com/turkiye/yargitaydan-modifiye-arac-karari-573020",
-      "domain": "diyarbakirsoz.com",
-      "seendate": "20261225T120000Z",
-      "language": "Turkish",
-      "sourcecountry": "Turkey",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920234+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://life.ru/p/tsena-otkaza-ot-neytraliteta-v-shveytsarii-obyasnili-poteryu-doveriya-moskvy",
-      "title": "Депутат Аддор : Швейцария утратила доверие России как посредник из - за санкций",
-      "url": "https://life.ru/p/tsena-otkaza-ot-neytraliteta-v-shveytsarii-obyasnili-poteryu-doveriya-moskvy",
-      "domain": "life.ru",
-      "seendate": "20261225T120000Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920235+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://1prime.ru/20261225/shuvalov-876378380.html",
-      "title": "Шувалов стал полным кавалером ордена  За заслуги перед Отечеством",
-      "url": "https://1prime.ru/20261225/shuvalov-876378380.html",
-      "domain": "1prime.ru",
-      "seendate": "20261225T120000Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920237+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://sofokleous10.gr/2026/12/25/%CE%B7-%CF%84%CE%BF%CF%85%CF%81%CE%BA%CE%AF%CE%B1-%CE%B8%CF%85%CF%83%CE%B9%CE%AC%CE%B6%CE%B5%CE%B9-%CF%84%CE%BF%CF%85%CF%82-s-400-%CF%84%CF%89%CE%BD-25-%CE%B4%CE%B9%CF%83-%CE%B4%CE%BF%CE%BB%CE%B1/",
-      "title": "Η Τουρκία θυσιάζει τους S - 400 των 2 , 5 δισ . δολαρίων για τα F - 35 : Πόσο κοντά είναι στην απόκτησή τους , τι σημαίνει για την Ελλάδα",
-      "url": "https://sofokleous10.gr/2026/12/25/%CE%B7-%CF%84%CE%BF%CF%85%CF%81%CE%BA%CE%AF%CE%B1-%CE%B8%CF%85%CF%83%CE%B9%CE%AC%CE%B6%CE%B5%CE%B9-%CF%84%CE%BF%CF%85%CF%82-s-400-%CF%84%CF%89%CE%BD-25-%CE%B4%CE%B9%CF%83-%CE%B4%CE%BF%CE%BB%CE%B1/",
-      "domain": "sofokleous10.gr",
-      "seendate": "20261225T120000Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920238+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://hea.china.com/articles/20261225/202612252003923.html",
-      "title": "2026国际在线教育大会优编程获双项大奖 ： 机构获科创信奥领军品牌 ， 董事长朱宇获教育行业领军人物 _ 中华网",
-      "url": "https://hea.china.com/articles/20261225/202612252003923.html",
-      "domain": "hea.china.com",
-      "seendate": "20261225T120000Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920240+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://sapo.pt/artigo/papa-que-paz-de-natal-cresca-e-se-espalhe-pelo-mundo-6b2e48ba425707e5aba92951",
-      "title": "Papa :  Que Paz de Natal cresça e se espalhe pelo mundo",
-      "url": "https://sapo.pt/artigo/papa-que-paz-de-natal-cresca-e-se-espalhe-pelo-mundo-6b2e48ba425707e5aba92951",
-      "domain": "sapo.pt",
-      "seendate": "20261225T120000Z",
-      "language": "Portuguese",
-      "sourcecountry": "Portugal",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920241+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.jns.org/news/israel-news/idf-probe-gaza-hostage-tamir-nimrodi-was-likely-killed-in-israeli-airstrike",
-      "title": "IDF probe : Gaza hostage Tamir Nimrodi was likely killed in Israeli airstrike",
-      "url": "https://www.jns.org/news/israel-news/idf-probe-gaza-hostage-tamir-nimrodi-was-likely-killed-in-israeli-airstrike",
-      "domain": "jns.org",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "Israel",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920243+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://kevesko.vn/20261225/dien-kremlin-nga-tuan-thu-va-du-dinh-tiep-tuc-thuc-hien-cac-dieu-khoan-cua-lenh-ngung-ban-45599437.html",
-      "title": "Điện Kremlin : Nga tuân thủ và dự định tiếp tục thực hiện các điều khoản của lệnh ngừng bắn",
-      "url": "https://kevesko.vn/20261225/dien-kremlin-nga-tuan-thu-va-du-dinh-tiep-tuc-thuc-hien-cac-dieu-khoan-cua-lenh-ngung-ban-45599437.html",
-      "domain": "kevesko.vn",
-      "seendate": "20261225T120000Z",
-      "language": "Vietnamese",
-      "sourcecountry": "",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920244+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
-      "title": "The Last Gasp of Peace : The Christmas Truce of 1914 and the Modern Profession of Arms",
-      "url": "https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/",
-      "domain": "warontherocks.com",
-      "seendate": "20261225T120000Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920246+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://kevesko.vn/20261225/chien-tranh-diet-chung-va-phu-nu-nhung-moi-de-doa-doi-voi-the-gioi-trong-nam-toi-45599578.html",
-      "title": "Chiến tranh , diệt chủng và phụ nữ : Những mối đe dọa đối với thế giới trong năm tới",
-      "url": "https://kevesko.vn/20261225/chien-tranh-diet-chung-va-phu-nu-nhung-moi-de-doa-doi-voi-the-gioi-trong-nam-toi-45599578.html",
-      "domain": "kevesko.vn",
-      "seendate": "20261225T120000Z",
-      "language": "Vietnamese",
-      "sourcecountry": "",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920249+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.dagsavisen.no/notice/10700247",
-      "title": "Kina advarer Trump mot å angripe Cuba",
-      "url": "https://www.dagsavisen.no/notice/10700247",
-      "domain": "dagsavisen.no",
-      "seendate": "20261225T120000Z",
-      "language": "Norwegian",
-      "sourcecountry": "Norway",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920250+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://kevesko.vn/20261225/llvt-nga-da-dua-ra-phan-ung-thoa-dang-truoc-moi-hanh-vi-vi-pham-lenh-ngung-ban-tu-phia-ukraina--45598904.html",
-      "title": "BQP Nga : Quân đội Nga đáp trả thỏa đáng mọi vi phạm ngừng bắn của Lực lượng vũ trang Ukraina",
-      "url": "https://kevesko.vn/20261225/llvt-nga-da-dua-ra-phan-ung-thoa-dang-truoc-moi-hanh-vi-vi-pham-lenh-ngung-ban-tu-phia-ukraina--45598904.html",
-      "domain": "kevesko.vn",
-      "seendate": "20261225T120000Z",
-      "language": "Vietnamese",
-      "sourcecountry": "",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920251+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.bursahakimiyet.com.tr/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-1781468",
-      "title": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı !",
-      "url": "https://www.bursahakimiyet.com.tr/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-1781468",
-      "domain": "bursahakimiyet.com.tr",
-      "seendate": "20261225T120000Z",
-      "language": "Turkish",
-      "sourcecountry": "Turkey",
-      "topic": "conflict",
-      "fetched_at": "2026-12-25T22:55:24.920253+00:00",
-      "topics": [
-        "conflict"
+        "markets"
       ]
     }
   ]
