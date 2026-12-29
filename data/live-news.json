@@ -1,2442 +1,1057 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T07:07:32.374093+00:00",
+  "generated_at": "2026-12-29T19:58:31.613396+00:00",
   "provider": "GDELT DOC API",
   "window": "rolling 7 days",
   "notice": "Discovery feed only; not exhaustive or independently fact-checked.",
-  "article_count": 170,
+  "article_count": 75,
   "articles": [
     {
-      "id": "https://news.okezone.com/read/2026/12/29/18/3262543/dewan-keamanan-pbb-jadwalkan-pertemuan-darurat-terkait-serangan-as-ke-kuba",
-      "title": "Dewan Keamanan PBB Jadwalkan Pertemuan Darurat Terkait Serangan AS ke Kuba : Okezone News",
-      "url": "https://news.okezone.com/read/2026/12/29/18/3262543/dewan-keamanan-pbb-jadwalkan-pertemuan-darurat-terkait-serangan-as-ke-kuba",
-      "domain": "news.okezone.com",
-      "seendate": "20261229T064500Z",
-      "language": "Indonesian",
-      "sourcecountry": "Indonesia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631083+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.schwaebische.de/regional/baden-wuerttemberg/nach-angriff-auf-streitschlichter-polizei-ermittelt-weiter-5115298",
-      "title": "Nach Angriff auf Streitschlichter - Polizei ermittelt weiter",
-      "url": "https://www.schwaebische.de/regional/baden-wuerttemberg/nach-angriff-auf-streitschlichter-polizei-ermittelt-weiter-5115298",
-      "domain": "schwaebische.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631111+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "http://www.chinanationalnews.com/news/279530570/naval-shipyard-in-port-of-havana-destroyed-by-u-s-bombing-campaign",
-      "title": "Naval shipyard in Port of Havana destroyed by U . S . bombing campaign",
-      "url": "http://www.chinanationalnews.com/news/279530570/naval-shipyard-in-port-of-havana-destroyed-by-u-s-bombing-campaign",
-      "domain": "chinanationalnews.com",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.indcatholicnews.com/news/56619",
+      "title": "Looking ahead : Catholic fundraising in parishes , dioceses , charities and schools in 2027",
+      "url": "https://www.indcatholicnews.com/news/56619",
+      "domain": "indcatholicnews.com",
+      "seendate": "20261229T193000Z",
       "language": "English",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631114+00:00",
+      "sourcecountry": "United Kingdom",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412806+00:00",
       "topics": [
-        "conflict",
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://economytoday.sigmalive.com/apo-tis-kyroseis-sti%E2%80%A6-fotia-to-neo-amerikaniko-stoixima-stin-abana-kai-5-senaria-gia-tin-epomeni-mera/",
-      "title": "Από τις κυρώσεις στη … φωτιά : Το νέο αμερικανικό στοίχημα στην Αβάνα και 5 σενάρια για την επόμενη μέρα",
-      "url": "https://economytoday.sigmalive.com/apo-tis-kyroseis-sti%E2%80%A6-fotia-to-neo-amerikaniko-stoixima-stin-abana-kai-5-senaria-gia-tin-epomeni-mera/",
-      "domain": "economytoday.sigmalive.com",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Cyprus",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631119+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.tovima.gr/2026/12/29/to-vima-intelligence/oi-arithmoi-pou-simadepsan-to-2026/",
-      "title": "Οι αριθμοί που σημάδεψαν το 2026",
-      "url": "https://www.tovima.gr/2026/12/29/to-vima-intelligence/oi-arithmoi-pou-simadepsan-to-2026/",
-      "domain": "tovima.gr",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631122+00:00",
-      "topics": [
-        "conflict",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.segye.com:443/newsView/20261229509978",
-      "title": "한병도  국힘 , 필리버스터 철회하고 일몰법안 처리에 협조하라",
-      "url": "https://www.segye.com:443/newsView/20261229509978",
-      "domain": "segye.com",
-      "seendate": "20261229T064500Z",
-      "language": "Korean",
-      "sourcecountry": "South Korea",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631124+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.larioja.com/opinion/golpe-derecho-internacional-20261229221546-nt.html",
-      "title": "Golpe al derecho internacional",
-      "url": "https://www.larioja.com/opinion/golpe-derecho-internacional-20261229221546-nt.html",
-      "domain": "larioja.com",
-      "seendate": "20261229T064500Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631125+00:00",
-      "topics": [
-        "conflict",
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://dnes.dir.bg/svyat/hilyadi-kubintsi-protestiraha-v-havana-sreshtu-amerikanskata-ataka-snimki",
-      "title": "Хиляди кубинци протестираха в Хавана срещу американската атака ( снимки )",
-      "url": "https://dnes.dir.bg/svyat/hilyadi-kubintsi-protestiraha-v-havana-sreshtu-amerikanskata-ataka-snimki",
-      "domain": "dnes.dir.bg",
-      "seendate": "20261229T064500Z",
-      "language": "Bulgarian",
-      "sourcecountry": "Bulgaria",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631127+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://vestikavkaza.ru/news/izrail-v-sektore-gaza-likvidiroval-cetyreh-boevikov.html",
-      "title": "Израиль в секторе Газа ликвидировал четырех боевиков",
-      "url": "https://vestikavkaza.ru/news/izrail-v-sektore-gaza-likvidiroval-cetyreh-boevikov.html",
-      "domain": "vestikavkaza.ru",
-      "seendate": "20261229T064500Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631128+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.naftemporiki.gr/kosmos/2209370/koyva-ti-akoloythei-meta-to-den-teleiosame-toy-tramp-tha-estelne-chersaies-dynameis/",
-      "title": "Κούβα : Τι ακολουθεί μετά το « δεν τελειώσαμε » του Τραμπ - Θα έστελνε χερσαίες δυνάμεις ;",
-      "url": "https://www.naftemporiki.gr/kosmos/2209370/koyva-ti-akoloythei-meta-to-den-teleiosame-toy-tramp-tha-estelne-chersaies-dynameis/",
-      "domain": "naftemporiki.gr",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631129+00:00",
-      "topics": [
-        "conflict",
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://news.cnyes.com/tag/%E8%BE%B2%E7%94%A2%E5%93%81",
-      "title": "# 農產品 新聞 | 鉅亨網",
-      "url": "https://news.cnyes.com/tag/%E8%BE%B2%E7%94%A2%E5%93%81",
-      "domain": "news.cnyes.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631131+00:00",
-      "topics": [
-        "conflict",
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.shorouknews.com/news/view.aspx?cdate=29122026&id=97f97c76-35ac-41b8-8d1b-9f954707d07a",
-      "title": "الرئيس البرازيلي يدين الضربات العسكرية الأمريكية على كوبا ويطالب باجتماع طارئ لمجلس الأمن",
-      "url": "https://www.shorouknews.com/news/view.aspx?cdate=29122026&id=97f97c76-35ac-41b8-8d1b-9f954707d07a",
-      "domain": "shorouknews.com",
-      "seendate": "20261229T064500Z",
-      "language": "Arabic",
-      "sourcecountry": "Egypt",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631132+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "http://www.newyorkstatesman.com/news/279530570/naval-shipyard-in-port-of-havana-destroyed-by-u-s-bombing-campaign",
-      "title": "Naval shipyard in Port of Havana destroyed by U . S . bombing campaign",
-      "url": "http://www.newyorkstatesman.com/news/279530570/naval-shipyard-in-port-of-havana-destroyed-by-u-s-bombing-campaign",
-      "domain": "newyorkstatesman.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631134+00:00",
-      "topics": [
-        "conflict",
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://news.day.az/politics/1884427.html",
-      "title": "Либо TRIPP , либо ничего : у армянского транзита небогатый выбор – АНАЛИТИКА от Лейлы Таривердиевой",
-      "url": "https://news.day.az/politics/1884427.html",
-      "domain": "news.day.az",
-      "seendate": "20261229T064500Z",
-      "language": "Russian",
-      "sourcecountry": "Azerbaijan",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631135+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212",
-      "title": "Cuba weapons look like a  garage experiment  in US - circulated photos , analysts say",
-      "url": "https://www.abc.net.au/news/2026-12-29/did-cubas-weapons-pose-threat-to-us-drone-missile-capabilities/107542212",
-      "domain": "abc.net.au",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Australia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631136+00:00",
-      "topics": [
-        "conflict",
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.163.com/dy/article/LFART87G0511B8LM.html",
-      "title": "7名AI研究员宣誓作证曝光OpenAI 、 Anthropic安全问题",
-      "url": "https://www.163.com/dy/article/LFART87G0511B8LM.html",
-      "domain": "163.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631138+00:00",
-      "topics": [
-        "conflict",
-        "science"
-      ]
-    },
-    {
-      "id": "http://www.ohiostandard.com/news/279530570/naval-shipyard-in-port-of-havana-destroyed-by-u-s-bombing-campaign",
-      "title": "Naval shipyard in Port of Havana destroyed by U . S . bombing campaign",
-      "url": "http://www.ohiostandard.com/news/279530570/naval-shipyard-in-port-of-havana-destroyed-by-u-s-bombing-campaign",
-      "domain": "ohiostandard.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631139+00:00",
-      "topics": [
-        "conflict",
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "http://www.china.org.cn/2026-12/29/content_118831612.shtml",
-      "title": "Intl condemnation mounts over US attack on Cuba",
-      "url": "http://www.china.org.cn/2026-12/29/content_118831612.shtml",
-      "domain": "china.org.cn",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631140+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.utusan.com.my/nasional/2026/12/serangan-as-ke-atas-cuba-langgar-prinsip-kedaulatan/",
-      "title": "Serangan AS ke atas Cuba langgar prinsip kedaulatan",
-      "url": "https://www.utusan.com.my/nasional/2026/12/serangan-as-ke-atas-cuba-langgar-prinsip-kedaulatan/",
-      "domain": "utusan.com.my",
-      "seendate": "20261229T064500Z",
-      "language": "Malay",
-      "sourcecountry": "Malaysia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631142+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://bank.jrj.com.cn/2026/12/29132059693100.shtml",
-      "title": "中国债券市场发展存在的七大问题",
-      "url": "https://bank.jrj.com.cn/2026/12/29132059693100.shtml",
-      "domain": "bank.jrj.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631143+00:00",
-      "topics": [
-        "conflict",
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.abendzeitung-muenchen.de/politik/usa-nach-militaerschlag-gegen-kuba-unter-druck-art-1182127",
-      "title": "USA nach Militärschlag gegen Kuba unter Druck",
-      "url": "https://www.abendzeitung-muenchen.de/politik/usa-nach-militaerschlag-gegen-kuba-unter-druck-art-1182127",
-      "domain": "abendzeitung-muenchen.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631144+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.glasistre.hr/svijet/2026/12/29/tisuce-kubanaca-u-havani-prosvjeduju-protiv-americkih-napada-1094366",
-      "title": "Tisuće Kubanaca u Havani prosvjeduju protiv američkih napada",
-      "url": "https://www.glasistre.hr/svijet/2026/12/29/tisuce-kubanaca-u-havani-prosvjeduju-protiv-americkih-napada-1094366",
-      "domain": "glasistre.hr",
-      "seendate": "20261229T064500Z",
-      "language": "Croatian",
-      "sourcecountry": "Croatia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631146+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.traunsteiner-tagblatt.de/nachrichten_artikel,-usa-nach-militaerschlag-gegen-kuba-unter-druck-_arid,1033866.html",
-      "title": "USA nach Militärschlag gegen Kuba unter Druck",
-      "url": "https://www.traunsteiner-tagblatt.de/nachrichten_artikel,-usa-nach-militaerschlag-gegen-kuba-unter-druck-_arid,1033866.html",
-      "domain": "traunsteiner-tagblatt.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631150+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.163.com/news/article/LFAQP8100001899O.html",
-      "title": "美国袭击古巴后 ， 全球多座城市爆发抗议 ： 伦敦千人集会 ， 巴黎民众焚烧美国国旗 ， 纽约街头高喊  保卫古巴 ， 韩国示威者在美大使馆外聚集|美国大使馆",
-      "url": "https://www.163.com/news/article/LFAQP8100001899O.html",
-      "domain": "163.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631151+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.ghanamma.com/2026/12/29/us-actions-on-cuba-reflect-power-politics-over-rules-based-orders-dr-hlovor-40/",
-      "title": "US actions on Cuba reflect power politics over rules - based orders – Dr Hlovor – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/29/us-actions-on-cuba-reflect-power-politics-over-rules-based-orders-dr-hlovor-40/",
-      "domain": "ghanamma.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Ghana",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631153+00:00",
-      "topics": [
-        "conflict",
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://news.mail.ru/politics/73651055/",
-      "title": "Захарова оценила заявление премьера Эстонии об ударе США по Кубе",
-      "url": "https://news.mail.ru/politics/73651055/",
-      "domain": "news.mail.ru",
-      "seendate": "20261229T064500Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631156+00:00",
-      "topics": [
-        "conflict",
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.cna.com.tw:443/news/aipl/202612290112.aspx",
-      "title": "金門立委補選 無黨籍學者梁文韜表態參選 | 政治",
-      "url": "https://www.cna.com.tw:443/news/aipl/202612290112.aspx",
-      "domain": "cna.com.tw",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631157+00:00",
-      "topics": [
-        "conflict",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.24sata.hr/news/strucnjaci-ocijenili-kubanske-dronove-malima-i-nesofisticiranima-1178823",
-      "title": "LIVE Tisuće Kubanaca na ulicama Havane :  Zagorčat ćemo im život ; EU poslala priopćenje",
-      "url": "https://www.24sata.hr/news/strucnjaci-ocijenili-kubanske-dronove-malima-i-nesofisticiranima-1178823",
-      "domain": "24sata.hr",
-      "seendate": "20261229T064500Z",
-      "language": "Croatian",
-      "sourcecountry": "Croatia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631158+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.gmx.ch/magazine/politik/un-generalsekretaer-guterres-verlaesst-amt-schwerem-herzen-43094888",
-      "title": "UN - Generalsekretär Guterres verlässt sein Amt mit  schwerem Herzen",
-      "url": "https://www.gmx.ch/magazine/politik/un-generalsekretaer-guterres-verlaesst-amt-schwerem-herzen-43094888",
-      "domain": "gmx.ch",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Switzerland",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631160+00:00",
-      "topics": [
-        "conflict",
-        "science"
-      ]
-    },
-    {
-      "id": "https://rus.postimees.ee/8608322/alkometr-protiv-nezamerzayki-mozhete-li-vy-stat-pyanym-dlya-policii-iz-za-omyvayushchey-zhidkosti",
-      "title": "Алкометр против незамерзайки : можете ли вы стать пьяным для полиции из - за омывающей жидкости ?",
-      "url": "https://rus.postimees.ee/8608322/alkometr-protiv-nezamerzayki-mozhete-li-vy-stat-pyanym-dlya-policii-iz-za-omyvayushchey-zhidkosti",
-      "domain": "rus.postimees.ee",
-      "seendate": "20261229T064500Z",
-      "language": "Russian",
-      "sourcecountry": "Estonia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631161+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.inewsgr.com/97/i-peina-kai-oi-polemoi-apeiloun-ekatommyria-paidia-enas-sta-12-anilikous-tha-chreiastei-voitheia-to-2027--efialtiki-provlepsi-apo-ti-Unicef.htm",
-      "title": "Η πείνα και οι πόλεμοι απειλούν εκατομμύρια παιδιά : Ένας στα 12 ανηλίκους θα χρειαστεί βοήθεια το 2027 – Εφιαλτική πρόβλεψη από τη Unicef",
-      "url": "https://www.inewsgr.com/97/i-peina-kai-oi-polemoi-apeiloun-ekatommyria-paidia-enas-sta-12-anilikous-tha-chreiastei-voitheia-to-2027--efialtiki-provlepsi-apo-ti-Unicef.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631162+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://aa.com.tr/en/world/brazil-condemns-us-strikes-on-cuba-urges-un-security-council-action/4174111",
-      "title": "Brazil condemns US strikes on Cuba , urges UN Security Council action",
-      "url": "https://aa.com.tr/en/world/brazil-condemns-us-strikes-on-cuba-urges-un-security-council-action/4174111",
-      "domain": "aa.com.tr",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Turkey",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631164+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.utusan.com.my/terkini/2026/12/iran-anggap-mesej-bocor-as-propaganda-perang/",
-      "title": "Iran anggap mesej bocor AS propaganda perang",
-      "url": "https://www.utusan.com.my/terkini/2026/12/iran-anggap-mesej-bocor-as-propaganda-perang/",
-      "domain": "utusan.com.my",
-      "seendate": "20261229T064500Z",
-      "language": "Malay",
-      "sourcecountry": "Malaysia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631165+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://ask.zol.com.cn/x/37052156.html",
-      "title": "路由器IP地址怎样设置才不会冲突 ?- ZOL问答",
-      "url": "https://ask.zol.com.cn/x/37052156.html",
-      "domain": "ask.zol.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631167+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://baijiahao.baidu.com/s?id=1885889038096176777",
-      "title": "一扇服务  速通门  打开重庆开放新格局",
-      "url": "https://baijiahao.baidu.com/s?id=1885889038096176777",
-      "domain": "baijiahao.baidu.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631168+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.topontiki.gr/2026/12/29/kouva-o-trab-patise-to-koumpi-tora-analamvani-o-roumpio-ta-4-senaria-tis-epomenis-imeras-ke-ta-resta-tou-amerikanou-ipex/",
-      "title": "Κούβα : Ο Τραμπ πάτησε το « κουμπί », τώρα αναλαμβάνει ο Ρούμπιο – Τα 4 σενάρια της επόμενης ημέρας και τα « ρέστα » του Aμερικανού ΥΠΕΞ",
-      "url": "https://www.topontiki.gr/2026/12/29/kouva-o-trab-patise-to-koumpi-tora-analamvani-o-roumpio-ta-4-senaria-tis-epomenis-imeras-ke-ta-resta-tou-amerikanou-ipex/",
-      "domain": "topontiki.gr",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631170+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://pressorg24.com/news?id=857128",
-      "title": "Чем американские удары по Кубе угрожают Украине и почему это может сыграть на руку Путину Politico",
-      "url": "https://pressorg24.com/news?id=857128",
-      "domain": "pressorg24.com",
-      "seendate": "20261229T064500Z",
-      "language": "Russian",
-      "sourcecountry": "Ukraine",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631171+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.cna.com.tw:443/news/acn/202612290120.aspx",
-      "title": "川習4度會晤 中國外長 ： 元首外交引領中美關係 | 兩岸",
-      "url": "https://www.cna.com.tw:443/news/acn/202612290120.aspx",
-      "domain": "cna.com.tw",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631173+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://news.mail.ru/politics/73651073/",
-      "title": "В МИДе заявили о готовности России к новому раунду переговоров по Украине",
-      "url": "https://news.mail.ru/politics/73651073/",
-      "domain": "news.mail.ru",
-      "seendate": "20261229T064500Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631174+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://news.cnyes.com/tag/%E9%BB%83%E8%B1%86",
-      "title": "# 黃豆 新聞 | 鉅亨網",
-      "url": "https://news.cnyes.com/tag/%E9%BB%83%E8%B1%86",
-      "domain": "news.cnyes.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631175+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "http://www.chinanationalnews.com/news/279531041/china-urges-cambodia-and-thailand-to-meet-halfway-consolidate-ceasefire-and-rebuild-trust-at-guilin-trilateral-meet",
-      "title": "China urges Cambodia and Thailand to",
-      "url": "http://www.chinanationalnews.com/news/279531041/china-urges-cambodia-and-thailand-to-meet-halfway-consolidate-ceasefire-and-rebuild-trust-at-guilin-trilateral-meet",
-      "domain": "chinanationalnews.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631177+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://baotintuc.vn/xung-dot-iran-thu-thach-vi-the-trung-tam-tien-dien-tu-cua-dubai-post1414727.html",
-      "title": "Chiến sự Iran đặt phép thử cho trung tâm tiền điện tử Dubai",
-      "url": "https://baotintuc.vn/xung-dot-iran-thu-thach-vi-the-trung-tam-tien-dien-tu-cua-dubai-post1414727.html",
-      "domain": "baotintuc.vn",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631180+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.setn.com/news/1963390",
-      "title": "盤後 ／ 權值股回神領軍漲904點 這12檔被買買買 | 財經 | 三立新聞網 SETN . COM",
-      "url": "https://www.setn.com/news/1963390",
-      "domain": "setn.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631181+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://zhasalash.kz/news/kambodzhada-zhukti-qazaqstandyq-turmege-qamaldy-sim-iske-aralasty/",
-      "title": "Камбоджада жүкті қазақстандық түрмеге қамалды : СІМ іске араласты",
-      "url": "https://zhasalash.kz/news/kambodzhada-zhukti-qazaqstandyq-turmege-qamaldy-sim-iske-aralasty/",
-      "domain": "zhasalash.kz",
-      "seendate": "20261229T064500Z",
-      "language": "Kazakh",
-      "sourcecountry": "Kazakhstan",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631182+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.news.de/politik/860254735/donald-trump-sorgt-2026-mit-bizarren-bildern-fuer-aufsehen-sturmgewehr-spickzettel-haar-wirbel-diese-trump-fotos-entsetzten/1/",
-      "title": "Donald Trump : Sturmgewehr , Spickzettel , Haar - Panne - mit diesen Fotos entsetzte Trump",
-      "url": "https://www.news.de/politik/860254735/donald-trump-sorgt-2026-mit-bizarren-bildern-fuer-aufsehen-sturmgewehr-spickzettel-haar-wirbel-diese-trump-fotos-entsetzten/1/",
-      "domain": "news.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631183+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "http://www.newyorkstatesman.com/news/279531001/hands-off-cuba-rallies-sweep-over-80-us-cities-protestors-demand-prosecution-over-strikes-on-cuba",
-      "title": "Hands off Cuba  rallies sweep over 80 US cities ; protestors demand prosecution over strikes on Cuba",
-      "url": "http://www.newyorkstatesman.com/news/279531001/hands-off-cuba-rallies-sweep-over-80-us-cities-protestors-demand-prosecution-over-strikes-on-cuba",
-      "domain": "newyorkstatesman.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631185+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.shorouknews.com/news/view.aspx?cdate=29122026&id=7abb88cc-2c6a-429c-8373-f28068eeaeff",
-      "title": "إذاعة « صوت أمريكا » تستأنف بثها الإخباري بالإسبانية بعد توقف منذ مارس 2025",
-      "url": "https://www.shorouknews.com/news/view.aspx?cdate=29122026&id=7abb88cc-2c6a-429c-8373-f28068eeaeff",
-      "domain": "shorouknews.com",
-      "seendate": "20261229T064500Z",
-      "language": "Arabic",
-      "sourcecountry": "Egypt",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631186+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.wallstreet-online.de/nachricht/21895863-knall-kuba-abschied-alten-europa-heidelberger-druckmaschinen-deutz-kaempfen-almonty-industries-wolfram-setzt",
-      "title": "Knall auf Kuba ! Abschied vom alten Europa ? Heidelberger Druckmaschinen und Deutz kämpfen , während Almonty Industries auf Wolfram setzt !",
-      "url": "https://www.wallstreet-online.de/nachricht/21895863-knall-kuba-abschied-alten-europa-heidelberger-druckmaschinen-deutz-kaempfen-almonty-industries-wolfram-setzt",
-      "domain": "wallstreet-online.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631188+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.thestar.com.my/business/business-news/2026/12/29/us-removes-cxmt-from-pentagon039s-list-of-chinese-military-companies-notice-shows",
-      "title": "US removes CXMT from Pentagon list of Chinese military companies , notice shows",
-      "url": "https://www.thestar.com.my/business/business-news/2026/12/29/us-removes-cxmt-from-pentagon039s-list-of-chinese-military-companies-notice-shows",
-      "domain": "thestar.com.my",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Malaysia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631189+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.thesunchronicle.com/opinion/letters_to_editor/disclose-dual-citizenship/article_11ab8c71-e414-4360-a320-cabcfc313ee9.html",
-      "title": "Disclose dual citizenship",
-      "url": "https://www.thesunchronicle.com/opinion/letters_to_editor/disclose-dual-citizenship/article_11ab8c71-e414-4360-a320-cabcfc313ee9.html",
-      "domain": "thesunchronicle.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "United States",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631190+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.24sata.hr/news/mirjana-rakic-ovaj-udar-bi-mogao-bi-pad-kubanske-vlasti-1178827",
-      "title": "Mirjana Rakić :  Ako padne vlast u Kubi , nastat će kaos ...",
-      "url": "https://www.24sata.hr/news/mirjana-rakic-ovaj-udar-bi-mogao-bi-pad-kubanske-vlasti-1178827",
-      "domain": "24sata.hr",
-      "seendate": "20261229T064500Z",
-      "language": "Croatian",
-      "sourcecountry": "Croatia",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631192+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://vnexpress.net/nhom-nguoi-viet-giet-chu-tiem-tap-hoa-campuchia-cuop-6-86-ty-dong-5161281.html",
-      "title": "Nhóm người Việt giết chủ tiệm tạp hóa ở Campuchia , cướp 6 , 86 tỷ đồng",
-      "url": "https://vnexpress.net/nhom-nguoi-viet-giet-chu-tiem-tap-hoa-campuchia-cuop-6-86-ty-dong-5161281.html",
-      "domain": "vnexpress.net",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631193+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.deutschlandfunk.de/mehr-als-zehn-tote-in-hafenstadt-mokka-100.html",
-      "title": "Mutmaßlicher Angriff im Jemen - Mehr als zehn Tote in Hafenstadt Mokka",
-      "url": "https://www.deutschlandfunk.de/mehr-als-zehn-tote-in-hafenstadt-mokka-100.html",
-      "domain": "deutschlandfunk.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631194+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://timesofmalta.com/article/energy-subsidy-costs-triple-worst-case-2027-scenario.1139168",
-      "title": "Energy subsidy costs could almost triple in worst case 2027 scenario",
-      "url": "https://timesofmalta.com/article/energy-subsidy-costs-triple-worst-case-2027-scenario.1139168",
-      "domain": "timesofmalta.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Malta",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631196+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.ghanamma.com/2026/12/29/might-cannot-be-right-ghana-rebukes-us-over-military-strikes-on-cuba-48/",
-      "title": "Might Cannot Be Right  – Ghana Rebukes US Over Military Strikes On Cuba – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/29/might-cannot-be-right-ghana-rebukes-us-over-military-strikes-on-cuba-48/",
-      "domain": "ghanamma.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Ghana",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631199+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://baotintuc.vn/the-gioi-2026-trung-quoc-khang-dinh-vai-tro-ngoai-giao-cap-cao-post1414790.html",
-      "title": "Trung Quốc khẳng định vai trò ngoại giao cấp cao",
-      "url": "https://baotintuc.vn/the-gioi-2026-trung-quoc-khang-dinh-vai-tro-ngoai-giao-cap-cao-post1414790.html",
-      "domain": "baotintuc.vn",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631200+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.elnortedecastilla.es/opinion/el-norte-golpe-derecho-internacional-20261229072122-nt.html",
-      "title": "El Norte : Golpe al derecho internacional | El Norte de Castilla",
-      "url": "https://www.elnortedecastilla.es/opinion/el-norte-golpe-derecho-internacional-20261229072122-nt.html",
-      "domain": "elnortedecastilla.es",
-      "seendate": "20261229T064500Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631203+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "http://inews24.com/view/9992967",
-      "title": "국힘  민주당 , 판사 탄핵 · 검사 면직⋯李만  신성불가침",
-      "url": "http://inews24.com/view/9992967",
-      "domain": "inews24.com",
-      "seendate": "20261229T064500Z",
-      "language": "Korean",
-      "sourcecountry": "",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631205+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.merkur.de/boulevard/tv-tipp-unterschaetzter-80er-klassiker-mit-actionlegende-laeuft-im-free-tv-zr-94657199.html",
-      "title": "TV - Tipp : Unterschätzter 80er - Klassiker mit Actionlegende läuft im Free - TV",
-      "url": "https://www.merkur.de/boulevard/tv-tipp-unterschaetzter-80er-klassiker-mit-actionlegende-laeuft-im-free-tv-zr-94657199.html",
-      "domain": "merkur.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631206+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.haberler.com/guncel/abd-li-kongre-uyesi-ro-khanna-kuba-saldirilari-20570766-haberi/",
-      "title": "ABDli Kongre üyesi Ro Khanna , Küba saldırıları sonrası Trump  ın azlini istedi",
-      "url": "https://www.haberler.com/guncel/abd-li-kongre-uyesi-ro-khanna-kuba-saldirilari-20570766-haberi/",
-      "domain": "haberler.com",
-      "seendate": "20261229T064500Z",
-      "language": "Turkish",
-      "sourcecountry": "Turkey",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631208+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.tothemaonline.com/Article/483776/ti-pragmatika-thelei-o-tramp-apo-thn-koyba-epikaleitai-ton-monroe-alla-akoloythei-ta-bhmata-toy-royzbelt",
-      "title": "Τι πραγματικά θέλει ο Τραμπ από την Κούβα : Επικαλείται τον Μονρόε , αλλά ακολουθεί τα βήματα του Ρούζβελτ",
-      "url": "https://www.tothemaonline.com/Article/483776/ti-pragmatika-thelei-o-tramp-apo-thn-koyba-epikaleitai-ton-monroe-alla-akoloythei-ta-bhmata-toy-royzbelt",
-      "domain": "tothemaonline.com",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Cyprus",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631211+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.blackseanews.net/read/252023",
-      "title": "BlackSeaNews | Європа побачить результати , якщо ще хоча б рік спільно підтримуватиме Україну",
-      "url": "https://www.blackseanews.net/read/252023",
-      "domain": "blackseanews.net",
-      "seendate": "20261229T064500Z",
+      "id": "https://fraza.ua/pislya-9-klasu-shkolyari-zmozhut-zminyuvaty-profil-navchannya-detali-reformy/",
+      "title": "Після 9 класу школярі зможуть змінювати профіль навчання : деталі реформи",
+      "url": "https://fraza.ua/pislya-9-klasu-shkolyari-zmozhut-zminyuvaty-profil-navchannya-detali-reformy/",
+      "domain": "fraza.ua",
+      "seendate": "20261229T193000Z",
       "language": "Ukrainian",
       "sourcecountry": "Ukraine",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631212+00:00",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412827+00:00",
       "topics": [
-        "conflict"
+        "science"
       ]
     },
     {
-      "id": "https://www.ilfattoquotidiano.it/2026/12/29/cambio-paradigma-disarmo-nonviolenza-pace-governo/8614202/",
-      "title": "Cambio di paradigma per la pace : dal riarmo alla nonviolenza",
-      "url": "https://www.ilfattoquotidiano.it/2026/12/29/cambio-paradigma-disarmo-nonviolenza-pace-governo/8614202/",
-      "domain": "ilfattoquotidiano.it",
-      "seendate": "20261229T064500Z",
-      "language": "Italian",
-      "sourcecountry": "Italy",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631213+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.tempi.it/cuba-raid-stati-uniti-incubo-castrista/",
-      "title": "Gli Stati Uniti attaccano Cuba",
-      "url": "https://www.tempi.it/cuba-raid-stati-uniti-incubo-castrista/",
-      "domain": "tempi.it",
-      "seendate": "20261229T064500Z",
-      "language": "Italian",
-      "sourcecountry": "Italy",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631215+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.actualno.com/america/es-se-pritesni-ot-vojnata-v-kuba-i-izrazi-nadejda-trymp-da-stane-diplomatichen-news_2680487.html",
-      "title": "ЕС се притесни от войната в Куба и изрази надежда Тръмп да стане дипломатичен",
-      "url": "https://www.actualno.com/america/es-se-pritesni-ot-vojnata-v-kuba-i-izrazi-nadejda-trymp-da-stane-diplomatichen-news_2680487.html",
-      "domain": "actualno.com",
-      "seendate": "20261229T064500Z",
-      "language": "Bulgarian",
-      "sourcecountry": "Bulgaria",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631216+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.gmx.ch/magazine/politik/us-politik/trump-erklaerungsnot-jd-vance-43094514",
-      "title": "Trump in Erklärungsnot – und wo ist eigentlich JD Vance ?",
-      "url": "https://www.gmx.ch/magazine/politik/us-politik/trump-erklaerungsnot-jd-vance-43094514",
-      "domain": "gmx.ch",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Switzerland",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631218+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-      "title": "Ukraine on track to connect most renewable energy in almost five years",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-      "domain": "theguardian.com",
-      "seendate": "20261229T064500Z",
+      "id": "https://aa.com.tr/en/world/microsoft-ai-chief-predicts-ai-will-surpass-human-intelligence-by-end-of-2027/4174972",
+      "title": "Microsoft AI chief predicts AI will surpass human intelligence by end of 2027",
+      "url": "https://aa.com.tr/en/world/microsoft-ai-chief-predicts-ai-will-surpass-human-intelligence-by-end-of-2027/4174972",
+      "domain": "aa.com.tr",
+      "seendate": "20261229T193000Z",
       "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631219+00:00",
+      "sourcecountry": "Turkey",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412833+00:00",
       "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "http://www.asiabulletin.com/news/279531046/sensex-nifty-open-flat-amid-geopolitical-crisis-fii-buying-supports-market-sentiment",
-      "title": "Sensex , Nifty open flat amid geopolitical crisis ; FII buying supports market sentiment",
-      "url": "http://www.asiabulletin.com/news/279531046/sensex-nifty-open-flat-amid-geopolitical-crisis-fii-buying-supports-market-sentiment",
-      "domain": "asiabulletin.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "China",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631220+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://vnexpress.net/vien-pasteur-tp-hcm-vaccine-het-han-duoc-biet-tru-khong-tiem-cho-dan-5161398.html",
-      "title": "Viện Pasteur TP HCM : Vaccine hết hạn được biệt trữ , không tiêm cho dân",
-      "url": "https://vnexpress.net/vien-pasteur-tp-hcm-vaccine-het-han-duoc-biet-tru-khong-tiem-cho-dan-5161398.html",
-      "domain": "vnexpress.net",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631242+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.kreiszeitung.de/politik/kuba-nach-us-angriff-diaz-canel-reagiert-auf-luftschlag-zr-94657172.html",
-      "title": "Kuba nach US - Angriff : Díaz - Canel reagiert auf Luftschlag",
-      "url": "https://www.kreiszeitung.de/politik/kuba-nach-us-angriff-diaz-canel-reagiert-auf-luftschlag-zr-94657172.html",
-      "domain": "kreiszeitung.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631243+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://sofokleous10.gr/2026/12/29/%CE%BD%CE%B9%CE%BA%CF%8C%CE%BB-%CE%BC%CE%B1%CE%BB%CE%BB%CE%B9%CF%89%CF%84%CE%AC%CE%BA%CE%B7-%CE%B3%CE%B9%CE%B1-%CE%BA%CE%BF%CF%8D%CE%B2%CE%B1-%CF%83%CF%84%CE%B7%CF%81%CE%AF%CE%B6%CE%B5%CE%B9-%CF%84/",
-      "title": "Νικόλ Μαλλιωτάκη για Κούβα : Στηρίζει τα πλήγματα του Τραμπ και ζητά αλλαγή καθεστώτος",
-      "url": "https://sofokleous10.gr/2026/12/29/%CE%BD%CE%B9%CE%BA%CF%8C%CE%BB-%CE%BC%CE%B1%CE%BB%CE%BB%CE%B9%CF%89%CF%84%CE%AC%CE%BA%CE%B7-%CE%B3%CE%B9%CE%B1-%CE%BA%CE%BF%CF%8D%CE%B2%CE%B1-%CF%83%CF%84%CE%B7%CF%81%CE%AF%CE%B6%CE%B5%CE%B9-%CF%84/",
-      "domain": "sofokleous10.gr",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631244+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://english.aawsat.com/opinion/5357956-saudi-arabia-2027-stability-dilemma-turbulent-region",
-      "title": "Saudi Arabia in 2027 : The Stability Dilemma in a Turbulent Region",
-      "url": "https://english.aawsat.com/opinion/5357956-saudi-arabia-2027-stability-dilemma-turbulent-region",
-      "domain": "english.aawsat.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Syria",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631246+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.topontiki.gr/2026/12/29/pano-apo-ta-91-dolaria-to-brent-ke-ta-67-evro-to-fisiko-aerio-me-fonto-tous-geopolitikous-kindinous/",
-      "title": "Πάνω από τα 91 δολάρια το Brent και τα 67 ευρώ το φυσικό αέριο με φόντο τους γεωπολιτικούς κινδύνους",
-      "url": "https://www.topontiki.gr/2026/12/29/pano-apo-ta-91-dolaria-to-brent-ke-ta-67-evro-to-fisiko-aerio-me-fonto-tous-geopolitikous-kindinous/",
-      "domain": "topontiki.gr",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631247+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.naftemporiki.gr/stories/2209278/koyva-zachari-o-leykos-chrysos-kai-i-megali-oikonomiki-pagida/",
-      "title": "Η Κούβα ήταν κάποτε το « ζαχαροδοχείο » του κόσμου . Πώς ο λευκός χρυσός έγινε η μεγάλη της παγίδα",
-      "url": "https://www.naftemporiki.gr/stories/2209278/koyva-zachari-o-leykos-chrysos-kai-i-megali-oikonomiki-pagida/",
-      "domain": "naftemporiki.gr",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631248+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
-      "title": "Elsinore , and the problem with biopics that sugarcoat the truth beyond recognition",
-      "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
-      "domain": "theguardian.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "conflict",
-      "fetched_at": "2026-12-29T07:06:50.631250+00:00",
-      "topics": [
-        "conflict"
-      ]
-    },
-    {
-      "id": "https://wiadomosci.onet.pl/swiat/atak-usa-na-kube-wywolal-fale-reakcji-podsumowanie-nocy/bw0zbb5",
-      "title": "Atak united states na Kubę wywołał falę reakcji . Podsumowanie nocy",
-      "url": "https://wiadomosci.onet.pl/swiat/atak-usa-na-kube-wywolal-fale-reakcji-podsumowanie-nocy/bw0zbb5",
-      "domain": "wiadomosci.onet.pl",
-      "seendate": "20261229T064500Z",
-      "language": "Polish",
-      "sourcecountry": "Poland",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153509+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.163.com/dy/article/LFARFA3N051481US.html",
-      "title": "上班 ， 你会自掏腰包买AI吗 ？",
-      "url": "https://www.163.com/dy/article/LFARFA3N051481US.html",
-      "domain": "163.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153513+00:00",
-      "topics": [
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://www.theage.com.au/politics/federal/electric-truck-fleet-grounded-shares-plunge-after-sydney-charging-station-fire-20261229-p61p7z.html",
-      "title": "Janus Electric grant : Coalition demands safety audit of taxpayer - funded electric truck project following Moorebank fire",
-      "url": "https://www.theage.com.au/politics/federal/electric-truck-fleet-grounded-shares-plunge-after-sydney-charging-station-fire-20261229-p61p7z.html",
-      "domain": "theage.com.au",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Australia",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153517+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/as-pontes-lidero-ventas-mercanavila-comarca/0003_202612F29C5993.htm",
-      "title": "As Pontes lideró las ventas de MercaNaVila en la comarca con un volumen de ventas de 420 . 000 euros",
-      "url": "https://www.lavozdegalicia.es/noticia/ferrol/2026/12/29/as-pontes-lidero-ventas-mercanavila-comarca/0003_202612F29C5993.htm",
-      "domain": "lavozdegalicia.es",
-      "seendate": "20261229T064500Z",
-      "language": "Galician",
-      "sourcecountry": "Spain",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153520+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://baotintuc.vn/khoi-day-suc-dan-gop-phan-thuc-hien-muc-tieu-tang-truong-hai-con-so-post1414787.html",
-      "title": "Khơi dậy sức dân góp phần thực hiện mục tiêu tăng trưởng hai con số",
-      "url": "https://baotintuc.vn/khoi-day-suc-dan-gop-phan-thuc-hien-muc-tieu-tang-truong-hai-con-so-post1414787.html",
-      "domain": "baotintuc.vn",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153521+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://tribunahoje.com/noticias/politica/2026/12/29/201939-lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
-      "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
-      "url": "https://tribunahoje.com/noticias/politica/2026/12/29/201939-lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
-      "domain": "tribunahoje.com",
-      "seendate": "20261229T064500Z",
-      "language": "Portuguese",
-      "sourcecountry": "Brazil",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153522+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://biz.heraldcorp.com/article/10983183",
-      "title": "홈플러스 사태  MBK 부회장 등만 재판행 … 김병주 회장은 증거없음 불기소 [ 세상 &]",
-      "url": "https://biz.heraldcorp.com/article/10983183",
-      "domain": "biz.heraldcorp.com",
-      "seendate": "20261229T064500Z",
-      "language": "Korean",
-      "sourcecountry": "South Korea",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153526+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.ghanamma.com/2026/12/29/why-falling-inflation-hasnt-eased-financial-pressure-on-ghanaians-abu-jinapor-5/",
-      "title": "Why falling inflation hasnt eased financial pressure on Ghanaians – Abu Jinapor – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/29/why-falling-inflation-hasnt-eased-financial-pressure-on-ghanaians-abu-jinapor-5/",
-      "domain": "ghanamma.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Ghana",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153527+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.inewsgr.com/421/Venceremos-kouva-i-epomeni-mera.htm",
-      "title": "Venceremos : Κούβα , η επόμενη μέρα",
-      "url": "https://www.inewsgr.com/421/Venceremos-kouva-i-epomeni-mera.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153528+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "http://arabic.news.cn/20261229/862b5515de954ca8954a838e0de54354/c.html",
-      "title": "رئيس الوزراء الماليزي يعلن تعيينات جديدة في تعديل وزاري محدود",
-      "url": "http://arabic.news.cn/20261229/862b5515de954ca8954a838e0de54354/c.html",
-      "domain": "arabic.news.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Arabic",
-      "sourcecountry": "China",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153532+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://daidoanket.vn/nam-2027-chuyen-manh-sang-thuc-thi-chinh-sach-khoa-hoc-cong-nghe.html",
-      "title": "Năm 2027 chuyển mạnh sang thực thi chính sách khoa học , công nghệ",
-      "url": "https://daidoanket.vn/nam-2027-chuyen-manh-sang-thuc-thi-chinh-sach-khoa-hoc-cong-nghe.html",
-      "domain": "daidoanket.vn",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153533+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.iefimerida.gr/politiki/aggelos-syrigos-i-kalyteri-imerominia-eklogon-einai-stis-13-ioynioy",
-      "title": "Άγγελος Συρίγος : Η καλύτερη ημερομηνία εκλογών είναι στις 13 Ιουνίου",
-      "url": "https://www.iefimerida.gr/politiki/aggelos-syrigos-i-kalyteri-imerominia-eklogon-einai-stis-13-ioynioy",
-      "domain": "iefimerida.gr",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153536+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.liberoquotidiano.it/news/politica/sapete-chi-laveva-detto-marianna-aprile-e-telese-sbiancano-gelo-in-diretta/",
-      "title": "Sapete chi laveva detto ?: Marianna Aprile e Telese sbiancano , gelo in diretta",
-      "url": "https://www.liberoquotidiano.it/news/politica/sapete-chi-laveva-detto-marianna-aprile-e-telese-sbiancano-gelo-in-diretta/",
-      "domain": "liberoquotidiano.it",
-      "seendate": "20261229T064500Z",
-      "language": "Italian",
-      "sourcecountry": "Italy",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153537+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.cnd.org/%E5%8D%8E%E5%A4%8F%E5%BF%AB%E9%80%92/2026/12%E6%9C%88/%E6%80%9D%E7%BE%BD%E5%8D%97%E7%BE%8E%E6%95%A3%E8%AE%B0%E4%B8%AD",
-      "title": "思羽 ： 南美散记 （ 中 ）",
-      "url": "https://www.cnd.org/%E5%8D%8E%E5%A4%8F%E5%BF%AB%E9%80%92/2026/12%E6%9C%88/%E6%80%9D%E7%BE%BD%E5%8D%97%E7%BE%8E%E6%95%A3%E8%AE%B0%E4%B8%AD",
-      "domain": "cnd.org",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153539+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.ghanamma.com/2026/12/29/ghana-must-dismantle-drug-syndicates-not-just-seize-cocaine-adib-saani-33/",
-      "title": "Ghana must dismantle drug syndicates , not just seize cocaine – Adib Saani – Ghanamma . com",
-      "url": "https://www.ghanamma.com/2026/12/29/ghana-must-dismantle-drug-syndicates-not-just-seize-cocaine-adib-saani-33/",
-      "domain": "ghanamma.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Ghana",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153543+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.news.de/politik/860251378/kim-jong-un-alarmiert-mit-raketen-drohungen-und-atom-warnung-nordkorea-machthaber-ruestet-auf-und-bereitet-tochter-nachfolge-vor/1/",
-      "title": "Kim Jong - un : Wirbel um Nachfolge -  Nordkorea - Machthaber alarmiert mit Atom - Warnung",
-      "url": "https://www.news.de/politik/860251378/kim-jong-un-alarmiert-mit-raketen-drohungen-und-atom-warnung-nordkorea-machthaber-ruestet-auf-und-bereitet-tochter-nachfolge-vor/1/",
-      "domain": "news.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153547+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.cnd.org/%E5%8D%8E%E5%A4%8F%E5%BF%AB%E9%80%92/2026/12%E6%9C%88/%E5%8D%8E%E5%A4%8F%E8%AF%97%E8%8B%91%E5%BC%A0%E6%B3%95%E6%84%9A-%E5%96%9C%E5%90%AC%E5%94%B1%E7%89%87%E7%9A%84%E6%80%BB%E7%BB%9F",
-      "title": "【 华夏诗苑 】 张法愚 : 喜听唱片的总统",
-      "url": "https://www.cnd.org/%E5%8D%8E%E5%A4%8F%E5%BF%AB%E9%80%92/2026/12%E6%9C%88/%E5%8D%8E%E5%A4%8F%E8%AF%97%E8%8B%91%E5%BC%A0%E6%B3%95%E6%84%9A-%E5%96%9C%E5%90%AC%E5%94%B1%E7%89%87%E7%9A%84%E6%80%BB%E7%BB%9F",
-      "domain": "cnd.org",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153550+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.actualno.com/america/praveni-v-chas-po-trudovo-kubinskite-dronove-koito-uplashiha-trymp-news_2680493.html",
-      "title": "Правени в час по трудово : Кубинските дронове , които  уплашиха  Тръмп",
-      "url": "https://www.actualno.com/america/praveni-v-chas-po-trudovo-kubinskite-dronove-koito-uplashiha-trymp-news_2680493.html",
-      "domain": "actualno.com",
-      "seendate": "20261229T064500Z",
-      "language": "Bulgarian",
-      "sourcecountry": "Bulgaria",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153553+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.segye.com:443/newsView/20261229508934",
-      "title": "[ 속보 ] 정청래  민주당은 공정한가 … 당원들 지금도 분노 삭이지 못하고 있어",
-      "url": "https://www.segye.com:443/newsView/20261229508934",
-      "domain": "segye.com",
-      "seendate": "20261229T064500Z",
-      "language": "Korean",
-      "sourcecountry": "South Korea",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153556+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.inewsgr.com/351/ekloges-sto-ekpa-poioi-diekdikoun-thesi-sto-symvoulio-dioikisis--xana-ypopsifios-o-siasos.htm",
-      "title": "Εκλογές στο ΕΚΠΑ : Ποιοι διεκδικούν θέση στο Συμβούλιο Διοίκησης – Ξανά υποψήφιος ο Σιάσος",
-      "url": "https://www.inewsgr.com/351/ekloges-sto-ekpa-poioi-diekdikoun-thesi-sto-symvoulio-dioikisis--xana-ypopsifios-o-siasos.htm",
-      "domain": "inewsgr.com",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Greece",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153558+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://anninhthudo.vn/dai-su-cuba-tai-viet-nam-chinh-phu-se-lam-moi-dieu-co-the-de-ngan-chan-leo-thang-quan-su-post681957.antd",
-      "title": "Đại sứ Cuba tại Việt Nam : Chính phủ sẽ làm mọi điều có thể để ngăn chặn leo thang quân sự",
-      "url": "https://anninhthudo.vn/dai-su-cuba-tai-viet-nam-chinh-phu-se-lam-moi-dieu-co-the-de-ngan-chan-leo-thang-quan-su-post681957.antd",
-      "domain": "anninhthudo.vn",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153559+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.cna.com.tw:443/news/afe/202612290116.aspx",
-      "title": "中小微企業扛8成就業機會 經部盼AI紅利外溢帶動升級 | 產經",
-      "url": "https://www.cna.com.tw:443/news/afe/202612290116.aspx",
-      "domain": "cna.com.tw",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153561+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.balkanweb.com/kush-eshte-radomir-saicic-kimisti-me-pervoje-ne-xhudo-dhe-adhuruesi-i-pink-floyd-qe-u-zgjodh-president-i-serbise/",
-      "title": "Kush është Radomir Saiçiç , kimisti me përvojë në xhudo dhe adhuruesi i Pink Floyd , që u zgjodh president i Serbisë ?",
-      "url": "https://www.balkanweb.com/kush-eshte-radomir-saicic-kimisti-me-pervoje-ne-xhudo-dhe-adhuruesi-i-pink-floyd-qe-u-zgjodh-president-i-serbise/",
-      "domain": "balkanweb.com",
-      "seendate": "20261229T064500Z",
-      "language": "Albanian",
-      "sourcecountry": "Albania",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153562+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.bk55.ru/news/article/264313/",
-      "title": "Несырьевой неэнергетический экспорт Омской области вырос на 21 , 5 процента",
-      "url": "https://www.bk55.ru/news/article/264313/",
-      "domain": "bk55.ru",
-      "seendate": "20261229T064500Z",
-      "language": "Russian",
-      "sourcecountry": "Russia",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153565+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.jawapos.com/kasuistika/2612290276/hakim-diminta-tolak-nota-perlawanan-terdakwa-korupsi-motor-listrik-mbg-karena-rugikan-rp-863-miliar",
-      "title": "Hakim Diminta Tolak Nota Perlawanan Terdakwa Korupsi Motor Listrik MBG karena Rugikan Rp 863 Miliar",
-      "url": "https://www.jawapos.com/kasuistika/2612290276/hakim-diminta-tolak-nota-perlawanan-terdakwa-korupsi-motor-listrik-mbg-karena-rugikan-rp-863-miliar",
-      "domain": "jawapos.com",
-      "seendate": "20261229T064500Z",
-      "language": "Indonesian",
-      "sourcecountry": "Indonesia",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153568+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.kreiszeitung.de/welt/grippe-und-covid-in-italien-region-latium-beschliesst-notfallplan-zr-94656582.html",
-      "title": "Grippe und Covid in Italien : Region Latium beschließt Notfallplan",
-      "url": "https://www.kreiszeitung.de/welt/grippe-und-covid-in-italien-region-latium-beschliesst-notfallplan-zr-94656582.html",
-      "domain": "kreiszeitung.de",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Germany",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153569+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.thedailybeast.com/top-dems-call-bs-on-trumps-crackpot-cuba-drone-claims",
-      "title": "Top Dems Call BS on Trump Crackpot Cuba Drone Claims",
-      "url": "https://www.thedailybeast.com/top-dems-call-bs-on-trumps-crackpot-cuba-drone-claims",
-      "domain": "thedailybeast.com",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.wapt.com/article/did-you-get-sick-over-the-holidays-heres-what-to-know/74812291",
+      "title": "Did you get sick over the holidays ? Here what to know",
+      "url": "https://www.wapt.com/article/did-you-get-sick-over-the-holidays-heres-what-to-know/74812291",
+      "domain": "wapt.com",
+      "seendate": "20261229T193000Z",
       "language": "English",
       "sourcecountry": "United States",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153570+00:00",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412838+00:00",
       "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.oxfordmail.co.uk/news/26845467.severe-absence-hits-176-361-pupils-across-england/",
-      "title": "Severe absence hits 176 , 361 pupils across England",
-      "url": "https://www.oxfordmail.co.uk/news/26845467.severe-absence-hits-176-361-pupils-across-england/",
-      "domain": "oxfordmail.co.uk",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153572+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.hertsad.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for/",
-      "title": "Cyber attacks 2026 : The year that  nobody was prepared for",
-      "url": "https://www.hertsad.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for/",
-      "domain": "hertsad.co.uk",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153574+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.clactonandfrintongazette.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for/",
-      "title": "Cyber attacks 2026 : The year that  nobody was prepared for  | Clacton and Frinton Gazette",
-      "url": "https://www.clactonandfrintongazette.co.uk/news/national/26850412.cyber-attacks-2026-year-nobody-prepared-for/",
-      "domain": "clactonandfrintongazette.co.uk",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "United Kingdom",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153577+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "http://news.bandao.cn/a/1798504538032725663.html",
-      "title": "青岛大学校友创投协会成立大会暨第一届会员代表大会隆重召开 - 半岛网",
-      "url": "http://news.bandao.cn/a/1798504538032725663.html",
-      "domain": "news.bandao.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153579+00:00",
-      "topics": [
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://www.abendzeitung-muenchen.de/promis/katy-perry-und-justin-trudeau-werden-silvester-in-dubai-feiern-art-1182144",
-      "title": "Katy Perry und Justin Trudeau werden Silvester in Dubai feiern",
-      "url": "https://www.abendzeitung-muenchen.de/promis/katy-perry-und-justin-trudeau-werden-silvester-in-dubai-feiern-art-1182144",
-      "domain": "abendzeitung-muenchen.de",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.eaglesanantonio.com/news/lowest-paying-jobs/RQCQTRWH6I3DBEUL6WYZ2A7ZBI/",
+      "title": "Lowest - paying jobs in Lubbock",
+      "url": "https://www.eaglesanantonio.com/news/lowest-paying-jobs/RQCQTRWH6I3DBEUL6WYZ2A7ZBI/",
+      "domain": "eaglesanantonio.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412844+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://newsaegis.com/syndicated/puppy-growth-chart-how-big-will-my-puppy-get",
+      "title": "Puppy growth chart : How big will my puppy get ? | St . Clair News - Aegis",
+      "url": "https://newsaegis.com/syndicated/puppy-growth-chart-how-big-will-my-puppy-get",
+      "domain": "newsaegis.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412848+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.brisbanetimes.com.au/lifestyle/health-and-wellness/why-travelling-hurts-your-back-and-the-simple-habits-that-protect-it-20261230-p61h2m.html",
+      "title": "Travel back pain : Why your trip causes discomfort and how to prevent it",
+      "url": "https://www.brisbanetimes.com.au/lifestyle/health-and-wellness/why-travelling-hurts-your-back-and-the-simple-habits-that-protect-it-20261230-p61h2m.html",
+      "domain": "brisbanetimes.com.au",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Australia",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412852+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.aletihad.ae/opinion/4714829/2026---%D9%88%D9%85%D8%B3%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE%D9%8A%D8%A9",
+      "title": "2026 .. ومسار التحديات المناخية",
+      "url": "https://www.aletihad.ae/opinion/4714829/2026---%D9%88%D9%85%D8%B3%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE%D9%8A%D8%A9",
+      "domain": "aletihad.ae",
+      "seendate": "20261229T193000Z",
+      "language": "Arabic",
+      "sourcecountry": "",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412857+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.brisbanetimes.com.au/national/this-is-ground-zero-for-a-globe-spanning-disease-here-s-why-australia-should-be-worried-20261230-p61h4a.html",
+      "title": "Bird flu spread : Argentina Peninsula Valdes is ground zero for the disease . Here why Australia should be worried",
+      "url": "https://www.brisbanetimes.com.au/national/this-is-ground-zero-for-a-globe-spanning-disease-here-s-why-australia-should-be-worried-20261230-p61h4a.html",
+      "domain": "brisbanetimes.com.au",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Australia",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412861+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.infranken.de/deutschland/verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden-art-6421790",
+      "title": "Verband : Sprit könnte ab Neujahr 30 Cent teurer werden",
+      "url": "https://www.infranken.de/deutschland/verband-sprit-koennte-ab-neujahr-30-cent-teurer-werden-art-6421790",
+      "domain": "infranken.de",
+      "seendate": "20261229T193000Z",
       "language": "German",
       "sourcecountry": "Germany",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153580+00:00",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412865+00:00",
       "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.elespectador.com/opinion/columnistas/andres-alfredo-molina-araujo/la-ilusion-democratica/",
-      "title": "La ilusión de la democracia | EL ESPECTADOR",
-      "url": "https://www.elespectador.com/opinion/columnistas/andres-alfredo-molina-araujo/la-ilusion-democratica/",
-      "domain": "elespectador.com",
-      "seendate": "20261229T064500Z",
-      "language": "Spanish",
-      "sourcecountry": "Colombia",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153581+00:00",
-      "topics": [
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://24-ore.com/ippr-north-99-per-qind-e-njerezve-ne-angli-duhet-te-jetojne-brenda-nje-miljeje-nga-nje-hapesire-komunitare-falas/",
-      "title": "IPPR North : 99 për qind e njerëzve në Angli duhet të jetojnë brenda një miljeje nga një hapësirë komunitare falas",
-      "url": "https://24-ore.com/ippr-north-99-per-qind-e-njerezve-ne-angli-duhet-te-jetojne-brenda-nje-miljeje-nga-nje-hapesire-komunitare-falas/",
-      "domain": "24-ore.com",
-      "seendate": "20261229T064500Z",
-      "language": "Albanian",
-      "sourcecountry": "Albania",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153583+00:00",
-      "topics": [
-        "politics",
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.iefimerida.gr/english/we-woke-huge-noise-greek-woman-havana-describes-us-strike-cubas-capital",
-      "title": "We Woke to a Huge Noise : Greek Woman in Havana Describes US Strike on Cuba Capital",
-      "url": "https://www.iefimerida.gr/english/we-woke-huge-noise-greek-woman-havana-describes-us-strike-cubas-capital",
-      "domain": "iefimerida.gr",
-      "seendate": "20261229T064500Z",
+      "id": "https://redditchstandard.co.uk/lifestyle/how-to-build-an-online-study-routine-around-a-full-time-job/",
+      "title": "How to Build an Online Study Routine Around a Full - Time Job",
+      "url": "https://redditchstandard.co.uk/lifestyle/how-to-build-an-online-study-routine-around-a-full-time-job/",
+      "domain": "redditchstandard.co.uk",
+      "seendate": "20261229T193000Z",
       "language": "English",
-      "sourcecountry": "Greece",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153586+00:00",
+      "sourcecountry": "United Kingdom",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412869+00:00",
       "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.minyu-net.com/newspack/detail/2026122901000528",
-      "title": "自民 、 選挙情勢調査にＡＩ活用 ネット分析 、 来春の統一選へ : 政治 : 福島民友新聞社",
-      "url": "https://www.minyu-net.com/newspack/detail/2026122901000528",
-      "domain": "minyu-net.com",
-      "seendate": "20261229T064500Z",
-      "language": "Japanese",
-      "sourcecountry": "Japan",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153587+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.granadahoy.com/espana/upn-pedira-feijoo-reconsidere-recorte_0_2008832650.html",
-      "title": "UPN pedirá a Feijóo que reconsidere el recorte de subvenciones a los grupos del Congreso",
-      "url": "https://www.granadahoy.com/espana/upn-pedira-feijoo-reconsidere-recorte_0_2008832650.html",
-      "domain": "granadahoy.com",
-      "seendate": "20261229T064500Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153588+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://newstodaynet.com/2026/12/29/tamil-nadus-blue-economy-beyond-the-boats/",
-      "title": "Tamil Nadu blue economy beyond the boats - News Today",
-      "url": "https://newstodaynet.com/2026/12/29/tamil-nadus-blue-economy-beyond-the-boats/",
-      "domain": "newstodaynet.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "India",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153590+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://korankaltim.com/read/kutai-kartanegara/96797/dprd-kukar-pelajari-strategi-penanganan-bencana-dari-bondowoso",
-      "title": "DPRD Kukar Pelajari Strategi Penanganan Bencana dari Bondowoso",
-      "url": "https://korankaltim.com/read/kutai-kartanegara/96797/dprd-kukar-pelajari-strategi-penanganan-bencana-dari-bondowoso",
-      "domain": "korankaltim.com",
-      "seendate": "20261229T064500Z",
-      "language": "Indonesian",
-      "sourcecountry": "Indonesia",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153594+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "http://news.bandao.cn/a/1798442709649757904.html",
-      "title": "昌乐县人民政府关于开展2027年初次兵役登记工作的通告 - 半岛网",
-      "url": "http://news.bandao.cn/a/1798442709649757904.html",
-      "domain": "news.bandao.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153595+00:00",
-      "topics": [
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://www.derstandard.at/consent/tcf/story/3000000356194/marterbauer-will-mit-sp214-k252nftig-st228rker-auf-klimathema-setzen",
-      "title": "Marterbauer sieht Staatsfonds skeptisch und will Klimaschutz stärken",
-      "url": "https://www.derstandard.at/consent/tcf/story/3000000356194/marterbauer-will-mit-sp214-k252nftig-st228rker-auf-klimathema-setzen",
-      "domain": "derstandard.at",
-      "seendate": "20261229T064500Z",
-      "language": "German",
-      "sourcecountry": "Austria",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153598+00:00",
+      "id": "https://rnv.gob.ve/ministro-nelson-rodriguez-advierte-sobre-impacto-sistemico-del-fenomeno-supernino-y-su-incidencia-en-la-sequia/",
+      "title": "Ministro Nelson Rodríguez advierte sobre impacto sistémico del fenómeno  Superniño  y su incidencia en la sequía",
+      "url": "https://rnv.gob.ve/ministro-nelson-rodriguez-advierte-sobre-impacto-sistemico-del-fenomeno-supernino-y-su-incidencia-en-la-sequia/",
+      "domain": "rnv.gob.ve",
+      "seendate": "20261229T193000Z",
+      "language": "Spanish",
+      "sourcecountry": "Venezuela",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412873+00:00",
       "topics": [
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://dailytrust.com/adc-dismisses-claims-of-mobile-phone-ban-at-polling-units/",
-      "title": "ADC dismisses claims of mobile phone ban at polling units",
-      "url": "https://dailytrust.com/adc-dismisses-claims-of-mobile-phone-ban-at-polling-units/",
-      "domain": "dailytrust.com",
-      "seendate": "20261229T064500Z",
-      "language": "English",
-      "sourcecountry": "Niger",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153600+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.adnkronos.com/politica/attacco-usa-cuba-centrosinistra-meloni-ultime-notizie_5y7yAktpLeK7Jc3BWifVXi",
-      "title": "Cuba , centrosinistra incalza Meloni :  Non si nasconda e condanni lattacco di Trump",
-      "url": "https://www.adnkronos.com/politica/attacco-usa-cuba-centrosinistra-meloni-ultime-notizie_5y7yAktpLeK7Jc3BWifVXi",
-      "domain": "adnkronos.com",
-      "seendate": "20261229T064500Z",
-      "language": "Italian",
-      "sourcecountry": "Italy",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153605+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.tvn.cl/deportes/futbol-nacional/no-cumplieron-la-palabra-maximiliano-romero-rompe-el-silencio-",
-      "title": "No cumplieron la palabra : Maximiliano Romero rompe el silencio tras dejar Colo Colo",
-      "url": "https://www.tvn.cl/deportes/futbol-nacional/no-cumplieron-la-palabra-maximiliano-romero-rompe-el-silencio-",
-      "domain": "tvn.cl",
-      "seendate": "20261229T064500Z",
-      "language": "Spanish",
-      "sourcecountry": "Chile",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153606+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://pressorg24.com/news?id=857143",
-      "title": "Массовые протесты в Израиле не утихают Нетаньяху призвал сторонников продолжать борьбу против нового правительства",
-      "url": "https://pressorg24.com/news?id=857143",
-      "domain": "pressorg24.com",
-      "seendate": "20261229T064500Z",
-      "language": "Russian",
-      "sourcecountry": "Ukraine",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153607+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.cna.com.tw:443/news/aloc/202612290140.aspx",
-      "title": "高雄市立委補選 賴瑞隆 ： 尊重黨主席徵召 | 地方",
-      "url": "https://www.cna.com.tw:443/news/aloc/202612290140.aspx",
-      "domain": "cna.com.tw",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.setn.com/news/1963396",
+      "title": "底標價130元 ！「 這生醫公司 」 今起公開申購 上市時間曝光 | 財經 | 三立新聞網 SETN . COM",
+      "url": "https://www.setn.com/news/1963396",
+      "domain": "setn.com",
+      "seendate": "20261229T193000Z",
       "language": "Chinese",
       "sourcecountry": "Taiwan",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153609+00:00",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412879+00:00",
       "topics": [
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://biz.heraldcorp.com/article/10983174",
-      "title": "공공기관 매년 정원 3 % 이상 청년 뽑아야 … 의무고용제 2029년까지 연장",
-      "url": "https://biz.heraldcorp.com/article/10983174",
-      "domain": "biz.heraldcorp.com",
-      "seendate": "20261229T064500Z",
-      "language": "Korean",
-      "sourcecountry": "South Korea",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153612+00:00",
+      "id": "https://interior-news.com/2026/12/29/warmer-2050-climate-could-reshape-okanagan-wines-global-map-projects/",
+      "title": "Warmer 2050 climate could reshape Okanagan wines , global map projects | The Interior News",
+      "url": "https://interior-news.com/2026/12/29/warmer-2050-climate-could-reshape-okanagan-wines-global-map-projects/",
+      "domain": "interior-news.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412883+00:00",
       "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://cedarnews.net/polski/1363203/trump-ostro-uderza-macrona-wkrotce-byly-prezydent/",
-      "title": "Trump ostro uderza w Macrona . „ Wkrótce były prezydent Francji",
-      "url": "https://cedarnews.net/polski/1363203/trump-ostro-uderza-macrona-wkrotce-byly-prezydent/",
-      "domain": "cedarnews.net",
-      "seendate": "20261229T064500Z",
-      "language": "Polish",
-      "sourcecountry": "Lebanon",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153615+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://www.glasistre.hr/istra/2026/12/29/sesto-izdanje-izbora-donijelo-dvostruko-slavlje-istri-svetvincenat-ima-najljepsi-opcinski-advent-u-1094359",
-      "title": "Šesto izdanje izbora donijelo dvostruko slavlje Istri : Svetvinčenat ima najljepši općinski advent u Hrvatskoj !",
-      "url": "https://www.glasistre.hr/istra/2026/12/29/sesto-izdanje-izbora-donijelo-dvostruko-slavlje-istri-svetvincenat-ima-najljepsi-opcinski-advent-u-1094359",
-      "domain": "glasistre.hr",
-      "seendate": "20261229T064500Z",
-      "language": "Croatian",
-      "sourcecountry": "Croatia",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153616+00:00",
-      "topics": [
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://timesofindia.indiatimes.com/technology/tech-news/as-google-announces-gemini-will-refuse-cryptography-breaking-work-it-makes-a-promise-to-developers-researchers-and-why-they-can-thank-claude-troubles-for-this/articleshow/137127369.cms",
-      "title": "Google Gemini Encryption Safeguards : As Google announces Gemini will refuse cryptography - breaking work ; it makes a  promise  to developers , researchers ; and why they can thank  Claude trouble for this",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-google-announces-gemini-will-refuse-cryptography-breaking-work-it-makes-a-promise-to-developers-researchers-and-why-they-can-thank-claude-troubles-for-this/articleshow/137127369.cms",
-      "domain": "timesofindia.indiatimes.com",
-      "seendate": "20261229T064500Z",
+      "id": "http://www.jamaicantimes.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+      "title": "Inflation likely to ease gradually , return to RBI 4 % target may extend into FY29 : Experts",
+      "url": "http://www.jamaicantimes.com/news/279532032/inflation-likely-to-ease-gradually-return-to-rbi-4-target-may-extend-into-fy29-experts",
+      "domain": "jamaicantimes.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Jamaica",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412886+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.mudgeeguardian.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble/",
+      "title": "Ambitious , not delusional : Australia big AI gamble",
+      "url": "https://www.mudgeeguardian.com.au/story/9415108/ambitious-not-delusional-australia-big-ai-gamble/",
+      "domain": "mudgeeguardian.com.au",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Australia",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412890+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.singtaousa.com/2026/12/29/estate/news-boomer-wealth-senior-industry-real-estate/",
+      "title": "嬰兒潮財富催生 「 銀髮產業 」 房地產市值逾97萬億元",
+      "url": "https://www.singtaousa.com/2026/12/29/estate/news-boomer-wealth-senior-industry-real-estate/",
+      "domain": "singtaousa.com",
+      "seendate": "20261229T193000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412894+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.newstalkflorida.com/featured/preparing-for-the-new-year-2027/",
+      "title": "Stepping Into 2027 : How the World Is Preparing and What You Should Take With You",
+      "url": "https://www.newstalkflorida.com/featured/preparing-for-the-new-year-2027/",
+      "domain": "newstalkflorida.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412897+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.elpasoinc.com/news/state/lowest-paying-jobs-in-lubbock/article_558282f4-8f96-58b4-8157-52a763b2e267.html",
+      "title": "Lowest - paying jobs in Lubbock",
+      "url": "https://www.elpasoinc.com/news/state/lowest-paying-jobs-in-lubbock/article_558282f4-8f96-58b4-8157-52a763b2e267.html",
+      "domain": "elpasoinc.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412901+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.chathamdailynews.ca/press-releases/newsfile/coloured-ties-acquires-saskatchewan-hydrogen-and-helium-permits-and-announces-board-changes/",
+      "title": "Coloured Ties Acquires Saskatchewan Hydrogen and Helium Permits and Announces Board Changes",
+      "url": "https://www.chathamdailynews.ca/press-releases/newsfile/coloured-ties-acquires-saskatchewan-hydrogen-and-helium-permits-and-announces-board-changes/",
+      "domain": "chathamdailynews.ca",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412904+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.stgeorgeutah.com/news/southern-utah-face-mind-body-and-prolong-medical-center-help-patients-age-well-live-confidently/article_ab72f8a1-0914-4af0-bf4c-ae7a3669cd97.html",
+      "title": "Southern Utah Face , Mind & Body and Prolong Medical Center help patients age well , live confidently",
+      "url": "https://www.stgeorgeutah.com/news/southern-utah-face-mind-body-and-prolong-medical-center-help-patients-age-well-live-confidently/article_ab72f8a1-0914-4af0-bf4c-ae7a3669cd97.html",
+      "domain": "stgeorgeutah.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412908+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.jagranjosh.com/articles/top-engineering-colleges-in-maharashtra-2027-check-fees-admission-process-and-cutoff-details-1800021303-1",
+      "title": "Top Engineering Colleges in Maharashtra 2027 : Check Fees , Admission Process , and Cutoff Details",
+      "url": "https://www.jagranjosh.com/articles/top-engineering-colleges-in-maharashtra-2027-check-fees-admission-process-and-cutoff-details-1800021303-1",
+      "domain": "jagranjosh.com",
+      "seendate": "20261229T193000Z",
       "language": "English",
       "sourcecountry": "India",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153617+00:00",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412911+00:00",
       "topics": [
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://www.hameensanomat.fi/uutissuomalainen/10077205",
-      "title": "Yön uutiskooste | Gazassa Israelin iskuissa kuollut jo yli 75 000 ihmistä , YK : n Guterres : Yhdysvaltojen isku Kuubaan vastoin kansainvälistä oikeutta",
-      "url": "https://www.hameensanomat.fi/uutissuomalainen/10077205",
-      "domain": "hameensanomat.fi",
-      "seendate": "20261229T064500Z",
-      "language": "Finnish",
-      "sourcecountry": "Finland",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153619+00:00",
+      "id": "https://www.lacapital.com.ar/policiales/que-trama-se-investiga-detras-del-secuestro-del-celular-y-el-auto-del-hijo-gonzalo-belloso-n10300118.html",
+      "title": "Qué trama se investiga detrás del secuestro del celular y el auto del hijo de Gonzalo Belloso",
+      "url": "https://www.lacapital.com.ar/policiales/que-trama-se-investiga-detras-del-secuestro-del-celular-y-el-auto-del-hijo-gonzalo-belloso-n10300118.html",
+      "domain": "lacapital.com.ar",
+      "seendate": "20261229T193000Z",
+      "language": "Spanish",
+      "sourcecountry": "Argentina",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412915+00:00",
       "topics": [
-        "politics"
+        "science"
       ]
     },
     {
-      "id": "https://sh.sina.com.cn/news/k/2026-12-29/detail-inkfurpn1283496.shtml",
-      "title": "智联上海 · AI赋能通信新范式  年度论坛举办 _ 新浪上海 _ 新浪网",
-      "url": "https://sh.sina.com.cn/news/k/2026-12-29/detail-inkfurpn1283496.shtml",
-      "domain": "sh.sina.com.cn",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.singtaousa.com/2026/12/29/news/usa/noreaster-storm-california-atmospheric-river-weather-latest-updates/",
+      "title": "美東逾65萬戶停電 、 至少3人喪生 ！ 東北風暴狂掀116英里強風與27吋積雪",
+      "url": "https://www.singtaousa.com/2026/12/29/news/usa/noreaster-storm-california-atmospheric-river-weather-latest-updates/",
+      "domain": "singtaousa.com",
+      "seendate": "20261229T193000Z",
       "language": "Chinese",
       "sourcecountry": "China",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153622+00:00",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412918+00:00",
       "topics": [
-        "politics",
         "science"
       ]
     },
     {
-      "id": "https://www.nippon.com/en/articles/-/59649",
-      "title": "All Japanese Nationals in Cuba Confirmed Safe : PM Takaichi",
-      "url": "https://www.nippon.com/en/articles/-/59649",
-      "domain": "nippon.com",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.protothema.gr/economy/article/1934878/i-apisteuti-istoria-piso-apo-ta-qr-codes-pou-ehoun-bei-sti-zoi-mas/",
+      "title": "Η απίστευτη ιστορία πίσω από τα QR codes που έχουν μπεί στη ζωή μας",
+      "url": "https://www.protothema.gr/economy/article/1934878/i-apisteuti-istoria-piso-apo-ta-qr-codes-pou-ehoun-bei-sti-zoi-mas/",
+      "domain": "protothema.gr",
+      "seendate": "20261229T193000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412923+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://24tv.ua/ru/grafiki-otkljuchenij-jelektrojenergii-na-30-dekabrja-gde-budut-provoditsja-avarijnye-otkljuchenija_n3235512",
+      "title": "Графики отключений электроэнергии на 30 декабря – где будут проводиться аварийные отключения",
+      "url": "https://24tv.ua/ru/grafiki-otkljuchenij-jelektrojenergii-na-30-dekabrja-gde-budut-provoditsja-avarijnye-otkljuchenija_n3235512",
+      "domain": "24tv.ua",
+      "seendate": "20261229T193000Z",
+      "language": "Russian",
+      "sourcecountry": "Ukraine",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412929+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.pravda.ru/news/economics/2469150-urals-oil-price-drop/",
+      "title": "Индия получила возможность торговаться жёстче : российская нефть в декабре пошла под крутой откос",
+      "url": "https://www.pravda.ru/news/economics/2469150-urals-oil-price-drop/",
+      "domain": "pravda.ru",
+      "seendate": "20261229T193000Z",
+      "language": "Russian",
+      "sourcecountry": "Russia",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412933+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.aol.com/articles/3-zodiac-signs-stepping-2027-180002000.html",
+      "title": "3 Zodiac Signs Stepping Into 2027 Feeling Safe , Secure & At Ease",
+      "url": "https://www.aol.com/articles/3-zodiac-signs-stepping-2027-180002000.html",
+      "domain": "aol.com",
+      "seendate": "20261229T193000Z",
       "language": "English",
-      "sourcecountry": "Japan",
-      "topic": "politics",
-      "fetched_at": "2026-12-29T07:07:10.153623+00:00",
-      "topics": [
-        "politics"
-      ]
-    },
-    {
-      "id": "https://lyrb.com.cn/content/646056/63/16617367.html",
-      "title": "尘封近七十年 ， 观贵桥的秘密  浮出水面 _ 社会民生 _ 浏阳日报 - 浏阳网",
-      "url": "https://lyrb.com.cn/content/646056/63/16617367.html",
-      "domain": "lyrb.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
+      "sourcecountry": "United States",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173498+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412936+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://www.vozpopuli.com/economia/empresas/las-empresas-espanolas-quedan-atrapadas-en-el-colapso-cubano-con-465-millones-invertidos-y-deudas-de-330.html",
-      "title": "Las empresas españolas quedan atrapadas en el colapso cubano con 465 millones invertidos y deudas de 330",
-      "url": "https://www.vozpopuli.com/economia/empresas/las-empresas-espanolas-quedan-atrapadas-en-el-colapso-cubano-con-465-millones-invertidos-y-deudas-de-330.html",
-      "domain": "vozpopuli.com",
-      "seendate": "20261229T064500Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
+      "id": "https://wondradio.com/abc-politics/94e78fc103da37109ed731f849406e98",
+      "title": "ABC Politics - WOND",
+      "url": "https://wondradio.com/abc-politics/94e78fc103da37109ed731f849406e98",
+      "domain": "wondradio.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173521+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412939+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://www.frekvence1.cz/clanky/zivotni-styl/velky-horoskop-na-rok-2027.shtml",
-      "title": "Horoskop na rok 2027 : láska , peníze i zvraty v rodině podle znamení",
-      "url": "https://www.frekvence1.cz/clanky/zivotni-styl/velky-horoskop-na-rok-2027.shtml",
-      "domain": "frekvence1.cz",
-      "seendate": "20261229T064500Z",
-      "language": "Czech",
-      "sourcecountry": "Czech Republic",
+      "id": "https://www.akronnewsreporter.com/2026/12/29/congress-testimony-anthropic-google-meta-open-ai-sapcex/",
+      "title": "Top AI companie CEOs set to testify to Congress in February",
+      "url": "https://www.akronnewsreporter.com/2026/12/29/congress-testimony-anthropic-google-meta-open-ai-sapcex/",
+      "domain": "akronnewsreporter.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173525+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412943+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://www.elnortedecastilla.es/opinion/javier-calleshourcle-navidades-hemisferios-cuentos-landriscina-20261229072140-nt.html",
-      "title": "Javier Calles - Hourclé : De navidades , hemisferios y cuentos de Landriscina",
-      "url": "https://www.elnortedecastilla.es/opinion/javier-calleshourcle-navidades-hemisferios-cuentos-landriscina-20261229072140-nt.html",
-      "domain": "elnortedecastilla.es",
-      "seendate": "20261229T064500Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173530+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.leparisien.fr/economie/consommation/carburants-dans-les-hauts-de-seine-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-29-decembre-29-12-2026-2URLAFBIJFHRXIE3TVQVORBW7U.php",
-      "title": "Prix des carburants dans les Hauts - de - Seine : où trouver les stations les moins chères ce mardi 29 décembre ?",
-      "url": "https://www.leparisien.fr/economie/consommation/carburants-dans-les-hauts-de-seine-ou-faire-le-plein-dessence-ou-de-gazole-au-meilleur-prix-ce-mardi-29-decembre-29-12-2026-2URLAFBIJFHRXIE3TVQVORBW7U.php",
-      "domain": "leparisien.fr",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.clubic.com/actualite-646105-samsung-se-prepare-a-presenter-deux-robots-humanoides-au-ces-de-janvier-2027.html",
+      "title": "Samsung se prépare à présenter deux robots humanoïdes au CES de janvier 2027",
+      "url": "https://www.clubic.com/actualite-646105-samsung-se-prepare-a-presenter-deux-robots-humanoides-au-ces-de-janvier-2027.html",
+      "domain": "clubic.com",
+      "seendate": "20261229T193000Z",
       "language": "French",
       "sourcecountry": "France",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173532+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412946+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://www.blikk.hu/eletmod/lelek/tuz-kecske-eve-2027-siker/4e1erdw",
-      "title": "Vonzza be a sikert a 2027 - es Tűz kecske évében",
-      "url": "https://www.blikk.hu/eletmod/lelek/tuz-kecske-eve-2027-siker/4e1erdw",
-      "domain": "blikk.hu",
-      "seendate": "20261229T064500Z",
-      "language": "Hungarian",
-      "sourcecountry": "Hungary",
+      "id": "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097",
+      "title": "Ucrania : bombardeos rusos dejan cuatro muertos en Zaporiyia",
+      "url": "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097",
+      "domain": "dw.com",
+      "seendate": "20261229T193000Z",
+      "language": "Spanish",
+      "sourcecountry": "Germany",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173535+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412950+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://nb.zol.com.cn/1290/12904901.html",
-      "title": "笔记本加装固态硬盘推荐 ： 按场景适配高性能升级方案",
-      "url": "https://nb.zol.com.cn/1290/12904901.html",
-      "domain": "nb.zol.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173536+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://nedd.tiscali.cz/za-mikrofonem-je-to-nebezpecnejsi-nez-za-bicimi-zpevaci-metalovych-kapel-umiraji-o-ctvrtinu-casteji-836826",
-      "title": "Za mikrofonem je to nebezpečnější než za bicími . Zpěváci metalových kapel umírají o čtvrtinu častěji",
-      "url": "https://nedd.tiscali.cz/za-mikrofonem-je-to-nebezpecnejsi-nez-za-bicimi-zpevaci-metalovych-kapel-umiraji-o-ctvrtinu-casteji-836826",
-      "domain": "nedd.tiscali.cz",
-      "seendate": "20261229T064500Z",
-      "language": "Czech",
-      "sourcecountry": "Czech Republic",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173539+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "http://inews24.com/view/9993007",
-      "title": "삼성전자 , 첫 업무용 AI 에이전트 도입 ... DS부문도 확대 예정",
-      "url": "http://inews24.com/view/9993007",
-      "domain": "inews24.com",
-      "seendate": "20261229T064500Z",
-      "language": "Korean",
+      "id": "https://www.1055thedove.com/news/lowest-paying-jobs/OZMKE74MTQ5MZBKXWWSQ5EL74I/",
+      "title": "Lowest - paying jobs in Deltona",
+      "url": "https://www.1055thedove.com/news/lowest-paying-jobs/OZMKE74MTQ5MZBKXWWSQ5EL74I/",
+      "domain": "1055thedove.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
       "sourcecountry": "",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173541+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412953+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://www.haberler.com/guncel/tekirdag-da-kalp-ve-damar-hastaliklari-icin-20570674-haberi/",
-      "title": "Tekirdağ  da kalp ve damar hastalıkları için hekimlerden ortak konsey oluşturuldu",
-      "url": "https://www.haberler.com/guncel/tekirdag-da-kalp-ve-damar-hastaliklari-icin-20570674-haberi/",
-      "domain": "haberler.com",
-      "seendate": "20261229T064500Z",
-      "language": "Turkish",
+      "id": "https://www.dailynayadiganta.com/post/other/1083197",
+      "title": "বাংলাদেশের আকাশ প্রতিরক্ষা : Daily Naya Diganta ( দৈনিক নয়া দিগন্ত )",
+      "url": "https://www.dailynayadiganta.com/post/other/1083197",
+      "domain": "dailynayadiganta.com",
+      "seendate": "20261229T193000Z",
+      "language": "Bengali",
+      "sourcecountry": "Bangladesh",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412957+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://aa.com.tr/en/world/us-defends-strikes-on-cuba-at-un-security-council-cites-alleged-military-threat/4174980",
+      "title": "US defends strikes on Cuba at UN Security Council , cites alleged military threat",
+      "url": "https://aa.com.tr/en/world/us-defends-strikes-on-cuba-at-un-security-council-cites-alleged-military-threat/4174980",
+      "domain": "aa.com.tr",
+      "seendate": "20261229T193000Z",
+      "language": "English",
       "sourcecountry": "Turkey",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173550+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412961+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "http://arabic.news.cn/20261229/501fd4068e9d417aa52992739707d9da/c.html",
-      "title": "مقالة خاصة : الذكاء الاصطناعي يعزز انتشار مسلسلات الدراما القصيرة الصينية في الخارج وسط فرص واعدة في الشرق الأوسط",
-      "url": "http://arabic.news.cn/20261229/501fd4068e9d417aa52992739707d9da/c.html",
-      "domain": "arabic.news.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Arabic",
-      "sourcecountry": "China",
+      "id": "https://interior-news.com/2026/12/29/university-of-victoria-satellite-to-broadcast-indigenous-languages-from-space/",
+      "title": "University of Victoria satellite to broadcast Indigenous languages from space | The Interior News",
+      "url": "https://interior-news.com/2026/12/29/university-of-victoria-satellite-to-broadcast-indigenous-languages-from-space/",
+      "domain": "interior-news.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173551+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412964+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://www.ixbt.com/news/2026/12/29/huawei-zamaxnulas-na-vypusk-topovyx-cipov-na-staryx-duv-litografax.html",
-      "title": "Huawei замахнулась на выпуск топовых чипов на старых DUV - литографах",
-      "url": "https://www.ixbt.com/news/2026/12/29/huawei-zamaxnulas-na-vypusk-topovyx-cipov-na-staryx-duv-litografax.html",
-      "domain": "ixbt.com",
-      "seendate": "20261229T064500Z",
-      "language": "Russian",
-      "sourcecountry": "China",
+      "id": "https://www.mz.de/leben/technik/fuhrende-ki-chefs-zu-anhorung-im-us-kongress-4381292",
+      "title": "Künstliche Intelligenz : Führende KI - Chefs zu Anhörung im US - Kongress",
+      "url": "https://www.mz.de/leben/technik/fuhrende-ki-chefs-zu-anhorung-im-us-kongress-4381292",
+      "domain": "mz.de",
+      "seendate": "20261229T193000Z",
+      "language": "German",
+      "sourcecountry": "",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173554+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412968+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://k.sina.com.cn/article_1795391381_6b037f95027023x51.html",
-      "title": "比亚迪海洋网重磅焕新 ， 天神之眼C升级城市领航 （ 视觉版 ）！",
-      "url": "https://k.sina.com.cn/article_1795391381_6b037f95027023x51.html",
-      "domain": "k.sina.com.cn",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.leparisien.fr/www.leparisien.fr/style/maison/decoration/avec-le-style-neo-deco-lart-deco-soffre-une-nouvelle-jeunesse-SFZEICXSS5HAZFAGHVZYXNQKY4.php",
+      "title": "Avec le style Néo - déco , lArt déco soffre une nouvelle jeunesse",
+      "url": "https://www.leparisien.fr/www.leparisien.fr/style/maison/decoration/avec-le-style-neo-deco-lart-deco-soffre-une-nouvelle-jeunesse-SFZEICXSS5HAZFAGHVZYXNQKY4.php",
+      "domain": "leparisien.fr",
+      "seendate": "20261229T193000Z",
+      "language": "French",
+      "sourcecountry": "France",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412971+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://baijiahao.baidu.com/s?id=1885851032928831468",
+      "title": "筑牢稳健强韧的全球增长基础",
+      "url": "https://baijiahao.baidu.com/s?id=1885851032928831468",
+      "domain": "baijiahao.baidu.com",
+      "seendate": "20261229T193000Z",
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173563+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412975+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://daidoanket.vn/phu-nu-chung-tay-xay-dung-gia-dinh-5-khong-3-sach-3-an.html",
-      "title": "Phụ nữ chung tay xây dựng gia đình  5 không , 3 sạch , 3 an",
-      "url": "https://daidoanket.vn/phu-nu-chung-tay-xay-dung-gia-dinh-5-khong-3-sach-3-an.html",
-      "domain": "daidoanket.vn",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
+      "id": "https://www.eaglesanantonio.com/news/lowest-paying-jobs/JCKMBOV4WA745AGFUTZMI76FMA/",
+      "title": "Lowest - paying jobs in Victoria",
+      "url": "https://www.eaglesanantonio.com/news/lowest-paying-jobs/JCKMBOV4WA745AGFUTZMI76FMA/",
+      "domain": "eaglesanantonio.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173567+00:00",
+      "fetched_at": "2026-12-29T19:58:30.412978+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://news.mail.ru/society/73651172/",
-      "title": "Когда россиян ждет следующая сокращенная рабочая неделя",
-      "url": "https://news.mail.ru/society/73651172/",
+      "id": "https://www.floridaweekly.com/naples/opinion/how-to-make-new-years-resolutions-that-actually-stick/article_21d166f0-3ca2-4f68-82cf-e04162863054.html",
+      "title": "New Year resolutions : Small steps , better results",
+      "url": "https://www.floridaweekly.com/naples/opinion/how-to-make-new-years-resolutions-that-actually-stick/article_21d166f0-3ca2-4f68-82cf-e04162863054.html",
+      "domain": "floridaweekly.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412982+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.times-standard.com/2026/12/28/plan-your-january-detox-weighing-the-benefits-of-whole-30-vs-keto-vs-paleo/",
+      "title": "Plan your January detox : Weighing the benefits of Whole 30 vs . Keto vs . Paleo",
+      "url": "https://www.times-standard.com/2026/12/28/plan-your-january-detox-weighing-the-benefits-of-whole-30-vs-keto-vs-paleo/",
+      "domain": "times-standard.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412987+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.midwestradio.ie/news/search-for-young-woman-missing-from-newport-called-off/",
+      "title": "Search for young woman missing from Newport called off",
+      "url": "https://www.midwestradio.ie/news/search-for-young-woman-missing-from-newport-called-off/",
+      "domain": "midwestradio.ie",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Ireland",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.412999+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://bbs.wenxuecity.com/culture/687591.html",
+      "title": "一场正在发生的  文科生围猎工科生  - 未完的歌发表于 文化走廊 - 论坛",
+      "url": "https://bbs.wenxuecity.com/culture/687591.html",
+      "domain": "bbs.wenxuecity.com",
+      "seendate": "20261229T193000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413003+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.rundschau-online.de:443/region/leverkusen-drittes-und-viertes-todesopfer-geborgen-1449314",
+      "title": "Leverkusen : Drittes und viertes Todesopfer geborgen",
+      "url": "https://www.rundschau-online.de:443/region/leverkusen-drittes-und-viertes-todesopfer-geborgen-1449314",
+      "domain": "rundschau-online.de",
+      "seendate": "20261229T193000Z",
+      "language": "German",
+      "sourcecountry": "Germany",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413007+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.aol.com/articles/beginners-guide-wine-finger-lakes-182500000.html",
+      "title": "The Beginner Guide To Wine In The Finger Lakes",
+      "url": "https://www.aol.com/articles/beginners-guide-wine-finger-lakes-182500000.html",
+      "domain": "aol.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413010+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.telemetro.com/nacionales/panama-investiga-la-presunta-salida-ilicita-dos-gemelas-republica-dominicana-n6102614",
+      "title": "Panamá investiga la presunta salida ilícita de dos gemelas hacia República Dominicana",
+      "url": "https://www.telemetro.com/nacionales/panama-investiga-la-presunta-salida-ilicita-dos-gemelas-republica-dominicana-n6102614",
+      "domain": "telemetro.com",
+      "seendate": "20261229T193000Z",
+      "language": "Spanish",
+      "sourcecountry": "Panama",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413013+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://fraza.ua/farmrynok-ukrayiny-vlasnyky-oboroty-ta-perspektyvy-na-2027-rik/",
+      "title": "Фармацевтичний ринок України : виробники , аптеки та прогноз на 2027 рік",
+      "url": "https://fraza.ua/farmrynok-ukrayiny-vlasnyky-oboroty-ta-perspektyvy-na-2027-rik/",
+      "domain": "fraza.ua",
+      "seendate": "20261229T193000Z",
+      "language": "Ukrainian",
+      "sourcecountry": "Ukraine",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413017+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.americamagazine.org/news-analysis/2026/12/29/8-catholic-moments-of-2026/",
+      "title": "8 big Catholic moments that made us proud to be Catholic in 2026",
+      "url": "https://www.americamagazine.org/news-analysis/2026/12/29/8-catholic-moments-of-2026/",
+      "domain": "americamagazine.org",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413020+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "http://www.kenyastar.com/news/279531976/us-military-discloses-details-of-32-minute-strike-on-cuba",
+      "title": "U . S . military discloses details of 32 - minute strike on Cuba",
+      "url": "http://www.kenyastar.com/news/279531976/us-military-discloses-details-of-32-minute-strike-on-cuba",
+      "domain": "kenyastar.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Kenya",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413024+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.okaz.com.sa/politics/na/2283353",
+      "title": "انقسام دولي في مجلس الأمن بشأن الضربات الأمريكية على كوبا",
+      "url": "https://www.okaz.com.sa/politics/na/2283353",
+      "domain": "okaz.com.sa",
+      "seendate": "20261229T193000Z",
+      "language": "Arabic",
+      "sourcecountry": "Saudi Arabia",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413027+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/29/it-rolls-into-a-ball-and-the-world-rolls-it-away-the-pangolin-3/",
+      "title": "It Rolls Into A Ball And The World Rolls It Away : The Pangolin – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/29/it-rolls-into-a-ball-and-the-world-rolls-it-away-the-pangolin-3/",
+      "domain": "ghanamma.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Ghana",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413031+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.voetbalnieuws.be/offside/943523/herman-brusselmans-heeft-na-doodsbedreigingen-een-grote-angst",
+      "title": "Herman Brusselmans heeft na doodsbedreigingen n grote angst",
+      "url": "https://www.voetbalnieuws.be/offside/943523/herman-brusselmans-heeft-na-doodsbedreigingen-een-grote-angst",
+      "domain": "voetbalnieuws.be",
+      "seendate": "20261229T193000Z",
+      "language": "Dutch",
+      "sourcecountry": "Belgium",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413034+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.vava8.com/index.php?app=index&act=view&id=216711",
+      "title": "谭秦东死了 鸿茅药酒这事儿没完",
+      "url": "https://www.vava8.com/index.php?app=index&act=view&id=216711",
+      "domain": "vava8.com",
+      "seendate": "20261229T193000Z",
+      "language": "Chinese",
+      "sourcecountry": "",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413038+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://news.mail.ru/politics/73660780/",
+      "title": "Аргентина повысила цену « золотого паспорта » до 500 тысяч долларов",
+      "url": "https://news.mail.ru/politics/73660780/",
       "domain": "news.mail.ru",
-      "seendate": "20261229T064500Z",
+      "seendate": "20261229T193000Z",
       "language": "Russian",
       "sourcecountry": "Russia",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173570+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413042+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://securities.jrj.com.cn/2026/12/29140259694065.shtml",
-      "title": "华林证券再调组织架构 ： 新设AI综合运营中心 ， 系董东履职后最新动作",
-      "url": "https://securities.jrj.com.cn/2026/12/29140259694065.shtml",
-      "domain": "securities.jrj.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173572+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.tio.ch/ticino/attualita/1969388/dietro-le-quinte-del-bar-luganese-tra-i-migliori-della-svizzera",
-      "title": "Dietro le quinte del bar luganese tra i migliori della Svizzera",
-      "url": "https://www.tio.ch/ticino/attualita/1969388/dietro-le-quinte-del-bar-luganese-tra-i-migliori-della-svizzera",
-      "domain": "tio.ch",
-      "seendate": "20261229T064500Z",
-      "language": "Italian",
-      "sourcecountry": "Switzerland",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173574+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.iranoilgas.com/news/details.aspx?id=29328&title=Iran%E2%80%99s+5th+Energy+Efficiency+Conference+opens+today+in+Tehran",
-      "title": "Iran 5th Energy Efficiency Conference opens today in Tehran",
-      "url": "https://www.iranoilgas.com/news/details.aspx?id=29328&title=Iran%E2%80%99s+5th+Energy+Efficiency+Conference+opens+today+in+Tehran",
-      "domain": "iranoilgas.com",
-      "seendate": "20261229T064500Z",
+      "id": "http://www.heraldglobe.com/news/279532119/how-a-viral-joke-about-executions-struck-a-nerve-in-russia",
+      "title": "How A Viral Joke About Executions Struck A Nerve In Russia",
+      "url": "http://www.heraldglobe.com/news/279532119/how-a-viral-joke-about-executions-struck-a-nerve-in-russia",
+      "domain": "heraldglobe.com",
+      "seendate": "20261229T193000Z",
       "language": "English",
-      "sourcecountry": "Iran",
+      "sourcecountry": "United States",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173576+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413046+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://www.24sata.hr/show/evo-sto-ce-ovog-utorka-biti-u-vasim-omiljenim-sapunicama-1178680",
-      "title": "Evo što će ovog utorka biti u vašim omiljenim sapunicama",
-      "url": "https://www.24sata.hr/show/evo-sto-ce-ovog-utorka-biti-u-vasim-omiljenim-sapunicama-1178680",
-      "domain": "24sata.hr",
-      "seendate": "20261229T064500Z",
-      "language": "Croatian",
-      "sourcecountry": "Croatia",
+      "id": "https://www.az-online.de/politik/merz-kanzlerschaft-fast-jeder-zweite-erwartet-aus-bis-ende-2027-zr-94658520.html",
+      "title": "Merz - Kanzlerschaft : Fast jeder Zweite erwartet Aus bis Ende 2027",
+      "url": "https://www.az-online.de/politik/merz-kanzlerschaft-fast-jeder-zweite-erwartet-aus-bis-ende-2027-zr-94658520.html",
+      "domain": "az-online.de",
+      "seendate": "20261229T193000Z",
+      "language": "German",
+      "sourcecountry": "Germany",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173581+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413049+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://baomoi.com/thi-truong-toan-cau-nam-2026-mot-nam-day-bien-dong-va-bat-ngo-c56874565.epi",
-      "title": "Thị trường toàn cầu năm 2026 : Một năm đầy biến động và bất ngờ",
-      "url": "https://baomoi.com/thi-truong-toan-cau-nam-2026-mot-nam-day-bien-dong-va-bat-ngo-c56874565.epi",
-      "domain": "baomoi.com",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
+      "id": "https://www.okaz.com.sa/variety/na/2283372",
+      "title": "286 حمضاً أمينياً في تصميم لقاح مرشح لمكافحة الملاريا",
+      "url": "https://www.okaz.com.sa/variety/na/2283372",
+      "domain": "okaz.com.sa",
+      "seendate": "20261229T193000Z",
+      "language": "Arabic",
+      "sourcecountry": "Saudi Arabia",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173695+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413053+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://blog.udn.com/Turrando/193311772",
-      "title": "2026 菲律賓潛水 ( 三 ) - 城堡裡的老魔王",
-      "url": "https://blog.udn.com/Turrando/193311772",
-      "domain": "blog.udn.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
+      "id": "https://www.20minutes.fr/monde/4272646-20261229-allemagne-suspect-identifie-apres-explosion-entraine-effondrement-dramatique-immeuble",
+      "title": "Allemagne  : Un suspect identifié après lexplosion ayant entraîné leffondrement dramatique dun immeuble",
+      "url": "https://www.20minutes.fr/monde/4272646-20261229-allemagne-suspect-identifie-apres-explosion-entraine-effondrement-dramatique-immeuble",
+      "domain": "20minutes.fr",
+      "seendate": "20261229T193000Z",
+      "language": "French",
+      "sourcecountry": "France",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173699+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413056+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://lyrb.com.cn/content/646056/63/16617537.html",
-      "title": "浏阳全力推进烟田冬翻备耕工作 _ 浏阳要闻 _ 浏阳日报 - 浏阳网",
-      "url": "https://lyrb.com.cn/content/646056/63/16617537.html",
-      "domain": "lyrb.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173701+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://lyrb.com.cn/content/646056/63/16617547.html",
-      "title": "省人民医院与浏阳经开区生物医药 （ 医疗器械 ） 院企对接活动举行 _ 浏阳要闻 _ 浏阳日报 - 浏阳网",
-      "url": "https://lyrb.com.cn/content/646056/63/16617547.html",
-      "domain": "lyrb.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173703+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://n.yam.com/Article/20261229808794",
-      "title": "《 WE ARE 》 第二波卡司曝光 ！ 徐若瑄攜TRASH掀回憶殺 滅火器 、 玖壹壹組限定團",
-      "url": "https://n.yam.com/Article/20261229808794",
-      "domain": "n.yam.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173709+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://jd.zol.com.cn/1290/12904923.html",
-      "title": "海尔FA小厨宝FCW到手仅296元",
-      "url": "https://jd.zol.com.cn/1290/12904923.html",
-      "domain": "jd.zol.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173711+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.elnortedecastilla.es/vivir/tendencias/verdad-dice-resumen-musical-spotify-20261229001859-ntrc.html",
-      "title": "Lo que de  verdad  dice de ti el resumen musical de Spotify",
-      "url": "https://www.elnortedecastilla.es/vivir/tendencias/verdad-dice-resumen-musical-spotify-20261229001859-ntrc.html",
-      "domain": "elnortedecastilla.es",
-      "seendate": "20261229T064500Z",
-      "language": "Spanish",
-      "sourcecountry": "Spain",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173712+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.haberler.com/guncel/bursa-buyuksehir-belediyesi-75-elektrikli-otobus-20570651-haberi/",
-      "title": "Bursa Büyükşehir Belediyesi , 75 elektrikli otobüs alımı için HABAŞ ile anlaşma imzaladı",
-      "url": "https://www.haberler.com/guncel/bursa-buyuksehir-belediyesi-75-elektrikli-otobus-20570651-haberi/",
-      "domain": "haberler.com",
-      "seendate": "20261229T064500Z",
-      "language": "Turkish",
+      "id": "https://aa.com.tr/en/world/us-vice-president-to-meet-israeli-security-adviser-for-talks-on-renewed-war-against-iran-report/4175033",
+      "title": "US vice president to meet Israeli security adviser for talks on renewed war against Iran : Report",
+      "url": "https://aa.com.tr/en/world/us-vice-president-to-meet-israeli-security-adviser-for-talks-on-renewed-war-against-iran-report/4175033",
+      "domain": "aa.com.tr",
+      "seendate": "20261229T193000Z",
+      "language": "English",
       "sourcecountry": "Turkey",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173714+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413060+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://lyrb.com.cn/content/646056/63/16617529.html",
-      "title": "浏阳统筹盘活存量做优增量 ， 让  冷资源  持续变成  热经济 _ 浏阳要闻 _ 浏阳日报 - 浏阳网",
-      "url": "https://lyrb.com.cn/content/646056/63/16617529.html",
-      "domain": "lyrb.com.cn",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.ryt9.com/s/prg/12865740",
+      "title": "ดีลแรงส่งท้ายปี ! ช้อป HUAWEI Pura X Max สมาร์ทโฟนจอพับระดับแฟลกชิป บน",
+      "url": "https://www.ryt9.com/s/prg/12865740",
+      "domain": "ryt9.com",
+      "seendate": "20261229T193000Z",
+      "language": "Thai",
+      "sourcecountry": "Thailand",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413063+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.163.com/dy/article/LFC7LCGK0549BAP0.html",
+      "title": "拉齐奥名宿焦尔达诺 ： 希望球队保持热情 ， 需防佛罗伦萨两将",
+      "url": "https://www.163.com/dy/article/LFC7LCGK0549BAP0.html",
+      "domain": "163.com",
+      "seendate": "20261229T193000Z",
       "language": "Chinese",
       "sourcecountry": "China",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173715+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413067+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "http://news.bandao.cn/a/1798508957307990940.html",
-      "title": "非法占用 374 平方米土地建设停车坪 永州市中心医院被罚 11 . 22 万元 - 半岛网",
-      "url": "http://news.bandao.cn/a/1798508957307990940.html",
-      "domain": "news.bandao.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173719+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://nedd.tiscali.cz/pohrebni-scena-v-trojrozmerne-podobe-hrobka-teti-nefera-ukazuje-s-cim-egyptane-odchazeli-na-vecnost-836823",
-      "title": "Pohřební scéna v trojrozměrné podobě : hrobka Teti - Nefera ukazuje , s čím Egypťané odcházeli na věčnost",
-      "url": "https://nedd.tiscali.cz/pohrebni-scena-v-trojrozmerne-podobe-hrobka-teti-nefera-ukazuje-s-cim-egyptane-odchazeli-na-vecnost-836823",
-      "domain": "nedd.tiscali.cz",
-      "seendate": "20261229T064500Z",
-      "language": "Czech",
-      "sourcecountry": "Czech Republic",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173720+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://n.yam.com/Article/20261229122580",
-      "title": "崑山科大第5屆群馥盃攜手HOLA 跨界紡織印花與家居美學激發創意",
-      "url": "https://n.yam.com/Article/20261229122580",
-      "domain": "n.yam.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173722+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.sigmalive.com/news/international/1343613/kouva-h-ksekhasmeni-episkepsi-toy-arkhighou-tis-cia-prin-apo-to-plighma-vid",
-      "title": "Κούβα : Η « ξεχασμένη » υποδοχή του αρχηγού της CIA πριν από το πλήγμα ( VID )",
-      "url": "https://www.sigmalive.com/news/international/1343613/kouva-h-ksekhasmeni-episkepsi-toy-arkhighou-tis-cia-prin-apo-to-plighma-vid",
-      "domain": "sigmalive.com",
-      "seendate": "20261229T064500Z",
-      "language": "Greek",
-      "sourcecountry": "Cyprus",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173723+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://sx.sina.com.cn/news/b/2026-12-29/detail-inkfumfk9811728.shtml",
-      "title": "西延高铁开通运营一年累计发送旅客407万人次",
-      "url": "https://sx.sina.com.cn/news/b/2026-12-29/detail-inkfumfk9811728.shtml",
-      "domain": "sx.sina.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173724+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://ol.3dmgame.com/gl/363801.html",
-      "title": "魔兽世界无限海加尔山检查通讯线路任务攻略 _ 魔兽世界无限海加尔山检查通讯线路任务怎么做 _ 3DM网游",
-      "url": "https://ol.3dmgame.com/gl/363801.html",
-      "domain": "ol.3dmgame.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173727+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "http://finance.qingdaonews.com/content/2026-12/29/content_23774535.htm",
-      "title": "青岛迈金科技拟募资7 . 49亿元闯关创业板 ， 二轮问询回复近期更新 ！",
-      "url": "http://finance.qingdaonews.com/content/2026-12/29/content_23774535.htm",
-      "domain": "finance.qingdaonews.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173729+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://shouyou.3dmgame.com/android/583281.html",
-      "title": "手机全免铃声多app下载 - 手机全免铃声多2027官方正版免费安装v1 . 1 . 5 _ 3DM手游",
-      "url": "https://shouyou.3dmgame.com/android/583281.html",
-      "domain": "shouyou.3dmgame.com",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173732+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://nb.zol.com.cn/1290/12904940.html",
-      "title": "华硕灵耀14笔记本 特惠到手仅8499元",
-      "url": "https://nb.zol.com.cn/1290/12904940.html",
-      "domain": "nb.zol.com.cn",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "China",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173734+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.indiancooperative.com/co-op-news-snippets/iffco-tokio-goes-live-on-bima-sugam/",
-      "title": "IFFCO - TOKIO goes Live on Bima Sugam",
-      "url": "https://www.indiancooperative.com/co-op-news-snippets/iffco-tokio-goes-live-on-bima-sugam/",
-      "domain": "indiancooperative.com",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.smh.com.au/business/the-economy/even-ai-thinks-i-shouldn-t-write-this-column-i-still-can-t-stop-using-it-20261230-p61oxy.html",
+      "title": "Even AI thinks I shouldnt write this column . I still cant stop using it",
+      "url": "https://www.smh.com.au/business/the-economy/even-ai-thinks-i-shouldn-t-write-this-column-i-still-can-t-stop-using-it-20261230-p61oxy.html",
+      "domain": "smh.com.au",
+      "seendate": "20261229T193000Z",
       "language": "English",
-      "sourcecountry": "India",
+      "sourcecountry": "Australia",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173736+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413074+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://kenh14.vn/nha-sang-lap-cong-ty-ai-dau-tu-thua-lo-hon-330-ty-roi-tu-tang-11-khach-san-tu-vong-thuong-tam-215261229130127772.chn",
-      "title": "Nhà sáng lập công ty AI đầu tư thua lỗ hơn 330 tỷ , rơi từ tầng 11",
-      "url": "https://kenh14.vn/nha-sang-lap-cong-ty-ai-dau-tu-thua-lo-hon-330-ty-roi-tu-tang-11-khach-san-tu-vong-thuong-tam-215261229130127772.chn",
-      "domain": "kenh14.vn",
-      "seendate": "20261229T064500Z",
-      "language": "Vietnamese",
-      "sourcecountry": "Vietnam",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173737+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://www.theguardian.com/world/2026/dec/29/violence-against-women-south-africa-johannesburg",
-      "title": "Violence against women is rife in South Africa . Mam Sophie volunteers try to be first on the scene | South Africa",
-      "url": "https://www.theguardian.com/world/2026/dec/29/violence-against-women-south-africa-johannesburg",
-      "domain": "theguardian.com",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.rigzone.com/news/iberdrola_secures_eib_electrification_financing-29-dec-2026-185422-article/",
+      "title": "Iberdrola Secures EIB Electrification Financing",
+      "url": "https://www.rigzone.com/news/iberdrola_secures_eib_electrification_financing-29-dec-2026-185422-article/",
+      "domain": "rigzone.com",
+      "seendate": "20261229T193000Z",
       "language": "English",
-      "sourcecountry": "United Kingdom",
+      "sourcecountry": "United States",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173738+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413077+00:00",
       "topics": [
         "science"
       ]
     },
     {
-      "id": "https://www.cna.com.tw:443/news/aopl/202612290108.aspx",
-      "title": "新加坡資安事件波及銀行 專家提醒跨國連動風險籲加碼防護 | 國際",
-      "url": "https://www.cna.com.tw:443/news/aopl/202612290108.aspx",
-      "domain": "cna.com.tw",
-      "seendate": "20261229T064500Z",
-      "language": "Chinese",
-      "sourcecountry": "Taiwan",
-      "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173739+00:00",
-      "topics": [
-        "science"
-      ]
-    },
-    {
-      "id": "https://timesofmalta.com/article/trump-claims-oil-exports-justification-attack-cuba.1139174",
-      "title": "Trump claims oil exports as justification to attack Cuba",
-      "url": "https://timesofmalta.com/article/trump-claims-oil-exports-justification-attack-cuba.1139174",
-      "domain": "timesofmalta.com",
-      "seendate": "20261229T064500Z",
+      "id": "https://www.cbc.ca/news/canada/hamilton/hunger-food-banks-cbc-make-the-season-kind-9.7475779",
+      "title": "$12K raised so far for local food banks in CBC Hamilton / Niagara Make the Season Kind campaign",
+      "url": "https://www.cbc.ca/news/canada/hamilton/hunger-food-banks-cbc-make-the-season-kind-9.7475779",
+      "domain": "cbc.ca",
+      "seendate": "20261229T193000Z",
       "language": "English",
-      "sourcecountry": "Malta",
+      "sourcecountry": "Canada",
       "topic": "science",
-      "fetched_at": "2026-12-29T07:07:31.173741+00:00",
+      "fetched_at": "2026-12-29T19:58:30.413081+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/29/fifty-yams-walked-into-the-future-not-all-of-them-came-back-the-norths-lost-varieties-6/",
+      "title": "Fifty Yams Walked Into The Future Not All Of Them Came Back : The North Lost Varieties – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/29/fifty-yams-walked-into-the-future-not-all-of-them-came-back-the-norths-lost-varieties-6/",
+      "domain": "ghanamma.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Ghana",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413085+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.ilrestodelcarlino.it/bologna/cronaca/omicidio-ragazza-bjf4tr22",
+      "title": "Omicidio a Bologna , Lethicia uccisa a 22 anni : il corpo carbonizzato trovato in camera da letto . Sentiti i primi testimoni",
+      "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/omicidio-ragazza-bjf4tr22",
+      "domain": "ilrestodelcarlino.it",
+      "seendate": "20261229T193000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413088+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.aol.com/articles/5-birth-months-were-born-163001000.html",
+      "title": "5 Birth Months Who Were Born With A Soft Spot For Stray Animals , Shy Kids & Underdogs",
+      "url": "https://www.aol.com/articles/5-birth-months-were-born-163001000.html",
+      "domain": "aol.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413092+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.correio24horas.com.br/economia/empregos/dos-gramados-aos-negocios-1226",
+      "title": "Dos gramados aos negócios",
+      "url": "https://www.correio24horas.com.br/economia/empregos/dos-gramados-aos-negocios-1226",
+      "domain": "correio24horas.com.br",
+      "seendate": "20261229T193000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413095+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.aol.com/articles/6-supplements-help-build-muscle-134500000.html",
+      "title": "6 Supplements That Help Build Muscle Besides Creatine , According to a Pharmacist",
+      "url": "https://www.aol.com/articles/6-supplements-help-build-muscle-134500000.html",
+      "domain": "aol.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413099+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.entornointeligente.com/colombia-captura-14-miembros-del-tren-de-aragua-por-extorsion/",
+      "title": "Colombia captura 14 miembros del Tren de Aragua por extorsión – EntornoInteligente . com",
+      "url": "https://www.entornointeligente.com/colombia-captura-14-miembros-del-tren-de-aragua-por-extorsion/",
+      "domain": "entornointeligente.com",
+      "seendate": "20261229T193000Z",
+      "language": "Spanish",
+      "sourcecountry": "Venezuela",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413102+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.smh.com.au/environment/weather/southerly-buster-set-to-snuff-out-sydney-s-heatwave-20261230-p61p66.html",
+      "title": "Sydney weather : Southerly buster to bring relief after 40 - degree heatwave",
+      "url": "https://www.smh.com.au/environment/weather/southerly-buster-set-to-snuff-out-sydney-s-heatwave-20261230-p61p66.html",
+      "domain": "smh.com.au",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Australia",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413106+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.jpost.com/middle-east/article-919713",
+      "title": "IRGC steps up efforts to support Iraqi terror proxy Kataib Hezbollah",
+      "url": "https://www.jpost.com/middle-east/article-919713",
+      "domain": "jpost.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "Israel",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413109+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.aol.com/articles/us-house-panel-sets-february-161347000.html",
+      "title": "Musk , Altman among AI bosses to face Congress under heightened Democratic scrutiny",
+      "url": "https://www.aol.com/articles/us-house-panel-sets-february-161347000.html",
+      "domain": "aol.com",
+      "seendate": "20261229T193000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413114+00:00",
+      "topics": [
+        "science"
+      ]
+    },
+    {
+      "id": "https://www.vosgesmatin.fr/faits-divers-justice/2026/12/29/mort-de-joy-valentin-le-jour-d-apres-a-bauzemont-apres-la-decouverte-du-corps-de-l-adolescente",
+      "title": "Meurthe - et - Moselle . Mort de Joy Valentin : le jour daprès à Bauzemont , après la découverte du corps de ladolescente",
+      "url": "https://www.vosgesmatin.fr/faits-divers-justice/2026/12/29/mort-de-joy-valentin-le-jour-d-apres-a-bauzemont-apres-la-decouverte-du-corps-de-l-adolescente",
+      "domain": "vosgesmatin.fr",
+      "seendate": "20261229T193000Z",
+      "language": "French",
+      "sourcecountry": "France",
+      "topic": "science",
+      "fetched_at": "2026-12-29T19:58:30.413118+00:00",
       "topics": [
         "science"
       ]
