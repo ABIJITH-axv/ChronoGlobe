@@ -1,9 +1,1060 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T06:25:47.936104+00:00",
+  "generated_at": "2026-12-30T19:32:44.679305+00:00",
   "provider": "GDELT DOC API",
   "window": "rolling 7 days",
   "notice": "Discovery feed only; not exhaustive or independently fact-checked.",
-  "article_count": 0,
-  "articles": []
+  "article_count": 75,
+  "articles": [
+    {
+      "id": "http://www.afghanistannews.net/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI - led threats : Report",
+      "url": "http://www.afghanistannews.net/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "domain": "afghanistannews.net",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Afghanistan",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345688+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.efsyn.gr/politiki/1540934/marinakis-kata-tsipra-androylaki-xeperna-kathe-orio-ypokrisias-na-mas-egkaloyn-epeidi-efarmozoyme-ton-nomo/",
+      "title": "Μαρινάκης κατά Τσίπρα , Ανδρουλάκη : « Ξεπερνά κάθε όριο υποκρισίας να μας εγκαλούν επειδή εφαρμόζουμε τον νόμο",
+      "url": "https://www.efsyn.gr/politiki/1540934/marinakis-kata-tsipra-androylaki-xeperna-kathe-orio-ypokrisias-na-mas-egkaloyn-epeidi-efarmozoyme-ton-nomo/",
+      "domain": "efsyn.gr",
+      "seendate": "20261230T190000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345722+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://eju.tv/2026/12/moderna-evita-un-pago-adicional-de-usd-1-300-millones-al-ganar-su-apelacion-por-patentes-de-vacunas-covid/",
+      "title": "Moderna evita un pago adicional de USD 1 . 300 millones al ganar su apelación por patentes de vacunas COVID",
+      "url": "https://eju.tv/2026/12/moderna-evita-un-pago-adicional-de-usd-1-300-millones-al-ganar-su-apelacion-por-patentes-de-vacunas-covid/",
+      "domain": "eju.tv",
+      "seendate": "20261230T190000Z",
+      "language": "Spanish",
+      "sourcecountry": "Bolivia",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345725+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.yangtse.com/news/yw/202612/t20261230_427843.html",
+      "title": "视频丨应对气候变化 中国以务实行动引领全球绿色转型发展",
+      "url": "https://www.yangtse.com/news/yw/202612/t20261230_427843.html",
+      "domain": "yangtse.com",
+      "seendate": "20261230T190000Z",
+      "language": "Chinese",
+      "sourcecountry": "China",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345727+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.lsm.lv/raksts/zinas/arzemes/30.12.2026-ukraina-un-krievija-atbrivo-pirmos-700-cilvekus-si-gada-pedeja-gusteknu-apmaina.a678129/",
+      "title": "Ukraina un Krievija atbrīvo pirmos 700 cilvēkus šī gada pēdējā gūstekņu apmaiņā",
+      "url": "https://www.lsm.lv/raksts/zinas/arzemes/30.12.2026-ukraina-un-krievija-atbrivo-pirmos-700-cilvekus-si-gada-pedeja-gusteknu-apmaina.a678129/",
+      "domain": "lsm.lv",
+      "seendate": "20261230T190000Z",
+      "language": "Latvian",
+      "sourcecountry": "Latvia",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345729+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://lopezdoriga.com/internacional/muro-de-trump-encuentra-freno-judicial-en-territorio-de-la-nacion-tohono-oodham/",
+      "title": "Muro de Trump encuentra freno judicial en territorio de la Nación Tohono Oodham",
+      "url": "https://lopezdoriga.com/internacional/muro-de-trump-encuentra-freno-judicial-en-territorio-de-la-nacion-tohono-oodham/",
+      "domain": "lopezdoriga.com",
+      "seendate": "20261230T190000Z",
+      "language": "Spanish",
+      "sourcecountry": "Mexico",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345731+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.inewsgr.com/500/marinakis-kata-androulaki-kai-tsipra-xeperna-kathe-orio-ypokrisias-na-mas-egkaloun-epeidi-efarmozoume-ton-nomo.htm",
+      "title": "Μαρινάκης κατά Ανδρουλάκη και Τσίπρα : Ξεπερνά κάθε όριο υποκρισίας να μας εγκαλούν επειδή εφαρμόζουμε τον νόμο",
+      "url": "https://www.inewsgr.com/500/marinakis-kata-androulaki-kai-tsipra-xeperna-kathe-orio-ypokrisias-na-mas-egkaloun-epeidi-efarmozoume-ton-nomo.htm",
+      "domain": "inewsgr.com",
+      "seendate": "20261230T190000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345733+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.alternet.org/news-politics/cold-war-2678896028/",
+      "title": "Fox New Cold War - era crackdown push sparks outrage",
+      "url": "https://www.alternet.org/news-politics/cold-war-2678896028/",
+      "domain": "alternet.org",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345735+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://fox11online.com/news/nation-world/judge-rules-100k-a-month-charge-for-early-access-to-trumps-posts-likely-unconstitutional-new-york-tmtg-cuba-rrt",
+      "title": "Judge rules $100K a month charge for early access to Trump posts likely unconstitutional",
+      "url": "https://fox11online.com/news/nation-world/judge-rules-100k-a-month-charge-for-early-access-to-trumps-posts-likely-unconstitutional-new-york-tmtg-cuba-rrt",
+      "domain": "fox11online.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345737+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.unoentrerios.com.ar/la-provincia/el-stj-rios-revoco-el-fallo-que-habilitaba-la-bimodalidad-una-escuela-aranguren-n10300324.html",
+      "title": "El STJ de Entre Ríos revocó el fallo que habilitaba la bimodalidad en una escuela de Aranguren",
+      "url": "https://www.unoentrerios.com.ar/la-provincia/el-stj-rios-revoco-el-fallo-que-habilitaba-la-bimodalidad-una-escuela-aranguren-n10300324.html",
+      "domain": "unoentrerios.com.ar",
+      "seendate": "20261230T190000Z",
+      "language": "Spanish",
+      "sourcecountry": "Argentina",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345740+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.clarin.com/economia/30-anos-actividad-cerro-tambo-catamarca-despidio-mayoria-personal_0_L2R3VKUJz5.html",
+      "title": "Tras más de 30 años de actividad , cerró un tambo de Catamarca y despidió a la mayoría de su personal",
+      "url": "https://www.clarin.com/economia/30-anos-actividad-cerro-tambo-catamarca-despidio-mayoria-personal_0_L2R3VKUJz5.html",
+      "domain": "clarin.com",
+      "seendate": "20261230T190000Z",
+      "language": "Spanish",
+      "sourcecountry": "Argentina",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345742+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.kten.com/news/oklahoma-headlines/trump-signs-a-bill-designating-the-1921-tulsa-race-massacre-site-in-oklahoma-as-a/article_1c190302-fed9-51df-ab17-240d19e98c90.html",
+      "title": "Trump signs a bill designating the 1921 Tulsa Race Massacre site in Oklahoma as a national monument",
+      "url": "https://www.kten.com/news/oklahoma-headlines/trump-signs-a-bill-designating-the-1921-tulsa-race-massacre-site-in-oklahoma-as-a/article_1c190302-fed9-51df-ab17-240d19e98c90.html",
+      "domain": "kten.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345744+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.myanmarnews.net/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI - led threats : Report",
+      "url": "http://www.myanmarnews.net/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "domain": "myanmarnews.net",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Myanmar",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345746+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.wmur.com/article/lindsay-clancy-plymouth-hearing-retrial-motions/74818814",
+      "title": "Judge rejects jury sequestration request in Lindsay Clancy retrial",
+      "url": "https://www.wmur.com/article/lindsay-clancy-plymouth-hearing-retrial-motions/74818814",
+      "domain": "wmur.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345747+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.badische-zeitung.de/der-rechtsschutz-des-einzelnen-hat-im-asylrecht-vorrang",
+      "title": "Der Rechtsschutz des Einzelnen hat im Asylrecht Vorrang",
+      "url": "https://www.badische-zeitung.de/der-rechtsschutz-des-einzelnen-hat-im-asylrecht-vorrang",
+      "domain": "badische-zeitung.de",
+      "seendate": "20261230T190000Z",
+      "language": "German",
+      "sourcecountry": "Germany",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345749+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.sowetan.co.za/news/2026-12-30-mpumalanga-records-31-fewer-festive-season-road-deaths-than-last-year/",
+      "title": "Mpumalanga records 31 fewer festive season road deaths than last year",
+      "url": "https://www.sowetan.co.za/news/2026-12-30-mpumalanga-records-31-fewer-festive-season-road-deaths-than-last-year/",
+      "domain": "sowetan.co.za",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "South Africa",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345750+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://kuban24.tv/item/ushakov-novyj-raund-peregovorov-po-ukraine-projdet-v-yanvare-v-oae",
+      "title": "Ушаков : новый раунд переговоров по Украине пройдет в январе в ОАЭ",
+      "url": "https://kuban24.tv/item/ushakov-novyj-raund-peregovorov-po-ukraine-projdet-v-yanvare-v-oae",
+      "domain": "kuban24.tv",
+      "seendate": "20261230T190000Z",
+      "language": "Russian",
+      "sourcecountry": "Russia",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345752+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.oxfordmail.co.uk/news/national/uk-today/26855601.drivers-urged-use-dutch-reach-technique-car-doors/",
+      "title": "Drivers urged to use  Dutch Reach  technique for car doors",
+      "url": "https://www.oxfordmail.co.uk/news/national/uk-today/26855601.drivers-urged-use-dutch-reach-technique-car-doors/",
+      "domain": "oxfordmail.co.uk",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United Kingdom",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345754+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://acento.com.do/economia/la-economia-mundial-podria-crecer-hasta-5-anual-o-caer-a-18-hacia-2050-segun-informe-9815931.html",
+      "title": "La economía mundial podría crecer hasta 5 % anual o caer a 1 , 8 % hacia 2050 , según informe",
+      "url": "https://acento.com.do/economia/la-economia-mundial-podria-crecer-hasta-5-anual-o-caer-a-18-hacia-2050-segun-informe-9815931.html",
+      "domain": "acento.com.do",
+      "seendate": "20261230T190000Z",
+      "language": "Spanish",
+      "sourcecountry": "Dominican Republic",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345755+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-30-2026-update-id1099627.html",
+      "title": "December 30 , 2026 UPDATE - Radio Romania International",
+      "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-30-2026-update-id1099627.html",
+      "domain": "rri.ro",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Romania",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345759+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.mitchellrepublic.com/news/national/fda-review-post-election-power-shifts-to-shape-us-abortion-battles-in-2027",
+      "title": "FDA review , post - election power shifts to shape US abortion battles in 2027",
+      "url": "https://www.mitchellrepublic.com/news/national/fda-review-post-election-power-shifts-to-shape-us-abortion-battles-in-2027",
+      "domain": "mitchellrepublic.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345761+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://ria.ru/20261230/kocharyan-2142618762.html",
+      "title": "Адвокат потребовала немедленно вернуть Кочаряна в больницу",
+      "url": "https://ria.ru/20261230/kocharyan-2142618762.html",
+      "domain": "ria.ru",
+      "seendate": "20261230T190000Z",
+      "language": "Russian",
+      "sourcecountry": "Russia",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345764+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.portalsamorzadowy.pl/gospodarka-komunalna/od-1-stycznia-2027-r-zacznie-dzialac-gdanski-obszar-metropolitalny,690220.html",
+      "title": "Od 1 stycznia 2027 r . zacznie działać Gdański Obszar Metropolitalny",
+      "url": "https://www.portalsamorzadowy.pl/gospodarka-komunalna/od-1-stycznia-2027-r-zacznie-dzialac-gdanski-obszar-metropolitalny,690220.html",
+      "domain": "portalsamorzadowy.pl",
+      "seendate": "20261230T190000Z",
+      "language": "Polish",
+      "sourcecountry": "Poland",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345766+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.bt.dk/film-tv-og-streaming/anmelderne-elsker-ny-harry-potter-serie--men-debatten-om-jk-rowling-fylder-stadig",
+      "title": "Anmelderne elsker ny Harry Potter - serie – men debatten om J . K . Rowling fylder stadig",
+      "url": "https://www.bt.dk/film-tv-og-streaming/anmelderne-elsker-ny-harry-potter-serie--men-debatten-om-jk-rowling-fylder-stadig",
+      "domain": "bt.dk",
+      "seendate": "20261230T190000Z",
+      "language": "Danish",
+      "sourcecountry": "Denmark",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345767+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.otempo.com.br/politica/judiciario/2026/12/30/moraes-barra-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
+      "title": "Moraes afasta Lei da Dosimetria e mantém pena de Bolsonaro",
+      "url": "https://www.otempo.com.br/politica/judiciario/2026/12/30/moraes-barra-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
+      "domain": "otempo.com.br",
+      "seendate": "20261230T190000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345769+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://buenosairesherald.com/op-ed/how-free-is-argentinas-dollar-if-it-depends-on-trump",
+      "title": "How free is Argentina dollar if it depends on Trump ?",
+      "url": "https://buenosairesherald.com/op-ed/how-free-is-argentinas-dollar-if-it-depends-on-trump",
+      "domain": "buenosairesherald.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Argentina",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345771+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.galiciaconfidencial.com/noticia/6149939-bng-reprocha-alvarez-toledo-recorra-vellos-argumentos-impor-castelan-debemos-pobos-barbaros",
+      "title": "O BNG reprocha a Álvarez de Toledo que recorra a  vellos argumentos  para  impor  o castelán :  Debemos ser pobos bárbaros",
+      "url": "https://www.galiciaconfidencial.com/noticia/6149939-bng-reprocha-alvarez-toledo-recorra-vellos-argumentos-impor-castelan-debemos-pobos-barbaros",
+      "domain": "galiciaconfidencial.com",
+      "seendate": "20261230T190000Z",
+      "language": "Galician",
+      "sourcecountry": "Spain",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345774+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.pr-inside.com/kinross-gold-corporation-kgc-class-action-lawsuit-levi-korsinsky-r5258652.htm",
+      "title": "Kinross Gold Corporation ( KGC ) Class Action Lawsuit : Levi & Korsinsky ...",
+      "url": "https://www.pr-inside.com/kinross-gold-corporation-kgc-class-action-lawsuit-levi-korsinsky-r5258652.htm",
+      "domain": "pr-inside.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345776+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://zeri.info/kronika/ne-piken-kufitare-ne-morine-sekuestrohen-mbi-4-mije-fishekzjarre-dhe-640-kuti-me-kapsolla/",
+      "title": "Në pikën kufitare në Morinë sekuestrohen mbi 4 mijë fishekzjarrë dhe 640 kuti me kapsolla",
+      "url": "https://zeri.info/kronika/ne-piken-kufitare-ne-morine-sekuestrohen-mbi-4-mije-fishekzjarre-dhe-640-kuti-me-kapsolla/",
+      "domain": "zeri.info",
+      "seendate": "20261230T190000Z",
+      "language": "Albanian",
+      "sourcecountry": "Kosovo",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345778+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.sinarharian.com.my/article/810570/berita/politik/umno-junjung-titah-agong-tapi-pertikai-rombakan-kabinet-pmx-tidak-ikut-prinsip-status-quo",
+      "title": "UMNO junjung titah Agong tapi pertikai rombakan Kabinet PMX tidak ikut prinsip  status quo",
+      "url": "https://www.sinarharian.com.my/article/810570/berita/politik/umno-junjung-titah-agong-tapi-pertikai-rombakan-kabinet-pmx-tidak-ikut-prinsip-status-quo",
+      "domain": "sinarharian.com.my",
+      "seendate": "20261230T190000Z",
+      "language": "Malay",
+      "sourcecountry": "Malaysia",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345781+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://sapo.pt/artigo/um-ano-sem-maduro-eua-levam-o-petroleo-mas-falta-democracia-6b3550698a37cc8e25ccf8e6",
+      "title": "Um ano sem Maduro : EUA levam o petróleo , mas falta democracia",
+      "url": "https://sapo.pt/artigo/um-ano-sem-maduro-eua-levam-o-petroleo-mas-falta-democracia-6b3550698a37cc8e25ccf8e6",
+      "domain": "sapo.pt",
+      "seendate": "20261230T190000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Portugal",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345783+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.punto-informatico.it/raccolta-dati-confermata-sanzione-25-milioni-meta/",
+      "title": "Raccolta dati : confermata sanzione di 25 milioni per Meta",
+      "url": "https://www.punto-informatico.it/raccolta-dati-confermata-sanzione-25-milioni-meta/",
+      "domain": "punto-informatico.it",
+      "seendate": "20261230T190000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345784+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.galiciaconfidencial.com/noticia/6149865-menor-sobre-novo-candidato-ourense-e-ese-entra-cando-partido-vai-avanzado-marca-gol-e-permite-ganar",
+      "title": "Guerra oculta no PP de Ourense : Menor anuncia que atoparán ao  topo  que lle conta todo a Jácome",
+      "url": "https://www.galiciaconfidencial.com/noticia/6149865-menor-sobre-novo-candidato-ourense-e-ese-entra-cando-partido-vai-avanzado-marca-gol-e-permite-ganar",
+      "domain": "galiciaconfidencial.com",
+      "seendate": "20261230T190000Z",
+      "language": "Galician",
+      "sourcecountry": "Spain",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345786+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://sapo.pt/artigo/chega-ja-enviou-projeto-de-revisao-constitucional-ao-par-6b354c54a27590ca0e506285",
+      "title": "Chega  já enviou  projeto de revisão constitucional ao PAR",
+      "url": "https://sapo.pt/artigo/chega-ja-enviou-projeto-de-revisao-constitucional-ao-par-6b354c54a27590ca0e506285",
+      "domain": "sapo.pt",
+      "seendate": "20261230T190000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Portugal",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345788+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://noticiabrasil.net.br/20261230/russia-esta-disposta-a-discutir-seguranca-mas-nao-ve-iniciativas-concretas-do-ocidente-afirma-57503466.html",
+      "title": "Rússia está disposta a discutir segurança , mas não vê iniciativas concretas do Ocidente , diz analista",
+      "url": "https://noticiabrasil.net.br/20261230/russia-esta-disposta-a-discutir-seguranca-mas-nao-ve-iniciativas-concretas-do-ocidente-afirma-57503466.html",
+      "domain": "noticiabrasil.net.br",
+      "seendate": "20261230T190000Z",
+      "language": "Portuguese",
+      "sourcecountry": "",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345790+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://discoverairdrie.com/articles/alberta-referendum-results-set-stage-for-2027-provincial-election",
+      "title": "Alberta referendum results set stage for 2027 provincial election - DiscoverAirdrie . com - Local News , Weather , Sports , and Job Listings for Airdrie , Alberta , and the Rocky View County region .",
+      "url": "https://discoverairdrie.com/articles/alberta-referendum-results-set-stage-for-2027-provincial-election",
+      "domain": "discoverairdrie.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Canada",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345792+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.caribbeanherald.com/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI - led threats : Report",
+      "url": "http://www.caribbeanherald.com/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "domain": "caribbeanherald.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345793+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.quotidianopiemontese.it/2026/12/30/controlli-contro-le-guide-turistiche-abusive-a-torino-69-identificazioni-e-5-multe-da-4mila-euro/",
+      "title": "Controlli contro le guide turistiche abusive a Torino : 69 identificazioni e 5 multe da 4mila euro",
+      "url": "https://www.quotidianopiemontese.it/2026/12/30/controlli-contro-le-guide-turistiche-abusive-a-torino-69-identificazioni-e-5-multe-da-4mila-euro/",
+      "domain": "quotidianopiemontese.it",
+      "seendate": "20261230T190000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345795+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.abc57.com/news/N6qpsSvsMwDiZnO5",
+      "title": "Settlement reached in multi - state Snapchat lawsuit ; Indiana and Michigan included",
+      "url": "https://www.abc57.com/news/N6qpsSvsMwDiZnO5",
+      "domain": "abc57.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345797+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://oglobo.globo.com/politica/noticia/2026/12/30/bolsonaro-pede-para-receber-irmaos-de-michelle-na-virada-do-ano.ghtml",
+      "title": "Bolsonaro pede para receber irmãos de Michelle na virada do ano",
+      "url": "https://oglobo.globo.com/politica/noticia/2026/12/30/bolsonaro-pede-para-receber-irmaos-de-michelle-na-virada-do-ano.ghtml",
+      "domain": "oglobo.globo.com",
+      "seendate": "20261230T190000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345798+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.cbsnews.com/news/us-citizen-hatem-mohtaseb-detained-israel-suspected-member-terror-group/",
+      "title": "U . S . citizen detained by Israel , suspected of being member of terror group",
+      "url": "https://www.cbsnews.com/news/us-citizen-hatem-mohtaseb-detained-israel-suspected-member-terror-group/",
+      "domain": "cbsnews.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345800+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://gazzettadelsud.it/articoli/cronaca/2026/12/30/bollo-auto-esenzione-anche-in-sicilia-per-le-vetture-fino-a-80-kw-prorogato-lo-straccia-bollo-al-30-marzo-2027-4ef75d95-7236-4180-afce-bcf4f46b3c0b/",
+      "title": "Bollo auto , esenzione anche in Sicilia per le vetture fino a 80 kW . Prorogato lo  Straccia bollo  al 30 marzo 2027",
+      "url": "https://gazzettadelsud.it/articoli/cronaca/2026/12/30/bollo-auto-esenzione-anche-in-sicilia-per-le-vetture-fino-a-80-kw-prorogato-lo-straccia-bollo-al-30-marzo-2027-4ef75d95-7236-4180-afce-bcf4f46b3c0b/",
+      "domain": "gazzettadelsud.it",
+      "seendate": "20261230T190000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345801+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.bangladeshsun.com/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI - led threats : Report",
+      "url": "http://www.bangladeshsun.com/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "domain": "bangladeshsun.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Bangladesh",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345803+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.quotidianopiemontese.it/2026/12/30/niente-botti-bevande-vetro-lattine-sindaco-limone-piemonte-ordinanza-capodanno/",
+      "title": "Niente botti né bevande servite in vetro e lattine : il sindaco di Limone Piemonte firma lordinanza per Capodanno",
+      "url": "https://www.quotidianopiemontese.it/2026/12/30/niente-botti-bevande-vetro-lattine-sindaco-limone-piemonte-ordinanza-capodanno/",
+      "domain": "quotidianopiemontese.it",
+      "seendate": "20261230T190000Z",
+      "language": "Italian",
+      "sourcecountry": "Italy",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345805+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.efsyn.gr/politiki/1540786/ypoklopes-thyella-antidraseon-gia-to-fimotro-mitsotaki-stoys-ypoyrgoys-den-tha-katathesoyn-sti-diki/",
+      "title": "Υποκλοπές : Θύελλα αντιδράσεων για το « φίμωτρο » Μητσοτάκη στους υπουργούς",
+      "url": "https://www.efsyn.gr/politiki/1540786/ypoklopes-thyella-antidraseon-gia-to-fimotro-mitsotaki-stoys-ypoyrgoys-den-tha-katathesoyn-sti-diki/",
+      "domain": "efsyn.gr",
+      "seendate": "20261230T190000Z",
+      "language": "Greek",
+      "sourcecountry": "Greece",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345807+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/30/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/",
+      "title": "Education Ministry highlights 15 interventions in 2026 , targets end to double - track system – Ghanamma . com",
+      "url": "https://www.ghanamma.com/2026/12/30/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/",
+      "domain": "ghanamma.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Ghana",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345808+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.20minutos.es/andalucia/cadiz/ayuntamiento-jerez-frontera-establece-planes-especificos-seguridad-para-nochevieja-las-cabalgatas-reyes_7079228_0.html",
+      "title": "El Ayuntamiento de Jerez de la Frontera establece planes específicos de Seguridad para Nochevieja y las cabalgatas de Reyes",
+      "url": "https://www.20minutos.es/andalucia/cadiz/ayuntamiento-jerez-frontera-establece-planes-especificos-seguridad-para-nochevieja-las-cabalgatas-reyes_7079228_0.html",
+      "domain": "20minutos.es",
+      "seendate": "20261230T190000Z",
+      "language": "Spanish",
+      "sourcecountry": "Spain",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345810+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.solinger-tageblatt.de/politik/geheime-kanzlerwahl-differenzen-zwischen-union-und-spd-LABK6VI5LZCMNIMWDKF3BMJ3FA.html",
+      "title": "Geheime Kanzlerwahl ? Differenzen zwischen Union und SPD",
+      "url": "https://www.solinger-tageblatt.de/politik/geheime-kanzlerwahl-differenzen-zwischen-union-und-spd-LABK6VI5LZCMNIMWDKF3BMJ3FA.html",
+      "domain": "solinger-tageblatt.de",
+      "seendate": "20261230T190000Z",
+      "language": "German",
+      "sourcecountry": "Germany",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345811+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.novoeste.com/noticias/85986/stf-lanca-guia-de-atendimento-ao-publico-sobre-liberdade-religiosa",
+      "title": "STF lança guia de atendimento ao público sobre liberdade religiosa",
+      "url": "https://www.novoeste.com/noticias/85986/stf-lanca-guia-de-atendimento-ao-publico-sobre-liberdade-religiosa",
+      "domain": "novoeste.com",
+      "seendate": "20261230T190000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345815+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://cyprus-mail.com/2026/12/30/kombos-welcomes-entry-into-force-of-eastern-mediterranean-gateway-act",
+      "title": "Kombos welcomes entry into force of Eastern Mediterranean Gateway Act",
+      "url": "https://cyprus-mail.com/2026/12/30/kombos-welcomes-entry-into-force-of-eastern-mediterranean-gateway-act",
+      "domain": "cyprus-mail.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Cyprus",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345816+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.zimbabwestar.com/news/279530605/ex-openai-anthropic-staff-detail-safety-concerns-in-court",
+      "title": "Ex - OpenAI , Anthropic staff detail safety concerns in court",
+      "url": "http://www.zimbabwestar.com/news/279530605/ex-openai-anthropic-staff-detail-safety-concerns-in-court",
+      "domain": "zimbabwestar.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Zimbabwe",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345818+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://udn.com/news/story/7238/9972022",
+      "title": "2027年展望 AI投資熱度成經濟最大變數 | 財經焦點 | 產經",
+      "url": "https://udn.com/news/story/7238/9972022",
+      "domain": "udn.com",
+      "seendate": "20261230T190000Z",
+      "language": "Chinese",
+      "sourcecountry": "Taiwan",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345820+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://lanaciondominicana.com/noticia/turismo-rd-en-2026-desde-los-12-millones-de-visitantes-a-nuevos-puertos-y-proyectos/126616/",
+      "title": "Turismo RD en 2026 : Desde los 12 millones de visitantes a nuevos puertos y proyectos pendientes | La Nación Dominicana , Todo tu país , en un solo click ...!",
+      "url": "https://lanaciondominicana.com/noticia/turismo-rd-en-2026-desde-los-12-millones-de-visitantes-a-nuevos-puertos-y-proyectos/126616/",
+      "domain": "lanaciondominicana.com",
+      "seendate": "20261230T190000Z",
+      "language": "Spanish",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345822+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.publimetro.co/noticias/2026/12/30/atencion-viajeros-impresionante-accidente-en-cundinamarca-dejo-una-tractomula-incrustada-en-un-puente-de-la-via-girardotbogota/",
+      "title": "Impresionante accidente en Cundinamarca dejó una tractomula incrustada en un puente – Publimetro Colombia",
+      "url": "https://www.publimetro.co/noticias/2026/12/30/atencion-viajeros-impresionante-accidente-en-cundinamarca-dejo-una-tractomula-incrustada-en-un-puente-de-la-via-girardotbogota/",
+      "domain": "publimetro.co",
+      "seendate": "20261230T190000Z",
+      "language": "Spanish",
+      "sourcecountry": "Colombia",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345825+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://dallas.culturemap.com/news/city-life/texas-laws-2027-lottery-license/",
+      "title": "Legal and tax changes going into effect in Texas in 2027",
+      "url": "https://dallas.culturemap.com/news/city-life/texas-laws-2027-lottery-license/",
+      "domain": "dallas.culturemap.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345827+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.panorama.am/am/news/2026/12/30/%D5%8F%D5%AB%D5%A3%D6%80%D5%A1%D5%B6-%D4%B1%D5%A2%D6%80%D5%A1%D5%B0%D5%A1%D5%B4%D5%B5%D5%A1%D5%B6/3176900",
+      "title": "Առաջիկայում ո ՛ չ համաձայնագրի ստորագրումն է ուրվագծվում , ո ՛ չ էլ Թուրքիայի հետ հարաբերությունների սպասելի կարգավորում ․ Աբրահամյան",
+      "url": "https://www.panorama.am/am/news/2026/12/30/%D5%8F%D5%AB%D5%A3%D6%80%D5%A1%D5%B6-%D4%B1%D5%A2%D6%80%D5%A1%D5%B0%D5%A1%D5%B4%D5%B5%D5%A1%D5%B6/3176900",
+      "domain": "panorama.am",
+      "seendate": "20261230T190000Z",
+      "language": "Armenian",
+      "sourcecountry": "Armenia",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345829+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.motorward.com/Lote-50-Uds-TL494CN-Controlador-PWM-DIP-16-Gen-rico-Ideal-1072902",
+      "title": "Lote 50 Uds TL494CN – Controlador PWM DIP - 16 , Genérico , Ideal Para Fuentes De Alimentación",
+      "url": "https://www.motorward.com/Lote-50-Uds-TL494CN-Controlador-PWM-DIP-16-Gen-rico-Ideal-1072902",
+      "domain": "motorward.com",
+      "seendate": "20261230T190000Z",
+      "language": "Spanish",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345830+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.channelafrica.co.za/channelafrica/news/south-sudans-first-elections-face-serious-security-risks-funding-challenges/",
+      "title": "South Sudan first elections face serious security risks , funding challenges",
+      "url": "https://www.channelafrica.co.za/channelafrica/news/south-sudans-first-elections-face-serious-security-risks-funding-challenges/",
+      "domain": "channelafrica.co.za",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "South Africa",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345832+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.cincinnatisun.com/news/279530605/ex-openai-anthropic-staff-detail-safety-concerns-in-court",
+      "title": "Ex - OpenAI , Anthropic staff detail safety concerns in court",
+      "url": "http://www.cincinnatisun.com/news/279530605/ex-openai-anthropic-staff-detail-safety-concerns-in-court",
+      "domain": "cincinnatisun.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345834+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://news.az/news/german-court-rules-asylum-seekers-rights-violated-at-frankfurt-airport",
+      "title": "German court rules asylum seeker rights violated at Frankfurt Airport",
+      "url": "https://news.az/news/german-court-rules-asylum-seekers-rights-violated-at-frankfurt-airport",
+      "domain": "news.az",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Azerbaijan",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345836+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://punchng.com/apc-pcc-faults-atikus-campaign-rhetoric-on-el-rufai-case-wike-dispute/",
+      "title": "APC PCC faults Atiku rhetoric on El - Rufai case , Wike row",
+      "url": "https://punchng.com/apc-pcc-faults-atikus-campaign-rhetoric-on-el-rufai-case-wike-dispute/",
+      "domain": "punchng.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Nigeria",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345837+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.cincinnatisun.com/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI - led threats : Report",
+      "url": "http://www.cincinnatisun.com/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "domain": "cincinnatisun.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345839+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.infomoney.com.br/politica/ministro-da-justica-cassa-aposentadoria-de-silvinei-da-prf-que-perde-r-23-mil/",
+      "title": "Ministro da Justiça cassa aposentadoria de Silvinei , da PRF , que perde R$ 23 mil",
+      "url": "https://www.infomoney.com.br/politica/ministro-da-justica-cassa-aposentadoria-de-silvinei-da-prf-que-perde-r-23-mil/",
+      "domain": "infomoney.com.br",
+      "seendate": "20261230T190000Z",
+      "language": "Portuguese",
+      "sourcecountry": "Brazil",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345840+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.srugim.co.il/101020545-%D7%94%D7%A9%D7%95%D7%A4%D7%98-%D7%A1%D7%95%D7%9C%D7%91%D7%A8%D7%92-%D7%9E%D7%AA%D7%A0%D7%92%D7%93-%D7%9C%D7%A9%D7%95%D7%A4%D7%98-%D7%A2%D7%9C%D7%99%D7%95%D7%9F-%D7%91%D7%A8%D7%90%D7%A9-%D7%95%D7%A2%D7%93%D7%AA",
+      "title": "השופט סולברג : מתנגד לשופט עליון בראש ועדת החקירה ל - 7 . 10",
+      "url": "https://www.srugim.co.il/101020545-%D7%94%D7%A9%D7%95%D7%A4%D7%98-%D7%A1%D7%95%D7%9C%D7%91%D7%A8%D7%92-%D7%9E%D7%AA%D7%A0%D7%92%D7%93-%D7%9C%D7%A9%D7%95%D7%A4%D7%98-%D7%A2%D7%9C%D7%99%D7%95%D7%9F-%D7%91%D7%A8%D7%90%D7%A9-%D7%95%D7%A2%D7%93%D7%AA",
+      "domain": "srugim.co.il",
+      "seendate": "20261230T190000Z",
+      "language": "Hebrew",
+      "sourcecountry": "Israel",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345842+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.waz-online.de/politik/geheime-kanzlerwahl-differenzen-zwischen-union-und-spd-LABK6VI5LZCMNIMWDKF3BMJ3FA.html",
+      "title": "Geheime Kanzlerwahl ? Differenzen zwischen Union und SPD",
+      "url": "https://www.waz-online.de/politik/geheime-kanzlerwahl-differenzen-zwischen-union-und-spd-LABK6VI5LZCMNIMWDKF3BMJ3FA.html",
+      "domain": "waz-online.de",
+      "seendate": "20261230T190000Z",
+      "language": "German",
+      "sourcecountry": "Germany",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345844+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://newsroomamerica.com/tag/middle_east",
+      "title": "Tag : middle _ east",
+      "url": "https://newsroomamerica.com/tag/middle_east",
+      "domain": "newsroomamerica.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345846+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.mudgeeguardian.com.au/story/9415508/negligent-pwc-sued-over-clients-16-million-tax-bill/",
+      "title": "Negligent  PwC sued over client $16 million tax bill",
+      "url": "https://www.mudgeeguardian.com.au/story/9415508/negligent-pwc-sued-over-clients-16-million-tax-bill/",
+      "domain": "mudgeeguardian.com.au",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Australia",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345848+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.texasguardian.com/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "title": "RBI asks banks to simulate over two dozen cyberattack scenarios amid rising AI - led threats : Report",
+      "url": "http://www.texasguardian.com/news/279533825/rbi-asks-banks-to-simulate-over-two-dozen-cyberattack-scenarios-amid-rising-ai-led-threats-report",
+      "domain": "texasguardian.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345849+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+      "title": "Snap Has Agreed To Pay $350 Million To Settle Suit Involving Underage Social Media Addiction",
+      "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+      "domain": "engadget.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Japan",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345853+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.bankinfosecurity.com/blogs/who-decides-what-science-ai-will-refuse-p-4289",
+      "title": "Who Decides What Science an AI Will Refuse ?",
+      "url": "https://www.bankinfosecurity.com/blogs/who-decides-what-science-ai-will-refuse-p-4289",
+      "domain": "bankinfosecurity.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345858+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://www.lehighvalleylive.com/news/2026/12/jefferson-health-independence-blue-cross-reach-multiyear-deal-to-keep-patients-in-network.html",
+      "title": "Jefferson Health , Independence Blue Cross reach multiyear deal to keep patients in network",
+      "url": "https://www.lehighvalleylive.com/news/2026/12/jefferson-health-independence-blue-cross-reach-multiyear-deal-to-keep-patients-in-network.html",
+      "domain": "lehighvalleylive.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345860+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "http://www.bangladeshsun.com/news/279530605/ex-openai-anthropic-staff-detail-safety-concerns-in-court",
+      "title": "Ex - OpenAI , Anthropic staff detail safety concerns in court",
+      "url": "http://www.bangladeshsun.com/news/279530605/ex-openai-anthropic-staff-detail-safety-concerns-in-court",
+      "domain": "bangladeshsun.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Bangladesh",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345861+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country",
+      "title": "North Korea Kim condemns US over Cuba , says nuclear weapons protect his country",
+      "url": "https://naharnet.com/stories/en/324742-north-korea-s-kim-condemns-us-over-cuba-says-nuclear-weapons-protect-his-country",
+      "domain": "naharnet.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "Syria",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345863+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://wtov9.com/news/nation-world/judge-rules-100k-a-month-charge-for-early-access-to-trumps-posts-likely-unconstitutional-new-york-tmtg-cuba-rrt",
+      "title": "Judge rules $100K a month charge for early access to Trump posts likely unconstitutional",
+      "url": "https://wtov9.com/news/nation-world/judge-rules-100k-a-month-charge-for-early-access-to-trumps-posts-likely-unconstitutional-new-york-tmtg-cuba-rrt",
+      "domain": "wtov9.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345865+00:00",
+      "topics": [
+        "law"
+      ]
+    },
+    {
+      "id": "https://newsroomamerica.com/?before=134294",
+      "title": "Latest Dispatches",
+      "url": "https://newsroomamerica.com/?before=134294",
+      "domain": "newsroomamerica.com",
+      "seendate": "20261230T190000Z",
+      "language": "English",
+      "sourcecountry": "United States",
+      "topic": "law",
+      "fetched_at": "2026-12-30T19:31:32.345866+00:00",
+      "topics": [
+        "law"
+      ]
+    }
+  ]
 }
